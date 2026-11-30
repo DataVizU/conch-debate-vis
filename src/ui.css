@@ -1,0 +1,144 @@
+@font-face {
+  font-family: "Noto Sans";
+  src: url("/noto-sans-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+.debate {
+  width: fit-content;
+  color: oklch(20% 0 0);
+  background: white;
+  font-family: "Noto Sans", Arial, sans-serif;
+  --color-gray-500: #6b7280;
+  --color-gray-700: #374151;
+}
+@layer base {
+  .debate *, .debate { border-color: #e5e7eb; }
+}
+.debate-header { border-color: oklch(89.7547% 0 0); }
+.debate-header h1 { color: oklch(15.6521% 0 0); }
+.debate-select {
+  font-size: 14px;
+  line-height: 14px;
+  box-shadow: 0 1px 2px rgb(0 0 0 / .05);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-height: 48px;
+  padding: 0 16px;
+  border: 1px solid oklch(94.007% 0 0);
+  border-radius: 3.2px;
+  background: oklch(94.007% 0 0);
+  color: oklch(18.8014% 0 0);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color .2s;
+}
+@font-face {
+  font-family: "Conch Menu Symbol";
+  src: url("/keyboard-arrow.woff2") format("woff2");
+  font-weight: 100 700;
+}
+.menu-chevron {
+  font: 400 24px/1 "Conch Menu Symbol";
+  -webkit-font-smoothing: antialiased;
+}
+.debate-select:hover {
+  background-color: oklch(84.6063% 0 0);
+  border-color: oklch(84.6063% 0 0);
+}
+.debate-select:focus { outline: 2px solid transparent; outline-offset: 2px; }
+.debate-select:focus-visible { outline-color: oklch(94.007% 0 0); }
+.debate-options {
+  position: absolute;
+  top: 100%;
+  z-index: 10;
+  width: 100%;
+  padding: 8px;
+  border-radius: 3.2px;
+  background: oklch(94.9119% 0 0);
+  color: oklch(15.6521% 0 0);
+  line-height: 20px;
+  font-size: 14px;
+  visibility: hidden;
+  opacity: 0;
+  transform: scale(.95);
+  transform-origin: top;
+  transition: opacity .2s, transform .2s;
+}
+.debate-options.open { visibility: visible; opacity: 1; transform: none; }
+.debate-options a {
+  display: block;
+  border-radius: 3.2px;
+  padding: 8px 16px;
+  transition: background-color .2s, color .2s;
+}
+.debate-options a:hover, .debate-options a:focus {
+  background-color: oklch(20% 0 0 / .1);
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+.debate-options a:focus { color: oklch(20% 0 0); }
+.debate-options a:active { color: oklch(18.8014% 0 0); background: oklch(94.007% 0 0); }
+.language-toggle:focus-visible { outline: 2px solid oklch(20% 0 0 / .2); outline-offset: 2px; }
+.language-toggle {
+  appearance: none;
+  width: 48px;
+  height: 24px;
+  border: 1px solid currentColor;
+  border-radius: 3.2px;
+  background: currentColor;
+  color: oklch(20% 0 0 / .5);
+  box-shadow: -24px 0 0 2px white inset, 0 0 0 2px white inset;
+  cursor: pointer;
+  transition: box-shadow .2s;
+}
+.language-toggle:checked { color: oklch(20% 0 0); box-shadow: 24px 0 0 2px white inset, 0 0 0 2px white inset; }
+.breadcrumbs { font-size: 16px; line-height: 24px; }
+.breadcrumbs ul, .breadcrumbs li { display: flex; align-items: center; }
+.breadcrumbs li { padding: 0 4px; }
+.breadcrumbs li + li::before {
+  content: "";
+  margin: 0 12px 0 8px;
+  width: 6px;
+  height: 6px;
+  border-top: 1px solid;
+  border-right: 1px solid;
+  transform: rotate(45deg);
+  opacity: .4;
+}
+.tip {
+  position: absolute;
+  width: max-content;
+  z-index: 30;
+  pointer-events: none;
+  max-width: 562.5px;
+  border-radius: 24px;
+  padding: 16px 24px;
+  color: white;
+  background: #222;
+  font-size: 14px;
+  line-height: 20px;
+  opacity: .9;
+}
+.tip-arrow {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  transform: rotate(45deg);
+  background: #222;
+}
+.tip-arrow[data-placement="top"] { bottom: -4px; }
+.tip-arrow[data-placement="bottom"] { top: -4px; }
+.tip-arrow[data-placement="left"] { right: -4px; }
+.tip-arrow[data-placement="right"] { left: -4px; }
+.tip.small { padding: 12px 20px; font-size: 12px; line-height: 16px; }
+.tip.definition { font-size: 21.6px; line-height: 32px; }
+
+.tip { font-family: "Noto Sans", icomoon, sans-serif; }
+
+.debate .session-order { filter: drop-shadow(0 10px 8px rgb(0 0 0 / .04)) drop-shadow(0 4px 3px rgb(0 0 0 / .1)); }

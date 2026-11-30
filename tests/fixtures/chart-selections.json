@@ -1,0 +1,886 @@
+{
+  "c1c53be8-ebb9-4b50-a5b7-a31990543d00": {
+    "drill and toggle": {
+      "initial": {
+        "blocks": "",
+        "edges": "0-2,4-13,15-27,29-31,33-39,41-68,70-78,80-81,83-120",
+        "expanded": "",
+        "units": "",
+        "cards": "0-3",
+        "outlined": "",
+        "labels": ""
+      },
+      "session": {
+        "blocks": "4-46",
+        "edges": "0-2,5-7,22-25,30-31,33-34,41-50,80-81,85-88,116",
+        "expanded": "0-2,5-7,22-25,30-31,33-34,41-50,80-81,85-88,116",
+        "units": "Agreement1:0-1 Evidence1:0 Ignoring1:0 Inadequacy1:0-1 Reasoning1:0-4",
+        "cards": "4-46",
+        "outlined": "",
+        "labels": ""
+      },
+      "turn": {
+        "blocks": "8-10",
+        "edges": "5,41-42",
+        "expanded": "5,41-42",
+        "units": "",
+        "cards": "4-46",
+        "outlined": "",
+        "labels": ""
+      },
+      "block": {
+        "blocks": "8",
+        "edges": "41-42",
+        "expanded": "41-42",
+        "units": "",
+        "cards": "4-46",
+        "outlined": "8",
+        "labels": ""
+      },
+      "block off": {
+        "blocks": "4-46",
+        "edges": "0-2,5-7,22-25,30-31,33-34,41-50,80-81,85-88,116",
+        "expanded": "0-2,5-7,22-25,30-31,33-34,41-50,80-81,85-88,116",
+        "units": "Agreement1:0-1 Evidence1:0 Ignoring1:0 Inadequacy1:0-1 Reasoning1:0-4",
+        "cards": "4-46",
+        "outlined": "",
+        "labels": ""
+      },
+      "reset arc": {
+        "blocks": "",
+        "edges": "0-2,4-13,15-27,29-31,33-39,41-68,70-78,80-81,83-120",
+        "expanded": "",
+        "units": "",
+        "cards": "0-3",
+        "outlined": "",
+        "labels": ""
+      },
+      "clash": {
+        "blocks": "0,4-6,9,12,19-21,23-24,46,51-53,55-60,64-65,67-69,71,76,78,84-85,88-89,102-104,116-117,119-123,125-132,134-138,140-141,144-149,151-152,155,157,159-165,167-170,172-177,180,182-185,192-198,200-202,209-210,212-213,215-216,218-220,223-234,236,239-247,249,251-252,254,256-259,271,273-274",
+        "edges": "0-2,4-13,15-21",
+        "expanded": "0-2,4-13,15-21",
+        "units": "Agreement1:0-1 Agreement10:0,2-5 Agreement3:0-1,3 Agreement5:2 Agreement6:0 Agreement7:0-1 Agreement8:0-1 Evidence10:1 Evidence11:1 Evidence3:0 Evidence4:0 Evidence5:1 Evidence6:0 Ignoring10:0 Ignoring4:0 Ignoring5:0-2 Ignoring6:0 Ignoring7:0-1 Inadequacy11:0 Inadequacy3:0 Inadequacy4:0-1 Inadequacy5:0 Inadequacy6:0 Inadequacy7:0-1 Reasoning1:1 Reasoning10:0,2-6,8,11-16 Reasoning11:3 Reasoning3:0-3 Reasoning4:0-2 Reasoning5:0-5 Reasoning6:0-2 Reasoning7:0-3 Reasoning8:0-1",
+        "cards": "0-3",
+        "outlined": "0",
+        "labels": "Value Prioritization"
+      },
+      "theme": {
+        "blocks": "0,19,21,147,202",
+        "edges": "0-2,4",
+        "expanded": "0-2,4",
+        "units": "Agreement8:1 Ignoring6:0 Inadequacy6:0 Reasoning6:2 Reasoning8:1",
+        "cards": "0-3",
+        "outlined": "0",
+        "labels": "Value Prioritization / Chief Factor"
+      },
+      "pinned theme + chord": {
+        "blocks": "0,19,21,147,202",
+        "edges": "0-2,4",
+        "expanded": "0-2,4",
+        "units": "Agreement8:1 Ignoring6:0 Inadequacy6:0 Reasoning6:2 Reasoning8:1",
+        "cards": "0-3",
+        "outlined": "2-3",
+        "labels": "Chief Factor / Decision-Making Approach"
+      },
+      "pie": {
+        "blocks": "8,11,13-16,18,32,43",
+        "edges": "0-2,4",
+        "expanded": "0-2,4",
+        "units": "Ignoring1:0 Reasoning1:0",
+        "cards": "4-46",
+        "outlined": "8,11,13-16,18,32,43",
+        "labels": "Chief Factor / Decision-Making Approach"
+      },
+      "pie off": {
+        "blocks": "8,11,13-16,18,32,43",
+        "edges": "0-2,4",
+        "expanded": "0-2,4",
+        "units": "Ignoring1:0 Reasoning1:0",
+        "cards": "4-46",
+        "outlined": "8,11,13-16,18,32,43",
+        "labels": "Chief Factor / Decision-Making Approach"
+      },
+      "reset pie": {
+        "blocks": "",
+        "edges": "0-2,4-13,15-27,29-31,33-39,41-68,70-78,80-81,83-120",
+        "expanded": "",
+        "units": "",
+        "cards": "0-3",
+        "outlined": "",
+        "labels": ""
+      },
+      "strategy unit": {
+        "blocks": "25",
+        "edges": "30-31",
+        "expanded": "30-31",
+        "units": "Inadequacy1:0",
+        "cards": "4-46",
+        "outlined": "25",
+        "labels": ""
+      },
+      "pattern": {
+        "blocks": "25,104,147,267",
+        "edges": "2,4,15-16,53-54,78,83-84",
+        "expanded": "2,4,15-16,53-54,78,83-84",
+        "units": "Ignoring11:0 Ignoring4:0 Ignoring6:0 Inadequacy4:1 Inadequacy6:0 Reasoning11:0 Reasoning4:2 Reasoning6:2",
+        "cards": "4-46",
+        "outlined": "25",
+        "labels": ""
+      },
+      "pattern off": {
+        "blocks": "25,104,147,267",
+        "edges": "2,4,15-16,53-54,78,83-84",
+        "expanded": "2,4,15-16,53-54,78,83-84",
+        "units": "Ignoring11:0 Ignoring4:0 Ignoring6:0 Inadequacy4:1 Inadequacy6:0 Reasoning11:0 Reasoning4:2 Reasoning6:2",
+        "cards": "4-46",
+        "outlined": "25",
+        "labels": ""
+      },
+      "reset strategy": {
+        "blocks": "",
+        "edges": "0-2,4-13,15-27,29-31,33-39,41-68,70-78,80-81,83-120",
+        "expanded": "",
+        "units": "",
+        "cards": "0-3",
+        "outlined": "",
+        "labels": ""
+      },
+      "theme sector": {
+        "blocks": "0,19,21,147,202",
+        "edges": "0-2,4",
+        "expanded": "0-2,4",
+        "units": "Agreement8:1 Ignoring6:0 Inadequacy6:0 Reasoning6:2 Reasoning8:1",
+        "cards": "0-3",
+        "outlined": "0",
+        "labels": "Value Prioritization / Chief Factor"
+      },
+      "theme sector off": {
+        "blocks": "",
+        "edges": "0-2,4-13,15-27,29-31,33-39,41-68,70-78,80-81,83-120",
+        "expanded": "",
+        "units": "",
+        "cards": "0-3",
+        "outlined": "",
+        "labels": ""
+      }
+    },
+    "cross-view switches": {
+      "unit to prime": {
+        "blocks": "25",
+        "edges": "30-31",
+        "expanded": "30-31",
+        "units": "Inadequacy1:0",
+        "cards": "4-46",
+        "outlined": "25",
+        "labels": ""
+      },
+      "theme from block": {
+        "blocks": "0,4-6,9,12,19-21,23-24,46,51-53,55-60,64-65,67-69,71,76,78,84-85,88-89,102-104,116-117,119-123,125-132,134-138,140-141,144-149,151-152,155,157,159-165,167-170,172-177,180,182-185,192-198,200-202,209-210,212-213,215-216,218-220,223-234,236,239-247,249,251-252,254,256-259,271,273-274",
+        "edges": "0-2,4",
+        "expanded": "0-2,4",
+        "units": "Agreement1:0-1 Agreement10:0,2-5 Agreement3:0-1,3 Agreement5:2 Agreement6:0 Agreement7:0-1 Agreement8:0-1 Evidence10:1 Evidence11:1 Evidence3:0 Evidence4:0 Evidence5:1 Evidence6:0 Ignoring10:0 Ignoring4:0 Ignoring5:0-2 Ignoring6:0 Ignoring7:0-1 Inadequacy11:0 Inadequacy3:0 Inadequacy4:0-1 Inadequacy5:0 Inadequacy6:0 Inadequacy7:0-1 Reasoning1:1 Reasoning10:0,2-6,8,11-16 Reasoning11:3 Reasoning3:0-3 Reasoning4:0-2 Reasoning5:0-5 Reasoning6:0-2 Reasoning7:0-3 Reasoning8:0-1",
+        "cards": "0-3",
+        "outlined": "0",
+        "labels": "Value Prioritization / Chief Factor"
+      },
+      "clear": {
+        "blocks": "",
+        "edges": "0-2,4-13,15-27,29-31,33-39,41-68,70-78,80-81,83-120",
+        "expanded": "",
+        "units": "",
+        "cards": "0-3",
+        "outlined": "",
+        "labels": ""
+      },
+      "clash": {
+        "blocks": "0,4-6,9,12,19-21,23-24,46,51-53,55-60,64-65,67-69,71,76,78,84-85,88-89,102-104,116-117,119-123,125-132,134-138,140-141,144-149,151-152,155,157,159-165,167-170,172-177,180,182-185,192-198,200-202,209-210,212-213,215-216,218-220,223-234,236,239-247,249,251-252,254,256-259,271,273-274",
+        "edges": "0-2,4-13,15-21",
+        "expanded": "0-2,4-13,15-21",
+        "units": "Agreement1:0-1 Agreement10:0,2-5 Agreement3:0-1,3 Agreement5:2 Agreement6:0 Agreement7:0-1 Agreement8:0-1 Evidence10:1 Evidence11:1 Evidence3:0 Evidence4:0 Evidence5:1 Evidence6:0 Ignoring10:0 Ignoring4:0 Ignoring5:0-2 Ignoring6:0 Ignoring7:0-1 Inadequacy11:0 Inadequacy3:0 Inadequacy4:0-1 Inadequacy5:0 Inadequacy6:0 Inadequacy7:0-1 Reasoning1:1 Reasoning10:0,2-6,8,11-16 Reasoning11:3 Reasoning3:0-3 Reasoning4:0-2 Reasoning5:0-5 Reasoning6:0-2 Reasoning7:0-3 Reasoning8:0-1",
+        "cards": "0-3",
+        "outlined": "0",
+        "labels": "Value Prioritization"
+      },
+      "theme on": {
+        "blocks": "0,19,21,147,202",
+        "edges": "0-2,4",
+        "expanded": "0-2,4",
+        "units": "Agreement8:1 Ignoring6:0 Inadequacy6:0 Reasoning6:2 Reasoning8:1",
+        "cards": "0-3",
+        "outlined": "0",
+        "labels": "Value Prioritization / Chief Factor"
+      },
+      "theme off": {
+        "blocks": "",
+        "edges": "",
+        "expanded": "",
+        "units": "",
+        "cards": "0-3",
+        "outlined": "0",
+        "labels": "Value Prioritization"
+      },
+      "clash off": {
+        "blocks": "",
+        "edges": "0-2,4-13,15-27,29-31,33-39,41-68,70-78,80-81,83-120",
+        "expanded": "",
+        "units": "",
+        "cards": "0-3",
+        "outlined": "",
+        "labels": ""
+      },
+      "initial pattern": {
+        "blocks": "104,147,267",
+        "edges": "0-2,4-13,15-27,29-31,33-39,41-68,70-78,80-81,83-120",
+        "expanded": "",
+        "units": "Ignoring11:0 Ignoring4:0 Ignoring6:0 Inadequacy4:1 Inadequacy6:0 Reasoning11:0 Reasoning4:2 Reasoning6:2",
+        "cards": "0-3",
+        "outlined": "",
+        "labels": ""
+      },
+      "then unit": {
+        "blocks": "25",
+        "edges": "30-31",
+        "expanded": "30-31",
+        "units": "Inadequacy1:0",
+        "cards": "4-46",
+        "outlined": "25",
+        "labels": ""
+      },
+      "then pie": {
+        "blocks": "",
+        "edges": "0-2,4-13,15-27,29-31,33-39,41-68,70-78,80-81,83-120",
+        "expanded": "",
+        "units": "",
+        "cards": "0-3",
+        "outlined": "",
+        "labels": ""
+      },
+      "then pie off": {
+        "blocks": "4-46",
+        "edges": "0-2,5-7,22-25,30-31,33-34,41-50,80-81,85-88,116",
+        "expanded": "0-2,5-7,22-25,30-31,33-34,41-50,80-81,85-88,116",
+        "units": "Agreement1:0-1 Evidence1:0 Ignoring1:0 Inadequacy1:0-1 Reasoning1:0-4",
+        "cards": "4-46",
+        "outlined": "",
+        "labels": ""
+      }
+    },
+    "cross-examination": {
+      "chooseSession": {
+        "blocks": "4-46",
+        "edges": "0-2,5-7,22-25,30-31,33-34,41-50,80-81,85-88,116",
+        "expanded": "0-2,5-7,22-25,30-31,33-34,41-50,80-81,85-88,116",
+        "units": "Agreement1:0-1 Evidence1:0 Ignoring1:0 Inadequacy1:0-1 Reasoning1:0-4",
+        "cards": "4-46",
+        "outlined": "",
+        "labels": ""
+      },
+      "chooseTurn": {
+        "blocks": "8-10",
+        "edges": "5,41-42",
+        "expanded": "5,41-42",
+        "units": "",
+        "cards": "4-46",
+        "outlined": "",
+        "labels": ""
+      },
+      "chooseBlock": {
+        "blocks": "8",
+        "edges": "41-42",
+        "expanded": "41-42",
+        "units": "",
+        "cards": "4-46",
+        "outlined": "8",
+        "labels": ""
+      },
+      "other turn": {
+        "blocks": "12-14",
+        "edges": "5-6,43-45",
+        "expanded": "5-6,43-45",
+        "units": "",
+        "cards": "4-46",
+        "outlined": "8",
+        "labels": ""
+      },
+      "other block": {
+        "blocks": "13",
+        "edges": "43-44",
+        "expanded": "43-44",
+        "units": "",
+        "cards": "4-46",
+        "outlined": "13",
+        "labels": ""
+      },
+      "other session": {
+        "blocks": "144-148",
+        "edges": "2,4,13,15-16,27,29,112-114",
+        "expanded": "2,4,13,15-16,27,29,112-114",
+        "units": "Agreement6:0 Evidence6:0 Ignoring6:0 Inadequacy6:0 Reasoning6:0-2",
+        "cards": "144-148",
+        "outlined": "",
+        "labels": ""
+      },
+      "another turn": {
+        "blocks": "144-148",
+        "edges": "2,4,13,15-16,27,29,112-114",
+        "expanded": "2,4,13,15-16,27,29,112-114",
+        "units": "Agreement6:0 Evidence6:0 Ignoring6:0 Inadequacy6:0 Reasoning6:0-2",
+        "cards": "144-148",
+        "outlined": "",
+        "labels": ""
+      },
+      "another block": {
+        "blocks": "144",
+        "edges": "27,29",
+        "expanded": "27,29",
+        "units": "Evidence6:0 Reasoning6:0",
+        "cards": "144-148",
+        "outlined": "144",
+        "labels": ""
+      },
+      "back": {
+        "blocks": "4-46",
+        "edges": "0-2,5-7,22-25,30-31,33-34,41-50,80-81,85-88,116",
+        "expanded": "0-2,5-7,22-25,30-31,33-34,41-50,80-81,85-88,116",
+        "units": "Agreement1:0-1 Evidence1:0 Ignoring1:0 Inadequacy1:0-1 Reasoning1:0-4",
+        "cards": "4-46",
+        "outlined": "",
+        "labels": ""
+      }
+    }
+  },
+  "5f9e7791-84a5-48b4-8830-f4f262b46fff": {
+    "drill and toggle": {
+      "initial": {
+        "blocks": "",
+        "edges": "0-5,7,9-14,17-41,44-50,52-58",
+        "expanded": "",
+        "units": "",
+        "cards": "0-9",
+        "outlined": "",
+        "labels": ""
+      },
+      "session": {
+        "blocks": "29-46",
+        "edges": "0-2,9-10,26-32,34-36,47-48",
+        "expanded": "0-2,9-10,26-32,34-36,47-48",
+        "units": "Agreement2:0-1 Evidence2:0 Ignoring2:0-1 Inadequacy2:0-1 Reasoning2:0-5",
+        "cards": "29-46",
+        "outlined": "",
+        "labels": ""
+      },
+      "turn": {
+        "blocks": "29-46",
+        "edges": "0-2,9-10,26-32,34-36,47-48",
+        "expanded": "0-2,9-10,26-32,34-36,47-48",
+        "units": "Agreement2:0-1 Evidence2:0 Ignoring2:0-1 Inadequacy2:0-1 Reasoning2:0-5",
+        "cards": "29-46",
+        "outlined": "",
+        "labels": ""
+      },
+      "block": {
+        "blocks": "30",
+        "edges": "26-27",
+        "expanded": "26-27",
+        "units": "Ignoring2:0",
+        "cards": "29-46",
+        "outlined": "30",
+        "labels": ""
+      },
+      "block off": {
+        "blocks": "29-46",
+        "edges": "0-2,9-10,26-32,34-36,47-48",
+        "expanded": "0-2,9-10,26-32,34-36,47-48",
+        "units": "Agreement2:0-1 Evidence2:0 Ignoring2:0-1 Inadequacy2:0-1 Reasoning2:0-5",
+        "cards": "29-46",
+        "outlined": "",
+        "labels": ""
+      },
+      "reset arc": {
+        "blocks": "",
+        "edges": "0-5,7,9-14,17-41,44-50,52-58",
+        "expanded": "",
+        "units": "",
+        "cards": "0-9",
+        "outlined": "",
+        "labels": ""
+      },
+      "clash": {
+        "blocks": "1,5,10-14,16,19,24-25,27,29,31-38,44-45,50-51,59-60,67-68,71,75-79,84,92-93,98-103",
+        "edges": "0-5,7,9-13",
+        "expanded": "0-5,7,9-13",
+        "units": "Agreement1:0,2 Agreement2:0 Agreement5:0-1 Agreement7:0 Evidence1:0 Evidence2:0 Evidence3:0 Evidence5:0-1,3 Evidence6:0 Ignoring1:0-1 Ignoring2:1 Ignoring4:0 Ignoring6:0 Inadequacy2:1 Inadequacy3:1 Inadequacy6:0-1 Inadequacy7:0-1 Reasoning1:0-1,4-5 Reasoning2:0-2,5 Reasoning3:1-2 Reasoning4:2,4 Reasoning5:0-1,3 Reasoning6:0-1 Reasoning7:0",
+        "cards": "0-9",
+        "outlined": "1,5",
+        "labels": "Interpretation of the motion"
+      },
+      "theme": {
+        "blocks": "1,32-34,67,92",
+        "edges": "0-3",
+        "expanded": "0-3",
+        "units": "Ignoring6:0 Inadequacy6:0 Reasoning2:0 Reasoning6:0",
+        "cards": "0-9",
+        "outlined": "1,5",
+        "labels": "Interpretation of the motion / Debate framing"
+      },
+      "pinned theme + chord": {
+        "blocks": "1,32-34,67,92",
+        "edges": "0-3",
+        "expanded": "0-3",
+        "units": "Ignoring6:0 Inadequacy6:0 Reasoning2:0 Reasoning6:0",
+        "cards": "0-9",
+        "outlined": "3,5",
+        "labels": "Debate framing / Burden of proof"
+      },
+      "pie": {
+        "blocks": "10-28",
+        "edges": "0-3",
+        "expanded": "0-3",
+        "units": "Agreement1:0-2 Evidence1:0-1 Ignoring1:0-1 Inadequacy1:0 Reasoning1:0-5",
+        "cards": "10-28",
+        "outlined": "11-14,16",
+        "labels": "Debate framing / Burden of proof"
+      },
+      "pie off": {
+        "blocks": "10-28",
+        "edges": "0-3",
+        "expanded": "0-3",
+        "units": "Agreement1:0-2 Evidence1:0-1 Ignoring1:0-1 Inadequacy1:0 Reasoning1:0-5",
+        "cards": "10-28",
+        "outlined": "11-14,16",
+        "labels": "Debate framing / Burden of proof"
+      },
+      "reset pie": {
+        "blocks": "",
+        "edges": "0-5,7,9-14,17-41,44-50,52-58",
+        "expanded": "",
+        "units": "",
+        "cards": "0-9",
+        "outlined": "",
+        "labels": ""
+      },
+      "strategy unit": {
+        "blocks": "17",
+        "edges": "14,17,37",
+        "expanded": "14,17,37",
+        "units": "Evidence1:1 Inadequacy1:0 Reasoning1:3",
+        "cards": "10-28",
+        "outlined": "17",
+        "labels": ""
+      },
+      "pattern": {
+        "blocks": "17,53,64,101",
+        "edges": "41,44,56-57",
+        "expanded": "41,44,56-57",
+        "units": "Agreement3:0 Agreement4:1 Agreement7:0 Inadequacy3:2 Inadequacy4:0 Inadequacy7:1 Reasoning3:4 Reasoning4:1",
+        "cards": "10-28",
+        "outlined": "17",
+        "labels": ""
+      },
+      "pattern off": {
+        "blocks": "17,53,64,101",
+        "edges": "41,44,56-57",
+        "expanded": "41,44,56-57",
+        "units": "Agreement3:0 Agreement4:1 Agreement7:0 Inadequacy3:2 Inadequacy4:0 Inadequacy7:1 Reasoning3:4 Reasoning4:1",
+        "cards": "10-28",
+        "outlined": "17",
+        "labels": ""
+      },
+      "reset strategy": {
+        "blocks": "",
+        "edges": "0-5,7,9-14,17-41,44-50,52-58",
+        "expanded": "",
+        "units": "",
+        "cards": "0-9",
+        "outlined": "",
+        "labels": ""
+      },
+      "theme sector": {
+        "blocks": "1,32-34,67,92",
+        "edges": "0-3",
+        "expanded": "0-3",
+        "units": "Ignoring6:0 Inadequacy6:0 Reasoning2:0 Reasoning6:0",
+        "cards": "0-9",
+        "outlined": "1,5",
+        "labels": "Interpretation of the motion / Debate framing"
+      },
+      "theme sector off": {
+        "blocks": "",
+        "edges": "0-5,7,9-14,17-41,44-50,52-58",
+        "expanded": "",
+        "units": "",
+        "cards": "0-9",
+        "outlined": "",
+        "labels": ""
+      }
+    },
+    "cross-view switches": {
+      "unit to prime": {
+        "blocks": "17",
+        "edges": "14,17,37",
+        "expanded": "14,17,37",
+        "units": "Evidence1:1 Inadequacy1:0 Reasoning1:3",
+        "cards": "10-28",
+        "outlined": "17",
+        "labels": ""
+      },
+      "theme from block": {
+        "blocks": "1,5,10-14,16,19,24-25,27,29,31-38,44-45,50-51,59-60,67-68,71,75-79,84,92-93,98-103",
+        "edges": "0-3",
+        "expanded": "0-3",
+        "units": "Agreement1:0,2 Agreement2:0 Agreement5:0-1 Agreement7:0 Evidence1:0 Evidence2:0 Evidence3:0 Evidence5:0-1,3 Evidence6:0 Ignoring1:0-1 Ignoring2:1 Ignoring4:0 Ignoring6:0 Inadequacy2:1 Inadequacy3:1 Inadequacy6:0-1 Inadequacy7:0-1 Reasoning1:0-1,4-5 Reasoning2:0-2,5 Reasoning3:1-2 Reasoning4:2,4 Reasoning5:0-1,3 Reasoning6:0-1 Reasoning7:0",
+        "cards": "0-9",
+        "outlined": "1,5",
+        "labels": "Interpretation of the motion / Debate framing"
+      },
+      "clear": {
+        "blocks": "",
+        "edges": "0-5,7,9-14,17-41,44-50,52-58",
+        "expanded": "",
+        "units": "",
+        "cards": "0-9",
+        "outlined": "",
+        "labels": ""
+      },
+      "clash": {
+        "blocks": "1,5,10-14,16,19,24-25,27,29,31-38,44-45,50-51,59-60,67-68,71,75-79,84,92-93,98-103",
+        "edges": "0-5,7,9-13",
+        "expanded": "0-5,7,9-13",
+        "units": "Agreement1:0,2 Agreement2:0 Agreement5:0-1 Agreement7:0 Evidence1:0 Evidence2:0 Evidence3:0 Evidence5:0-1,3 Evidence6:0 Ignoring1:0-1 Ignoring2:1 Ignoring4:0 Ignoring6:0 Inadequacy2:1 Inadequacy3:1 Inadequacy6:0-1 Inadequacy7:0-1 Reasoning1:0-1,4-5 Reasoning2:0-2,5 Reasoning3:1-2 Reasoning4:2,4 Reasoning5:0-1,3 Reasoning6:0-1 Reasoning7:0",
+        "cards": "0-9",
+        "outlined": "1,5",
+        "labels": "Interpretation of the motion"
+      },
+      "theme on": {
+        "blocks": "1,32-34,67,92",
+        "edges": "0-3",
+        "expanded": "0-3",
+        "units": "Ignoring6:0 Inadequacy6:0 Reasoning2:0 Reasoning6:0",
+        "cards": "0-9",
+        "outlined": "1,5",
+        "labels": "Interpretation of the motion / Debate framing"
+      },
+      "theme off": {
+        "blocks": "",
+        "edges": "",
+        "expanded": "",
+        "units": "",
+        "cards": "0-9",
+        "outlined": "1,5",
+        "labels": "Interpretation of the motion"
+      },
+      "clash off": {
+        "blocks": "",
+        "edges": "0-5,7,9-14,17-41,44-50,52-58",
+        "expanded": "",
+        "units": "",
+        "cards": "0-9",
+        "outlined": "",
+        "labels": ""
+      },
+      "initial pattern": {
+        "blocks": "53,64,101",
+        "edges": "0-5,7,9-14,17-41,44-50,52-58",
+        "expanded": "",
+        "units": "Agreement3:0 Agreement4:1 Agreement7:0 Inadequacy3:2 Inadequacy4:0 Inadequacy7:1 Reasoning3:4 Reasoning4:1",
+        "cards": "0-9",
+        "outlined": "",
+        "labels": ""
+      },
+      "then unit": {
+        "blocks": "17",
+        "edges": "14,17,37",
+        "expanded": "14,17,37",
+        "units": "Evidence1:1 Inadequacy1:0 Reasoning1:3",
+        "cards": "10-28",
+        "outlined": "17",
+        "labels": ""
+      },
+      "then pie": {
+        "blocks": "",
+        "edges": "0-5,7,9-14,17-41,44-50,52-58",
+        "expanded": "",
+        "units": "",
+        "cards": "0-9",
+        "outlined": "",
+        "labels": ""
+      },
+      "then pie off": {
+        "blocks": "10-28",
+        "edges": "4-5,7,14,17,37-40,55",
+        "expanded": "4-5,7,14,17,37-40,55",
+        "units": "Agreement1:0-2 Evidence1:0-1 Ignoring1:0-1 Inadequacy1:0 Reasoning1:0-5",
+        "cards": "10-28",
+        "outlined": "",
+        "labels": ""
+      }
+    }
+  },
+  "b198af96-8175-427b-98f4-cfc4d14c28ea": {
+    "drill and toggle": {
+      "initial": {
+        "blocks": "",
+        "edges": "0-4,6-9,12-16,18-29,31-70",
+        "expanded": "",
+        "units": "",
+        "cards": "0-3",
+        "outlined": "",
+        "labels": ""
+      },
+      "session": {
+        "blocks": "11-20",
+        "edges": "0-3,9,12,21-26,54-56",
+        "expanded": "0-3,9,12,21-26,54-56",
+        "units": "Evidence2:0 Ignoring2:0 Reasoning2:0",
+        "cards": "11-20",
+        "outlined": "",
+        "labels": ""
+      },
+      "turn": {
+        "blocks": "11-20",
+        "edges": "0-3,9,12,21-26,54-56",
+        "expanded": "0-3,9,12,21-26,54-56",
+        "units": "Evidence2:0 Ignoring2:0 Reasoning2:0",
+        "cards": "11-20",
+        "outlined": "",
+        "labels": ""
+      },
+      "block": {
+        "blocks": "12",
+        "edges": "",
+        "expanded": "",
+        "units": "",
+        "cards": "11-20",
+        "outlined": "12",
+        "labels": ""
+      },
+      "block off": {
+        "blocks": "11-20",
+        "edges": "0-3,9,12,21-26,54-56",
+        "expanded": "0-3,9,12,21-26,54-56",
+        "units": "Evidence2:0 Ignoring2:0 Reasoning2:0",
+        "cards": "11-20",
+        "outlined": "",
+        "labels": ""
+      },
+      "reset arc": {
+        "blocks": "",
+        "edges": "0-4,6-9,12-16,18-29,31-70",
+        "expanded": "",
+        "units": "",
+        "cards": "0-3",
+        "outlined": "",
+        "labels": ""
+      },
+      "clash": {
+        "blocks": "0,2-3,5-6,8-27,29,31-32,34-73",
+        "edges": "0-4,6-9,12-16,18-20",
+        "expanded": "0-4,6-9,12-16,18-20",
+        "units": "Agreement6:0-1 Evidence2:0 Evidence5:0 Evidence6:0 Evidence7:0 Ignoring2:0 Ignoring6:0 Ignoring7:0 Inadequacy5:0 Inadequacy7:0 Reasoning1:0 Reasoning2:0 Reasoning5:0-1 Reasoning6:0-1 Reasoning7:0-2",
+        "cards": "0-3",
+        "outlined": "0,2-3",
+        "labels": "AI as Existential Threat"
+      },
+      "theme": {
+        "blocks": "0,13,16-17,51-52",
+        "edges": "0-4",
+        "expanded": "0-4",
+        "units": "Agreement6:0 Reasoning6:0",
+        "cards": "0-3",
+        "outlined": "0,2-3",
+        "labels": "AI as Existential Threat / Doom"
+      },
+      "pinned theme + chord": {
+        "blocks": "0,13,16-17,51-52",
+        "edges": "0-4",
+        "expanded": "0-4",
+        "units": "Agreement6:0 Reasoning6:0",
+        "cards": "0-3",
+        "outlined": "2-3",
+        "labels": "Doom / Human Control over AI"
+      },
+      "pie": {
+        "blocks": "4-10",
+        "edges": "7-9,65-68",
+        "expanded": "7-9,65-68",
+        "units": "Reasoning1:0",
+        "cards": "4-10",
+        "outlined": "",
+        "labels": ""
+      },
+      "pie off": {
+        "blocks": "4-10",
+        "edges": "0-4,6-9,12-16,18-29,31-70",
+        "expanded": "7-9,65-68",
+        "units": "Reasoning1:0",
+        "cards": "0-3",
+        "outlined": "",
+        "labels": ""
+      },
+      "reset pie": {
+        "blocks": "",
+        "edges": "0-4,6-9,12-16,18-29,31-70",
+        "expanded": "",
+        "units": "",
+        "cards": "0-3",
+        "outlined": "",
+        "labels": ""
+      },
+      "strategy unit": {
+        "blocks": "19",
+        "edges": "9,12,55",
+        "expanded": "9,12,55",
+        "units": "Evidence2:0 Ignoring2:0 Reasoning2:0",
+        "cards": "11-20",
+        "outlined": "19",
+        "labels": ""
+      },
+      "pattern": {
+        "blocks": "19,56,67",
+        "edges": "9,12,37-38,55",
+        "expanded": "9,12,37-38,55",
+        "units": "Agreement6:1 Evidence2:0 Evidence6:0 Ignoring2:0 Ignoring6:0 Ignoring7:0 Reasoning2:0 Reasoning6:1 Reasoning7:1",
+        "cards": "11-20",
+        "outlined": "19",
+        "labels": ""
+      },
+      "pattern off": {
+        "blocks": "19,56,67",
+        "edges": "9,12,37-38,55",
+        "expanded": "9,12,37-38,55",
+        "units": "Agreement6:1 Evidence2:0 Evidence6:0 Ignoring2:0 Ignoring6:0 Ignoring7:0 Reasoning2:0 Reasoning6:1 Reasoning7:1",
+        "cards": "11-20",
+        "outlined": "19",
+        "labels": ""
+      },
+      "reset strategy": {
+        "blocks": "",
+        "edges": "0-4,6-9,12-16,18-29,31-70",
+        "expanded": "",
+        "units": "",
+        "cards": "0-3",
+        "outlined": "",
+        "labels": ""
+      },
+      "theme sector": {
+        "blocks": "0,13,16-17,51-52",
+        "edges": "0-4",
+        "expanded": "0-4",
+        "units": "Agreement6:0 Reasoning6:0",
+        "cards": "0-3",
+        "outlined": "0,2-3",
+        "labels": "AI as Existential Threat / Doom"
+      },
+      "theme sector off": {
+        "blocks": "",
+        "edges": "0-4,6-9,12-16,18-29,31-70",
+        "expanded": "",
+        "units": "",
+        "cards": "0-3",
+        "outlined": "",
+        "labels": ""
+      }
+    },
+    "cross-view switches": {
+      "unit to prime": {
+        "blocks": "19",
+        "edges": "9,12,55",
+        "expanded": "9,12,55",
+        "units": "Evidence2:0 Ignoring2:0 Reasoning2:0",
+        "cards": "11-20",
+        "outlined": "19",
+        "labels": ""
+      },
+      "theme from block": {
+        "blocks": "0,2-3,5-6,8-27,29,31-32,34-73",
+        "edges": "0-4",
+        "expanded": "0-4",
+        "units": "Agreement6:0-1 Evidence2:0 Evidence5:0 Evidence6:0 Evidence7:0 Ignoring2:0 Ignoring6:0 Ignoring7:0 Inadequacy5:0 Inadequacy7:0 Reasoning1:0 Reasoning2:0 Reasoning5:0-1 Reasoning6:0-1 Reasoning7:0-2",
+        "cards": "0-3",
+        "outlined": "0,2-3",
+        "labels": "AI as Existential Threat / Doom"
+      },
+      "clear": {
+        "blocks": "",
+        "edges": "0-4,6-9,12-16,18-29,31-70",
+        "expanded": "",
+        "units": "",
+        "cards": "0-3",
+        "outlined": "",
+        "labels": ""
+      },
+      "clash": {
+        "blocks": "0,2-3,5-6,8-27,29,31-32,34-73",
+        "edges": "0-4,6-9,12-16,18-20",
+        "expanded": "0-4,6-9,12-16,18-20",
+        "units": "Agreement6:0-1 Evidence2:0 Evidence5:0 Evidence6:0 Evidence7:0 Ignoring2:0 Ignoring6:0 Ignoring7:0 Inadequacy5:0 Inadequacy7:0 Reasoning1:0 Reasoning2:0 Reasoning5:0-1 Reasoning6:0-1 Reasoning7:0-2",
+        "cards": "0-3",
+        "outlined": "0,2-3",
+        "labels": "AI as Existential Threat"
+      },
+      "theme on": {
+        "blocks": "0,13,16-17,51-52",
+        "edges": "0-4",
+        "expanded": "0-4",
+        "units": "Agreement6:0 Reasoning6:0",
+        "cards": "0-3",
+        "outlined": "0,2-3",
+        "labels": "AI as Existential Threat / Doom"
+      },
+      "theme off": {
+        "blocks": "",
+        "edges": "",
+        "expanded": "",
+        "units": "",
+        "cards": "0-3",
+        "outlined": "0,2-3",
+        "labels": "AI as Existential Threat"
+      },
+      "clash off": {
+        "blocks": "",
+        "edges": "0-4,6-9,12-16,18-29,31-70",
+        "expanded": "",
+        "units": "",
+        "cards": "0-3",
+        "outlined": "",
+        "labels": ""
+      },
+      "initial pattern": {
+        "blocks": "19,56,67",
+        "edges": "0-4,6-9,12-16,18-29,31-70",
+        "expanded": "",
+        "units": "Agreement6:1 Evidence2:0 Evidence6:0 Ignoring2:0 Ignoring6:0 Ignoring7:0 Reasoning2:0 Reasoning6:1 Reasoning7:1",
+        "cards": "0-3",
+        "outlined": "",
+        "labels": ""
+      },
+      "then unit": {
+        "blocks": "19",
+        "edges": "9,12,55",
+        "expanded": "9,12,55",
+        "units": "Evidence2:0 Ignoring2:0 Reasoning2:0",
+        "cards": "11-20",
+        "outlined": "19",
+        "labels": ""
+      },
+      "then pie": {
+        "blocks": "4-10,19",
+        "edges": "7-9,65-68",
+        "expanded": "7-9,65-68",
+        "units": "Reasoning1:0",
+        "cards": "4-10",
+        "outlined": "",
+        "labels": ""
+      },
+      "then pie off": {
+        "blocks": "",
+        "edges": "0-4,6-9,12-16,18-29,31-70",
+        "expanded": "",
+        "units": "",
+        "cards": "0-3",
+        "outlined": "",
+        "labels": ""
+      }
+    }
+  }
+}

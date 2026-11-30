@@ -1,0 +1,2466 @@
+{
+  "affirmative": "Artificial Intelligence Poses an Existential Threat",
+  "negative": "Artificial Intelligence Does not Pose an Existential Threat",
+  "translations": {},
+  "config": {
+    "x0": 640,
+    "y0": 780,
+    "a0": 120,
+    "b": 9.1827,
+    "a": [
+      221.389,
+      291.155,
+      351.2462,
+      415.9598,
+      485.6183,
+      546.2469,
+      606.8756,
+      675.7817
+    ],
+    "r": [
+      34.5068,
+      35.2592,
+      24.832,
+      39.8816,
+      29.7769,
+      30.8518,
+      29.7769,
+      39.1292
+    ],
+    "thetaStart": [
+      0.6999,
+      1.9892,
+      2.9705,
+      3.5398,
+      4.3108,
+      4.8042,
+      5.2593,
+      5.6554
+    ],
+    "thetaEnd": [
+      1.9892,
+      2.9705,
+      3.5398,
+      4.3108,
+      4.8042,
+      5.2593,
+      5.6554,
+      6.124
+    ]
+  },
+  "graphs": [
+    {
+      "edgesId": [
+        "42f8c782-467d-4598-a999-f8a4a6aaff25",
+        "6ae2fa29-94e8-4f85-8fcb-6bc021e1a93e",
+        "7baf95cd-e20c-4baf-be65-ee071f4e728d",
+        "cf02d4da-b70f-4f9b-b386-f667433c2605",
+        "79550d40-4a5f-420a-9eb8-cab0b8a3c06e",
+        "264c526e-7ad5-42b1-9ab2-a36e0c6b538b"
+      ],
+      "flashpoint": "AI as Existential Threat",
+      "theme": {
+        "content": "Doom",
+        "explain": "They focus on a looming catastrophic threat from advanced AI."
+      },
+      "proWord": {
+        "content": "Urgent",
+        "explain": "Pro side insists immediate caution is critical."
+      },
+      "conWord": {
+        "content": "Doubt",
+        "explain": "Con side sees the threat as uncertain or overstated."
+      }
+    },
+    {
+      "edgesId": [
+        "82704430-6b5a-427b-8cc7-3b6c88f86493",
+        "cab79604-d411-4678-bfc8-cdbc6caeb420",
+        "e685edc1-43df-4e07-98a2-10fd0c081b2f",
+        "7e80fad5-f78f-47c9-a538-2faddfb2838f",
+        "8d83e429-1bf0-41fd-a7b2-ca890f5fd181",
+        "68a3529f-0c96-4dad-b94f-8cd3c9adfb2d",
+        "c499cfec-3cd7-4bdc-80a1-c68f3bed27d4",
+        "4fb19d85-6c91-4f49-abf3-b22b29ae7bff",
+        "7bfc243f-c242-433e-91d5-de4bea103362",
+        "b448b62f-65db-4832-824a-814c36156262",
+        "8b72a344-bb12-4497-9710-de1ce40356d3",
+        "154e40df-0ef0-449d-9446-fabe406367c7",
+        "ae50c329-889e-4f7c-b43e-1acb0be6a551"
+      ],
+      "flashpoint": "AI as Existential Threat",
+      "theme": {
+        "content": "Alignment Problem",
+        "explain": "They debate the challenge of programming AI with human values."
+      },
+      "proWord": {
+        "content": "Peril",
+        "explain": "Pro warns of catastrophic outcomes from misaligned AI."
+      },
+      "conWord": {
+        "content": "Manage",
+        "explain": "Con believes alignment is feasible with oversight."
+      }
+    },
+    {
+      "edgesId": [
+        "1ffcd3bd-31b3-4246-b228-d9c4026b6bb5",
+        "79550d40-4a5f-420a-9eb8-cab0b8a3c06e",
+        "264c526e-7ad5-42b1-9ab2-a36e0c6b538b",
+        "0839f52c-aeab-45a9-913a-5d459a786bc1"
+      ],
+      "flashpoint": "AI as Existential Threat",
+      "theme": {
+        "content": "Survival Odds",
+        "explain": "They debate what probability threshold justifies AI as an existential threat."
+      },
+      "proWord": {
+        "content": "Grave",
+        "explain": "Pro emphasizes even a small risk is too high."
+      },
+      "conWord": {
+        "content": "Slim",
+        "explain": "Con suggests the chance is negligible or not immediate."
+      }
+    },
+    {
+      "edgesId": [
+        "82704430-6b5a-427b-8cc7-3b6c88f86493",
+        "e6c81767-be1b-438f-9d6f-45e0ddeb097f",
+        "fb875df7-6cab-4414-a2d4-f929c012c4ea",
+        "86558d2c-20ca-4fa6-a7d2-7da518cca45d",
+        "c59be58d-528c-4609-84ac-11df11e2097e",
+        "947869b9-d738-47d7-b7b2-4855ac151556"
+      ],
+      "flashpoint": "Human Control over AI",
+      "theme": {
+        "content": "Dominion",
+        "explain": "They argue if humanity can remain in command of advanced AI."
+      },
+      "proWord": {
+        "content": "Lost",
+        "explain": "Pro believes humans eventually lose command over superintelligence."
+      },
+      "conWord": {
+        "content": "Kept",
+        "explain": "Con believes we can keep AI under human authority."
+      }
+    },
+    {
+      "edgesId": [
+        "0930f147-5bc5-4817-ae67-060b457044d4",
+        "84db21a8-8a3b-45bf-adec-8d0b2b01c604",
+        "707c6c4e-00d6-4d47-9e0f-2c59ad62b351",
+        "4ef279f0-a1dc-4fc5-b80e-e2a93e449c18",
+        "97c7f2bb-31ed-4a5e-83a0-6a70bc1bb7d5",
+        "ce445b8d-0f1f-4259-98be-0803142385cd",
+        "534c17dc-add2-4d92-8a4d-b85adf7aa7e4",
+        "628f1839-9d5f-4e42-98e7-a24ba6f271ca",
+        "05bca6cc-4e90-436f-94d7-0827f61bcb86",
+        "4b1f82be-9266-49bd-bbe9-14f56d5a32ed",
+        "a5e26d72-7b5d-4acf-af26-859255f00bb3",
+        "16f46599-8a8e-422e-a333-7342cc208f83",
+        "392b30f6-2d8d-4c72-be97-5e61cbf39d05"
+      ],
+      "flashpoint": "Human Control over AI",
+      "theme": {
+        "content": "Regulation Feasibility",
+        "explain": "They weigh the ease or difficulty of passing effective AI regulations."
+      },
+      "proWord": {
+        "content": "Essential",
+        "explain": "Pro insists rules are vital to prevent catastrophic misuse."
+      },
+      "conWord": {
+        "content": "Excess",
+        "explain": "Con sees over-regulation stifling innovation or being unnecessary."
+      }
+    },
+    {
+      "edgesId": [],
+      "flashpoint": "Human Control over AI",
+      "theme": {
+        "content": "Failsafes",
+        "explain": "They consider backup plans or kill switches to keep AI in check."
+      },
+      "proWord": {
+        "content": "Needed",
+        "explain": "Pro demands robust measures to prevent AI takeover."
+      },
+      "conWord": {
+        "content": "Optional",
+        "explain": "Con contends simpler precautions already suffice."
+      }
+    },
+    {
+      "edgesId": [
+        "e6e5aef1-bba4-496a-8469-80d1a816fb8b",
+        "dec61da2-ab46-4681-ba0a-a8aa5e04fbd5",
+        "ab385273-4b49-443d-bef2-2d81c82bf58f",
+        "352794a4-e06c-4278-ad1d-5cea22d677de"
+      ],
+      "flashpoint": "Source of AI Risk",
+      "theme": {
+        "content": "Root Cause",
+        "explain": "They debate if AI or human misuse is the main danger."
+      },
+      "proWord": {
+        "content": "Machine",
+        "explain": "Pro asserts AI itself can become lethal beyond human intention."
+      },
+      "conWord": {
+        "content": "Human",
+        "explain": "Con counters that only people cause real harm via AI."
+      }
+    },
+    {
+      "edgesId": [
+        "03aaf6b6-d30f-4531-a8e7-bf67bad5c4e4",
+        "7a428a03-7a82-4b3e-b00a-5cfd944ad9d6",
+        "226e62ac-fbf0-4da1-9415-d411318cc3c1",
+        "562250cc-3239-403e-a92f-509063b8e8a1",
+        "506eb360-4523-4f9c-94a0-3813930dc2e8",
+        "944e28a0-76da-4796-afb8-f861b6fa1a35",
+        "7b8a63a3-9ed7-4b82-8f5b-6d1b215d260a",
+        "0464e84b-ef6c-47a5-92dc-146160a510f6",
+        "f137c5a5-85e6-4413-b7e2-cc6c02f4587d",
+        "44fcfa8b-ce1b-408b-9957-24e1475a36e4"
+      ],
+      "flashpoint": "Source of AI Risk",
+      "theme": {
+        "content": "Power Gap",
+        "explain": "They question if concentrated AI data control endangers marginalized communities."
+      },
+      "proWord": {
+        "content": "Inequity",
+        "explain": "Pro highlights skewed power structures enabling AI-based oppression."
+      },
+      "conWord": {
+        "content": "Balance",
+        "explain": "Con states distribution of tech can be fair with correct policies."
+      }
+    },
+    {
+      "edgesId": [
+        "ae692d1c-c556-41ba-a398-969b4cf4b43f"
+      ],
+      "flashpoint": "Source of AI Risk",
+      "theme": {
+        "content": "Comparative Threat",
+        "explain": "They compare AI’s risk to other powerful technologies like nuclear or biotech."
+      },
+      "proWord": {
+        "content": "Unique",
+        "explain": "Pro sees AI as distinctly more dangerous than prior tech."
+      },
+      "conWord": {
+        "content": "Similar",
+        "explain": "Con sees it as a familiar risk, manageable through regulation."
+      }
+    },
+    {
+      "edgesId": [
+        "8456a1c3-f81f-4bce-8687-481fea9ee416",
+        "7baf95cd-e20c-4baf-be65-ee071f4e728d",
+        "3c3c6ed7-9a13-4801-ac82-b5df1abbff0e"
+      ],
+      "flashpoint": "Pace of AI Development",
+      "theme": {
+        "content": "Rapid Advance",
+        "explain": "They discuss the swift progression of AI capabilities."
+      },
+      "proWord": {
+        "content": "Frenzy",
+        "explain": "Pro warns of uncontrollable acceleration toward superintelligence."
+      },
+      "conWord": {
+        "content": "Hype",
+        "explain": "Con suggests the pace is overstated or manageable."
+      }
+    },
+    {
+      "edgesId": [
+        "79550d40-4a5f-420a-9eb8-cab0b8a3c06e",
+        "264c526e-7ad5-42b1-9ab2-a36e0c6b538b"
+      ],
+      "flashpoint": "Pace of AI Development",
+      "theme": {
+        "content": "Long Run",
+        "explain": "They debate how distant AI threats matter right now."
+      },
+      "proWord": {
+        "content": "Inevitable",
+        "explain": "Pro claims future crises must be addressed early."
+      },
+      "conWord": {
+        "content": "Remote",
+        "explain": "Con sees no immediate urgency, believing time remains."
+      }
+    },
+    {
+      "edgesId": [
+        "d1991ba1-dc7b-419a-815c-ac0fbdf2a4d2"
+      ],
+      "flashpoint": "Pace of AI Development",
+      "theme": {
+        "content": "Consensus Alarm",
+        "explain": "They highlight widespread expert warnings of AI catastrophe."
+      },
+      "proWord": {
+        "content": "Majority",
+        "explain": "Pro cites experts who broadly believe in a looming meltdown."
+      },
+      "conWord": {
+        "content": "Skeptic",
+        "explain": "Con questions if polls prove real risk or just fear."
+      }
+    },
+    {
+      "edgesId": [
+        "b1e9d0f5-ae8d-4b8a-bb14-1db62a72fc88",
+        "7b8a63a3-9ed7-4b82-8f5b-6d1b215d260a",
+        "0464e84b-ef6c-47a5-92dc-146160a510f6",
+        "7c761b73-b7f0-4c85-859d-129133a5d5d3",
+        "6e707731-f800-42fd-a639-015152473ce4",
+        "44fcfa8b-ce1b-408b-9957-24e1475a36e4",
+        "901c1615-4eb9-446d-9e72-7408eb5ad486",
+        "865d8b5c-ab2e-4b7e-bcf2-da52014087af",
+        "2207b4e6-a705-40de-bac6-5a43ca377956",
+        "ebdc9ad3-55e8-4771-a1ae-cb709532ff97"
+      ],
+      "flashpoint": "Societal and Human Impact",
+      "theme": {
+        "content": "Algorithmic Bias",
+        "explain": "They discuss discriminatory outcomes from AI systems in credit or housing."
+      },
+      "proWord": {
+        "content": "Harm",
+        "explain": "Pro emphasizes AI fueling systemic inequities."
+      },
+      "conWord": {
+        "content": "Fixable",
+        "explain": "Con believes better data and oversight can solve these biases."
+      }
+    },
+    {
+      "edgesId": [
+        "b600be37-c285-4d71-9533-536bb6bdf447"
+      ],
+      "flashpoint": "Societal and Human Impact",
+      "theme": {
+        "content": "Job Disruption",
+        "explain": "They debate the impact of AI replacing many positions, risking social upheaval."
+      },
+      "proWord": {
+        "content": "Collapse",
+        "explain": "Pro fears massive unemployment endangering stability."
+      },
+      "conWord": {
+        "content": "Shift",
+        "explain": "Con sees new roles emerging, offsetting job losses."
+      }
+    },
+    {
+      "edgesId": [
+        "3cedf20e-21ba-4ad9-9e8a-4eb06abdd25d",
+        "4a7ca4d4-a90a-472e-b3a3-dc707a9ef0af",
+        "282e2c18-e1a5-4d4d-b479-e1b6c5416b96",
+        "3c2e2474-fc4f-4249-aba7-18bdf4ea9553",
+        "ef0d2b46-cd36-4ca7-9460-d1298fa4353c",
+        "00ae390b-dd1b-41fe-a2a7-a15a506f6392"
+      ],
+      "flashpoint": "Societal and Human Impact",
+      "theme": {
+        "content": "Civic Stability",
+        "explain": "They examine how AI can threaten democracy, privacy, and social trust."
+      },
+      "proWord": {
+        "content": "Chaos",
+        "explain": "Pro warns that misinformation and surveillance erode freedom."
+      },
+      "conWord": {
+        "content": "Order",
+        "explain": "Con claims regulation and awareness can preserve democratic norms."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "42f8c782-467d-4598-a999-f8a4a6aaff25",
+      "sourceContentId": "85ce2e95-4389-4318-81e4-af1e85748a28",
+      "targetContentId": "7dba8530-160b-4ad7-92f8-90b1d5d64352",
+      "flashpoints": [
+        0
+      ]
+    },
+    {
+      "id": "6ae2fa29-94e8-4f85-8fcb-6bc021e1a93e",
+      "sourceContentId": "e8deeae5-67e4-4fed-a144-971ba730f7e9",
+      "targetContentId": "7dba8530-160b-4ad7-92f8-90b1d5d64352",
+      "flashpoints": [
+        0
+      ]
+    },
+    {
+      "id": "7baf95cd-e20c-4baf-be65-ee071f4e728d",
+      "sourceContentId": "e8deeae5-67e4-4fed-a144-971ba730f7e9",
+      "targetContentId": "d87ceac3-4ac2-471f-9c65-9308b99a3f56",
+      "flashpoints": [
+        0,
+        9
+      ]
+    },
+    {
+      "id": "cf02d4da-b70f-4f9b-b386-f667433c2605",
+      "sourceContentId": "d87ceac3-4ac2-471f-9c65-9308b99a3f56",
+      "targetContentId": "a581b284-15fe-42c0-8174-aa8e5feaae5c",
+      "flashpoints": [
+        0
+      ]
+    },
+    {
+      "id": "79550d40-4a5f-420a-9eb8-cab0b8a3c06e",
+      "sourceContentId": "a581b284-15fe-42c0-8174-aa8e5feaae5c",
+      "targetContentId": "8d7b4cce-a4a5-4585-a341-d75176e9117e",
+      "flashpoints": [
+        0,
+        2,
+        10
+      ]
+    },
+    {
+      "id": "264c526e-7ad5-42b1-9ab2-a36e0c6b538b",
+      "sourceContentId": "8d7b4cce-a4a5-4585-a341-d75176e9117e",
+      "targetContentId": "5f638f82-3763-4a33-a3b0-abaa4a446904",
+      "flashpoints": [
+        0,
+        2,
+        10
+      ]
+    },
+    {
+      "id": "82704430-6b5a-427b-8cc7-3b6c88f86493",
+      "sourceContentId": "b26ea868-95dd-41f0-8b15-74d89a90ba69",
+      "targetContentId": "34e15497-8b11-4908-8886-2a4ecd840b9a",
+      "flashpoints": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "cab79604-d411-4678-bfc8-cdbc6caeb420",
+      "sourceContentId": "ef60978f-77be-48fa-886d-4f81e0d7aa8b",
+      "targetContentId": "b26ea868-95dd-41f0-8b15-74d89a90ba69",
+      "flashpoints": [
+        1
+      ]
+    },
+    {
+      "id": "e685edc1-43df-4e07-98a2-10fd0c081b2f",
+      "sourceContentId": "ef60978f-77be-48fa-886d-4f81e0d7aa8b",
+      "targetContentId": "754b717f-8825-4a3c-b323-043962cc7fa6",
+      "flashpoints": [
+        1
+      ]
+    },
+    {
+      "id": "7e80fad5-f78f-47c9-a538-2faddfb2838f",
+      "sourceContentId": "c6fe2e6a-acce-4de9-a135-9c85bc3c970a",
+      "targetContentId": "754b717f-8825-4a3c-b323-043962cc7fa6",
+      "flashpoints": [
+        1
+      ]
+    },
+    {
+      "id": "8d83e429-1bf0-41fd-a7b2-ca890f5fd181",
+      "sourceContentId": "d83ab9da-602a-4c28-864f-3298c830c07e",
+      "targetContentId": "c6fe2e6a-acce-4de9-a135-9c85bc3c970a",
+      "flashpoints": [
+        1
+      ]
+    },
+    {
+      "id": "68a3529f-0c96-4dad-b94f-8cd3c9adfb2d",
+      "sourceContentId": "dc07318a-d442-44a3-921e-805e95242f23",
+      "targetContentId": "d83ab9da-602a-4c28-864f-3298c830c07e",
+      "flashpoints": [
+        1
+      ]
+    },
+    {
+      "id": "c499cfec-3cd7-4bdc-80a1-c68f3bed27d4",
+      "sourceContentId": "dc07318a-d442-44a3-921e-805e95242f23",
+      "targetContentId": "4dd364eb-4019-4180-bb41-21b4e927f41b",
+      "flashpoints": [
+        1
+      ]
+    },
+    {
+      "id": "4fb19d85-6c91-4f49-abf3-b22b29ae7bff",
+      "sourceContentId": "4dd364eb-4019-4180-bb41-21b4e927f41b",
+      "targetContentId": "4846fc62-b69b-4e69-9edb-70eec89fbb6c",
+      "flashpoints": [
+        1
+      ]
+    },
+    {
+      "id": "7bfc243f-c242-433e-91d5-de4bea103362",
+      "sourceContentId": "61ac5393-06e9-47e0-8c4d-613957ced42b",
+      "targetContentId": "4846fc62-b69b-4e69-9edb-70eec89fbb6c",
+      "flashpoints": [
+        1
+      ]
+    },
+    {
+      "id": "b448b62f-65db-4832-824a-814c36156262",
+      "sourceContentId": "f1f69935-f4ee-43ac-8ccb-4e5231a05c4f",
+      "targetContentId": "61ac5393-06e9-47e0-8c4d-613957ced42b",
+      "flashpoints": [
+        1
+      ]
+    },
+    {
+      "id": "8b72a344-bb12-4497-9710-de1ce40356d3",
+      "sourceContentId": "f1f69935-f4ee-43ac-8ccb-4e5231a05c4f",
+      "targetContentId": "8d8a10ff-a827-4360-8315-25d0c4c8533b",
+      "flashpoints": [
+        1
+      ]
+    },
+    {
+      "id": "154e40df-0ef0-449d-9446-fabe406367c7",
+      "sourceContentId": "8d8a10ff-a827-4360-8315-25d0c4c8533b",
+      "targetContentId": "4daca8f7-4789-4d64-8a3f-48b1e4c9279f",
+      "flashpoints": [
+        1
+      ]
+    },
+    {
+      "id": "ae50c329-889e-4f7c-b43e-1acb0be6a551",
+      "sourceContentId": "d9533f79-8937-4e54-bcc9-d8055f23910a",
+      "targetContentId": "4daca8f7-4789-4d64-8a3f-48b1e4c9279f",
+      "flashpoints": [
+        1
+      ]
+    },
+    {
+      "id": "1ffcd3bd-31b3-4246-b228-d9c4026b6bb5",
+      "sourceContentId": "a581b284-15fe-42c0-8174-aa8e5feaae5c",
+      "targetContentId": "5a5a8e7a-78e4-41aa-9fea-e12c57324140",
+      "flashpoints": [
+        2
+      ]
+    },
+    {
+      "id": "0839f52c-aeab-45a9-913a-5d459a786bc1",
+      "sourceContentId": "5f638f82-3763-4a33-a3b0-abaa4a446904",
+      "targetContentId": "38f6fd4b-7e5b-442b-b540-ecd5018d2924",
+      "flashpoints": [
+        2
+      ]
+    },
+    {
+      "id": "e6c81767-be1b-438f-9d6f-45e0ddeb097f",
+      "sourceContentId": "b26ea868-95dd-41f0-8b15-74d89a90ba69",
+      "targetContentId": "7dba8530-160b-4ad7-92f8-90b1d5d64352",
+      "flashpoints": [
+        3
+      ]
+    },
+    {
+      "id": "fb875df7-6cab-4414-a2d4-f929c012c4ea",
+      "sourceContentId": "e5369bec-74eb-4373-8768-99a2f847b16e",
+      "targetContentId": "7dba8530-160b-4ad7-92f8-90b1d5d64352",
+      "flashpoints": [
+        3
+      ]
+    },
+    {
+      "id": "86558d2c-20ca-4fa6-a7d2-7da518cca45d",
+      "sourceContentId": "e5369bec-74eb-4373-8768-99a2f847b16e",
+      "targetContentId": "3c4cc736-999a-45d5-9f3e-5f489ff39873",
+      "flashpoints": [
+        3
+      ]
+    },
+    {
+      "id": "c59be58d-528c-4609-84ac-11df11e2097e",
+      "sourceContentId": "d87ceac3-4ac2-471f-9c65-9308b99a3f56",
+      "targetContentId": "3c4cc736-999a-45d5-9f3e-5f489ff39873",
+      "flashpoints": [
+        3
+      ]
+    },
+    {
+      "id": "947869b9-d738-47d7-b7b2-4855ac151556",
+      "sourceContentId": "d87ceac3-4ac2-471f-9c65-9308b99a3f56",
+      "targetContentId": "cdb6645d-5f98-4952-aa64-b8523c507d35",
+      "flashpoints": [
+        3
+      ]
+    },
+    {
+      "id": "0930f147-5bc5-4817-ae67-060b457044d4",
+      "sourceContentId": "96db7844-886c-4c18-a88c-2a2166d7cf1d",
+      "targetContentId": "8198eb38-7939-43a6-a5e9-47a95993974f",
+      "flashpoints": [
+        4
+      ]
+    },
+    {
+      "id": "84db21a8-8a3b-45bf-adec-8d0b2b01c604",
+      "sourceContentId": "e40f2dd3-00d9-466e-9dac-42de7e4d818f",
+      "targetContentId": "8198eb38-7939-43a6-a5e9-47a95993974f",
+      "flashpoints": [
+        4
+      ]
+    },
+    {
+      "id": "707c6c4e-00d6-4d47-9e0f-2c59ad62b351",
+      "sourceContentId": "e40f2dd3-00d9-466e-9dac-42de7e4d818f",
+      "targetContentId": "321f934b-ac6b-48cd-852b-a2cf92da923d",
+      "flashpoints": [
+        4
+      ]
+    },
+    {
+      "id": "4ef279f0-a1dc-4fc5-b80e-e2a93e449c18",
+      "sourceContentId": "c9f814b8-e65d-42f9-ab2d-cd4908a8fe4d",
+      "targetContentId": "321f934b-ac6b-48cd-852b-a2cf92da923d",
+      "flashpoints": [
+        4
+      ]
+    },
+    {
+      "id": "97c7f2bb-31ed-4a5e-83a0-6a70bc1bb7d5",
+      "sourceContentId": "c9f814b8-e65d-42f9-ab2d-cd4908a8fe4d",
+      "targetContentId": "428be99c-de6e-47c8-9fcb-75c37fab979b",
+      "flashpoints": [
+        4
+      ]
+    },
+    {
+      "id": "ce445b8d-0f1f-4259-98be-0803142385cd",
+      "sourceContentId": "bbaf5828-b13a-4cdd-b6e5-2604f1b3d173",
+      "targetContentId": "428be99c-de6e-47c8-9fcb-75c37fab979b",
+      "flashpoints": [
+        4
+      ]
+    },
+    {
+      "id": "534c17dc-add2-4d92-8a4d-b85adf7aa7e4",
+      "sourceContentId": "bbaf5828-b13a-4cdd-b6e5-2604f1b3d173",
+      "targetContentId": "3316a926-81de-4f8c-aefb-b894090976c8",
+      "flashpoints": [
+        4
+      ]
+    },
+    {
+      "id": "628f1839-9d5f-4e42-98e7-a24ba6f271ca",
+      "sourceContentId": "7496aa23-5319-41a2-b2a8-3ea0b06b4533",
+      "targetContentId": "3316a926-81de-4f8c-aefb-b894090976c8",
+      "flashpoints": [
+        4
+      ]
+    },
+    {
+      "id": "05bca6cc-4e90-436f-94d7-0827f61bcb86",
+      "sourceContentId": "7496aa23-5319-41a2-b2a8-3ea0b06b4533",
+      "targetContentId": "5f6e7cc1-0f71-4b2e-b94c-a550032f1c58",
+      "flashpoints": [
+        4
+      ]
+    },
+    {
+      "id": "4b1f82be-9266-49bd-bbe9-14f56d5a32ed",
+      "sourceContentId": "5f6e7cc1-0f71-4b2e-b94c-a550032f1c58",
+      "targetContentId": "5c385af5-66cb-4fb6-b3b4-38c47f32bdf5",
+      "flashpoints": [
+        4
+      ]
+    },
+    {
+      "id": "a5e26d72-7b5d-4acf-af26-859255f00bb3",
+      "sourceContentId": "f1f69935-f4ee-43ac-8ccb-4e5231a05c4f",
+      "targetContentId": "5c385af5-66cb-4fb6-b3b4-38c47f32bdf5",
+      "flashpoints": [
+        4
+      ]
+    },
+    {
+      "id": "16f46599-8a8e-422e-a333-7342cc208f83",
+      "sourceContentId": "f1f69935-f4ee-43ac-8ccb-4e5231a05c4f",
+      "targetContentId": "776522b4-08b6-402b-a423-8fa952a673d2",
+      "flashpoints": [
+        4
+      ]
+    },
+    {
+      "id": "392b30f6-2d8d-4c72-be97-5e61cbf39d05",
+      "sourceContentId": "776522b4-08b6-402b-a423-8fa952a673d2",
+      "targetContentId": "5ed133c3-f858-4498-a0d7-4ae3f56e3526",
+      "flashpoints": [
+        4
+      ]
+    },
+    {
+      "id": "e6e5aef1-bba4-496a-8469-80d1a816fb8b",
+      "sourceContentId": "9af6b4d2-dfed-42b0-9c26-6311dda2de37",
+      "targetContentId": "73284824-8056-4785-b9f5-c1f0c183fc3e",
+      "flashpoints": [
+        6
+      ]
+    },
+    {
+      "id": "dec61da2-ab46-4681-ba0a-a8aa5e04fbd5",
+      "sourceContentId": "9af6b4d2-dfed-42b0-9c26-6311dda2de37",
+      "targetContentId": "5dbbde4c-aae4-4f8e-8cbd-b44a35e42bb9",
+      "flashpoints": [
+        6
+      ]
+    },
+    {
+      "id": "ab385273-4b49-443d-bef2-2d81c82bf58f",
+      "sourceContentId": "5dbbde4c-aae4-4f8e-8cbd-b44a35e42bb9",
+      "targetContentId": "38f6fd4b-7e5b-442b-b540-ecd5018d2924",
+      "flashpoints": [
+        6
+      ]
+    },
+    {
+      "id": "352794a4-e06c-4278-ad1d-5cea22d677de",
+      "sourceContentId": "62724230-b5bd-495e-b5cb-0acaead3c2cb",
+      "targetContentId": "38f6fd4b-7e5b-442b-b540-ecd5018d2924",
+      "flashpoints": [
+        6
+      ]
+    },
+    {
+      "id": "03aaf6b6-d30f-4531-a8e7-bf67bad5c4e4",
+      "sourceContentId": "e1fab9ad-f290-48ff-812d-727d43719eeb",
+      "targetContentId": "476b5891-4fb6-40bf-ad0b-7eaec6db2756",
+      "flashpoints": [
+        7
+      ]
+    },
+    {
+      "id": "7a428a03-7a82-4b3e-b00a-5cfd944ad9d6",
+      "sourceContentId": "e1fab9ad-f290-48ff-812d-727d43719eeb",
+      "targetContentId": "d162d92c-781a-4b0d-86f5-b36a7f627a58",
+      "flashpoints": [
+        7
+      ]
+    },
+    {
+      "id": "226e62ac-fbf0-4da1-9415-d411318cc3c1",
+      "sourceContentId": "d162d92c-781a-4b0d-86f5-b36a7f627a58",
+      "targetContentId": "43a9f349-9c82-4abe-93ff-af4a79dc24e0",
+      "flashpoints": [
+        7
+      ]
+    },
+    {
+      "id": "562250cc-3239-403e-a92f-509063b8e8a1",
+      "sourceContentId": "89cb2622-24ae-4860-a353-f7916a9cc00a",
+      "targetContentId": "43a9f349-9c82-4abe-93ff-af4a79dc24e0",
+      "flashpoints": [
+        7
+      ]
+    },
+    {
+      "id": "506eb360-4523-4f9c-94a0-3813930dc2e8",
+      "sourceContentId": "8eb9ab38-7d24-4f88-b816-a3890d0547a9",
+      "targetContentId": "89cb2622-24ae-4860-a353-f7916a9cc00a",
+      "flashpoints": [
+        7
+      ]
+    },
+    {
+      "id": "944e28a0-76da-4796-afb8-f861b6fa1a35",
+      "sourceContentId": "8eb9ab38-7d24-4f88-b816-a3890d0547a9",
+      "targetContentId": "5c39769f-3b12-4b0c-a954-8659d6408f5e",
+      "flashpoints": [
+        7
+      ]
+    },
+    {
+      "id": "7b8a63a3-9ed7-4b82-8f5b-6d1b215d260a",
+      "sourceContentId": "5c39769f-3b12-4b0c-a954-8659d6408f5e",
+      "targetContentId": "56b2bca7-23ed-4941-b9be-576e98770dc8",
+      "flashpoints": [
+        7,
+        12
+      ]
+    },
+    {
+      "id": "0464e84b-ef6c-47a5-92dc-146160a510f6",
+      "sourceContentId": "e81dc429-6f33-48aa-876b-8ac67f548151",
+      "targetContentId": "56b2bca7-23ed-4941-b9be-576e98770dc8",
+      "flashpoints": [
+        7,
+        12
+      ]
+    },
+    {
+      "id": "f137c5a5-85e6-4413-b7e2-cc6c02f4587d",
+      "sourceContentId": "e81dc429-6f33-48aa-876b-8ac67f548151",
+      "targetContentId": "e4391c0d-7e93-4ae5-a80e-5e36c6c88ea2",
+      "flashpoints": [
+        7
+      ]
+    },
+    {
+      "id": "44fcfa8b-ce1b-408b-9957-24e1475a36e4",
+      "sourceContentId": "e4391c0d-7e93-4ae5-a80e-5e36c6c88ea2",
+      "targetContentId": "d9501b9b-e2a9-4555-a162-58b2bc9f2929",
+      "flashpoints": [
+        7,
+        12
+      ]
+    },
+    {
+      "id": "ae692d1c-c556-41ba-a398-969b4cf4b43f",
+      "sourceContentId": "5c8b9846-6dc1-4bb9-83db-6a440741d885",
+      "targetContentId": "26cfa4b5-5c61-4ec5-a50c-8e2f2a888f3f",
+      "flashpoints": [
+        8
+      ]
+    },
+    {
+      "id": "8456a1c3-f81f-4bce-8687-481fea9ee416",
+      "sourceContentId": "e8deeae5-67e4-4fed-a144-971ba730f7e9",
+      "targetContentId": "85ce2e95-4389-4318-81e4-af1e85748a28",
+      "flashpoints": [
+        9
+      ]
+    },
+    {
+      "id": "3c3c6ed7-9a13-4801-ac82-b5df1abbff0e",
+      "sourceContentId": "d87ceac3-4ac2-471f-9c65-9308b99a3f56",
+      "targetContentId": "d83ab9da-602a-4c28-864f-3298c830c07e",
+      "flashpoints": [
+        9
+      ]
+    },
+    {
+      "id": "d1991ba1-dc7b-419a-815c-ac0fbdf2a4d2",
+      "sourceContentId": "8198eb38-7939-43a6-a5e9-47a95993974f",
+      "targetContentId": "7dba8530-160b-4ad7-92f8-90b1d5d64352",
+      "flashpoints": [
+        11
+      ]
+    },
+    {
+      "id": "b1e9d0f5-ae8d-4b8a-bb14-1db62a72fc88",
+      "sourceContentId": "5c39769f-3b12-4b0c-a954-8659d6408f5e",
+      "targetContentId": "476b5891-4fb6-40bf-ad0b-7eaec6db2756",
+      "flashpoints": [
+        12
+      ]
+    },
+    {
+      "id": "7c761b73-b7f0-4c85-859d-129133a5d5d3",
+      "sourceContentId": "e81dc429-6f33-48aa-876b-8ac67f548151",
+      "targetContentId": "73284824-8056-4785-b9f5-c1f0c183fc3e",
+      "flashpoints": [
+        12
+      ]
+    },
+    {
+      "id": "6e707731-f800-42fd-a639-015152473ce4",
+      "sourceContentId": "e4391c0d-7e93-4ae5-a80e-5e36c6c88ea2",
+      "targetContentId": "73284824-8056-4785-b9f5-c1f0c183fc3e",
+      "flashpoints": [
+        12
+      ]
+    },
+    {
+      "id": "901c1615-4eb9-446d-9e72-7408eb5ad486",
+      "sourceContentId": "d9501b9b-e2a9-4555-a162-58b2bc9f2929",
+      "targetContentId": "ca89f0e3-a610-4ddd-afff-bb41e5d90f6e",
+      "flashpoints": [
+        12
+      ]
+    },
+    {
+      "id": "865d8b5c-ab2e-4b7e-bcf2-da52014087af",
+      "sourceContentId": "ca89f0e3-a610-4ddd-afff-bb41e5d90f6e",
+      "targetContentId": "9c027f3a-e9e3-46e0-a6af-a6f0f79031a8",
+      "flashpoints": [
+        12
+      ]
+    },
+    {
+      "id": "2207b4e6-a705-40de-bac6-5a43ca377956",
+      "sourceContentId": "9c027f3a-e9e3-46e0-a6af-a6f0f79031a8",
+      "targetContentId": "6e1433df-7fd9-4d1f-93ee-03abd25f30e0",
+      "flashpoints": [
+        12
+      ]
+    },
+    {
+      "id": "ebdc9ad3-55e8-4771-a1ae-cb709532ff97",
+      "sourceContentId": "8f0ff387-5852-4c6a-af5b-f9659cff6dd4",
+      "targetContentId": "6e1433df-7fd9-4d1f-93ee-03abd25f30e0",
+      "flashpoints": [
+        12
+      ]
+    },
+    {
+      "id": "b600be37-c285-4d71-9533-536bb6bdf447",
+      "sourceContentId": "9ad9ab61-497b-45c8-93e6-79c4bd110d6e",
+      "targetContentId": "771cc9e3-9f7f-40c4-924e-d899e94598a6",
+      "flashpoints": [
+        13
+      ]
+    },
+    {
+      "id": "3cedf20e-21ba-4ad9-9e8a-4eb06abdd25d",
+      "sourceContentId": "ef60978f-77be-48fa-886d-4f81e0d7aa8b",
+      "targetContentId": "e079b059-5926-4de5-a611-7a3b71bc695f",
+      "flashpoints": [
+        14
+      ]
+    },
+    {
+      "id": "4a7ca4d4-a90a-472e-b3a3-dc707a9ef0af",
+      "sourceContentId": "e079b059-5926-4de5-a611-7a3b71bc695f",
+      "targetContentId": "754b717f-8825-4a3c-b323-043962cc7fa6",
+      "flashpoints": [
+        14
+      ]
+    },
+    {
+      "id": "282e2c18-e1a5-4d4d-b479-e1b6c5416b96",
+      "sourceContentId": "d5f42f6a-b1c0-4525-a3bc-f29671fbcd4b",
+      "targetContentId": "754b717f-8825-4a3c-b323-043962cc7fa6",
+      "flashpoints": [
+        14
+      ]
+    },
+    {
+      "id": "3c2e2474-fc4f-4249-aba7-18bdf4ea9553",
+      "sourceContentId": "d5f42f6a-b1c0-4525-a3bc-f29671fbcd4b",
+      "targetContentId": "4dd364eb-4019-4180-bb41-21b4e927f41b",
+      "flashpoints": [
+        14
+      ]
+    },
+    {
+      "id": "ef0d2b46-cd36-4ca7-9460-d1298fa4353c",
+      "sourceContentId": "4dd364eb-4019-4180-bb41-21b4e927f41b",
+      "targetContentId": "0a3b8765-ef4b-4917-8c29-42c03758ac2e",
+      "flashpoints": [
+        14
+      ]
+    },
+    {
+      "id": "00ae390b-dd1b-41fe-a2a7-a15a506f6392",
+      "sourceContentId": "40014501-7cd8-4379-b36e-6247ae9af648",
+      "targetContentId": "0a3b8765-ef4b-4917-8c29-42c03758ac2e",
+      "flashpoints": [
+        14
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "sessionOrder": 0,
+      "turnOrder": 0,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 200,
+      "contents": [
+        {
+          "id": "85ce2e95-4389-4318-81e4-af1e85748a28",
+          "content": "I move that this house believes that artificial intelligence is an existential threat. To open the case for the proposition, I call up Sultan Kokar, Deputy Director of Press at the Union. Madam President, Honourable Members, I am honoured to open this seminal debate before you tonight.The question of artificial intelligence and the role it plays in our futures has gripped the imagination and fears of our times. With the likes of advanced chatbots like ChatGPT, AI has finally entered a very public mainstream in a way that it had not done thus far. However, make no mistake, this is not a debate about ChatGPT or its equivalents.This is not a debate about AI writing better essays than us or producing more complex art. Nor do we on the proposition dispute the unending benefits that the application of advanced AI can have in the fields of medicine, tackling poverty, democratising access to resources, etc. No, this is a debate about the acute existential risk posed by artificial intelligence systems with capabilities that we in this chamber can hardly imagine.Systems that we are hurtling towards at breakneck speed with little to no conception of the danger we are nurturing.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        0,
+        9
+      ]
+    },
+    {
+      "sessionOrder": 0,
+      "turnOrder": 0,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 385,
+      "contents": [
+        {
+          "id": "eed5dd10-a49c-48a4-b072-45d8f589a839",
+          "content": "But before I delve into the imminent downfall of humankind, it falls upon me to introduce your speakers for the opposition. Speaking first, we will have Sebastian Watkins, the Union's Librarian.Seb is a really interesting person. He chairs Library Committee and his favourite hobby is chess. They say that men are always thinking about the Roman Empire, but Seb takes that a step further with his phone wallpaper.A shining red flag adorned with a golden eagle and the motto, Senatus Populusque Romanus. If only the victory banner of the empire had helped him in his election for librarian. Your second opposition speaker will be Yeshi Milner, who is the Executive Director and Co-Founder of Data for Black Lives.She aims to leverage data science and its possibilities to create meaningful change in the lives of black people. Long involved in data science and social activism, she has worked tirelessly to advocate against big data and big tech and expose the inequalities that pervade our current data systems. Her work has resulted in policy changes and she was recognized by Forbes as 30 under 30 in 2020.We are honoured to host her here tonight. I would caution you, however, that between her and Seb, there are two Americans on the opposition. So be careful how you vote tonight.Your next speaker will be Anna Roska, who is a member of the Secretary's Committee here at the Oxford Union. I'm sure that all our colleagues will agree that she's an incredibly hardworking and committed member of committee. However, she studies PPE.Nevertheless, I'm excited to hear her contribution to this debate. And your final speaker on the opposition will be Professor Eric Xing. After watching some of his interviews, I came to learn that he does not like listening to all of his credentials.So bear with me while I engage in a little psychological warfare. Professor Xing is the president of the Mohammed bin Sayed University of Artificial Intelligence, the world's first university dedicated to AI. He is an accomplished and esteemed researcher, having held positions at Carnegie Mellon, Stanford, Pittsburgh, and Facebook, and is also the founder of Petrium Inc.He's authored or contributed to more than 400 research papers and has been cited more than 44,000 times. Again, we are honoured to have him with us tonight.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 0,
+      "turnOrder": 0,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 815,
+      "contents": [
+        {
+          "id": "34e15497-8b11-4908-8886-2a4ecd840b9a",
+          "content": "Now, I still have earlier that this is not a debate about simple chatbots like chatGPT, but rather about more advanced, even hypothetical, artificial general intelligence systems.What are the characteristics of such technologies? Well, most researchers agree that an AGI would be able to reason, represent knowledge, plan, learn, communicate naturally, and of course, integrate these skills amongst each other towards completing a given goal. Though such technology is, to some extent, hypothetical at the moment, a 2022 survey did find that only 1.1% of researchers felt it would never exist. More than half said it would emerge in the next few decades, and the leaders of open AI argue in the next 10 to 20 years.Now, though such technology would certainly come with many benefits, it would also bring enormous risks. These centre around AI control and alignment. Although such a technology would inevitably be programmed by us, humans, it would be very difficult to instil it with the full range of human values and ethics.Human values, emotions, and ethics are broad, complex, and, as I'm sure you will agree, often extremely illogical. Short of plugging an AI into our own brains 24-7, it is very difficult to align it with these in their entirety. If a superintelligent AI determines that adopting values like concern for human life would hinder the goals we have programmed it to fulfil, then why wouldn't it resist attempts to program such values into it? And unless we are successful in fully aligning such a superintelligence with the entire range of human morality and constraint, then we cannot expect it to just be on our side.In a while, maybe. One leading researcher proposes the following thought experiment. Imagine that you task an AI system with the simple job of making as many paper clips as possible. It will quickly come to understand that its job would be far easier if humans were out of the way, since a human could turn it off at any point, and that would mean fewer paper clips. With this goal, the AI would work towards a future with many paper clips and no humans. Now, this example may seem trivial, but it demonstrates the unavoidable risk that a technology that can think for itself, independent of us, poses.Let's translate the same example onto something more significant. Suppose we task an AI technology with reducing inequality in our society, something more realistic. The AI could determine, like we often do, that the solution is closing the wealth gap.But it might determine that the solution to doing so is not to reduce the gap between rich and poor, but to make everyone poorer. And in doing so, it might choose to lower standards of living, increase poverty, increase crime, because we haven't specified that these things are important. It achieves its goal, but at a cost that we did not want or anticipate.In other words, we can shape AI to prevent one outcome, but to preempt every possible risk is impossible. In order for an AI to be risk-free altogether, it must be perfectly aligned with zero room for error. Since human morality, ethics, and desires are inherently subjective and prone to bias, achieving this universally perfect alignment is not feasible.I don't mean to propose some sort of Ultron-style AI takeover, but if an AI realizes and comes to the very straightforward realization that acquiring greater power is conducive to fulfilling virtually any objective, it could copy itself onto other systems, instigate manufacturing lines, evade shutdown, and even appear aligned and hide behavior that it recognizes is unwanted by its creators. Consider that for a moment. An AI that is misaligned and can hide that from us.To prevent itself from being switched off, it might jump from a computer in San Francisco to one in Singapore, from Singapore over to London. Before we know it, it has multiplied itself onto thousands of systems worldwide, and all the while we aren't even aware of its true intents. This may sound like the work of science fiction, but we're already on the way to this becoming reality.In 2021, one AI model was trained to grab a ball, but learned that it could simply place its hand between the ball and the camera to give the illusion that it had succeeded. Not only was the AI in this instance able to outsmart its creator, but this demonstrates the fallibility of human programming and expectations. Even ChatGPT, the bane of every tutor's existence, is able to fulfill some of the characteristics that I attributed to AGI earlier.It can learn from our responses, it represents knowledge, and it can produce natural-sounding language. The technology I've described may seem far off, but we are closer than we think. I'm sure that my far more knowledgeable colleagues will expand on the technical details of the existential risk posed by AI.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        1,
+        3
+      ]
+    },
+    {
+      "sessionOrder": 0,
+      "turnOrder": 0,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 205,
+      "contents": [
+        {
+          "id": "b26ea868-95dd-41f0-8b15-74d89a90ba69",
+          "content": "The point I would like to leave you with is this. Human morality, ethics, wishes, are both incredibly complex and utterly confused. Not only is it effectively impossible to program these into an AI system in any meaningful way, but we ourselves can hardly decide what human morality even looks like.We don't even know what human morality is. So, these are the facts of the debate. We do not know for certain how or if we can control the AI we are fast in the process of building, number one.We do not know to what extent this AI will be aligned with our values and desires, number two. And finally, we do not even know what our values and desires are. However likely or unlikely you personally believe the existential threat from AI is to materialize, it is indisputable that this threat does and will exist.And that is what we are debating tonight. All of us sitting here tonight pride ourselves on being intelligent, critically thinking people. Do not leave the future of humankind, your future, up to chance.Artificial intelligence at its current rate of development poses a distinct existential risk that we are unprepared to deal with. Vote with the proposition tonight. Thank you.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        1,
+        3
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 45,
+      "contents": [
+        {
+          "id": "511751de-c5db-4884-a020-85ac51fb4b97",
+          "content": "Esteemed members and guests, ladies and gentlemen, firstly, allow me to thank you so very much for coming to this debate tonight. And if I may say so, it really is a pleasure. And having said that, I promise, that's the only line Shanqi P.T. wrote.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 60,
+      "contents": [
+        {
+          "id": "ef60978f-77be-48fa-886d-4f81e0d7aa8b",
+          "content": "Now, despite what her proposition has tried to convince you of in those roughly 10 minutes, I'm here to tell you that AI is not only not an existential threat, it is rather one of the greatest inventions mankind has ever made. One of the greatest. And not least because, not least because, it can do your essays for you, for free.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Other Methods"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        1,
+        14
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 120,
+      "contents": [
+        {
+          "id": "e079b059-5926-4de5-a611-7a3b71bc695f",
+          "content": "Now, to make this case, we will try and demonstrate this through three clear points. Firstly, that AI offers us as a species such incredible benefits that are just simply too good to pass up on. Moreover, that there are, as I have come to fear, slight misconceptions about what AI exactly is. It's not, as Sultan so colorfully described, you know, a Marvel villain Ultron, I think you said, you know, flying through the sky, trying to kill Thor or Iron Man. Not always. And finally, that even if, even if you think it might someday in the future become an existential threat, just because it isn't existentially a threat to us now, we still take this debate.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        14
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 515,
+      "contents": [
+        {
+          "id": "57e13111-b6a8-4046-ad8d-43a8147ffca1",
+          "content": "Now, before any of that, I have the duty and if I may say so indeed, the pleasure to introduce the other side. So firstly, you just heard from Sultan Kokar, our deputy director of press and a second year linguist. Now, Sultan is a very wonderful man, or so I would have said. And I was very glad you mentioned my Roman victory banner. And I was even more glad that it was of such good help to you in your own election for Secretary of Committee. Oh, wait, sorry, it wasn't. But no, moving on, I mean, Sultan is genuinely a lovely, lovely person. You know, clean as a cat, one of the nicest people you'll ever meet. In fact, I have to admit, when I was looking for dirt on you, I had a really hard time. But what I shall say, if you'll permit me, is that for someone who, or so you say, goes to the gym so much, don't really see it, mate, no. No. Moving on, moving on, you'll hear from, sorry. You'll hear from Sylvain Benoist-Char, a defile in law and one of our hardest working press and sponsorship officers. And if I may say so, quite a good friend. Now, Sylvain, you know, just like the AI he's agreed to besmirch, he has this remarkable ability to, in this most efficient way, just flick from seemingly dauntless task to seemingly dauntless task. Be that, and I quote from him, helping his uncle sue a German auction house to trying to convince Huntsman Salvo Rowe to repaint one of our rooms with a color of tweed. They said no, I'm sorry. However, what I think really characterizes Sultan is, shall we say, his two great obsessions in life. Those being the following two individuals. One is the Kaiser, for whom he has promised to wear a pickle harbour. And I was very disappointed not to see you in one tonight. The other is a woman by the name of Aida, you tell me is how you pronounce it. Now, this is a woman for whom Sylvain quite literally organized an entire black tie offer evening with a champagne reception, just so he could try and woo her. And while you listen to him debate and vote as you go out, it's my sincere hope that you won't lead him on just like she did. Now, after that, you'll hear from Professor Jean Taligny, the co-founding engineer of Skype. And I would praise it, but I mean, come on, man, we all use Zoom anyway. And finally, you'll hear from Professor Max Techmark, a professor at MIT, and the president of the Future of Life Institute, an organization created specifically to warn about AI. So in other words, he literally pays people to speak for his side. And I had the pleasure of speaking to Professor Techmark at dinner, and he's truly a brilliant man, really. And I would keep complimenting him if he weren't a vegan, so I'm told. Madam President, these are speakers of your most welcome.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 480,
+      "contents": [
+        {
+          "id": "754b717f-8825-4a3c-b323-043962cc7fa6",
+          "content": "Now, before I have any more fun, onto the actual speech. So to my mind, I think, as I mentioned earlier, what's our best argument to favor this, which is just all the benefits AI has for us and all it can do for us. So these fine gentlemen, varying degrees of fine, have tried to convince you that it's some evil bug there, it's some superhero villain flying in the sky, it's going to destroy our lives. But I don't think they've quite appreciated, not the experts, far more than me, of course, just all it can do. I mean, first and foremost, if this weren't enough on its own, AI has the potential to completely revolutionize how we envisage and practice healthcare. I mean, take, for example, you can have a world in which you can have AI driving so quickly, so in such an advanced manner, the development of medical diagnostics and treatments, treatments which will greatly improve our ability to live. Beyond that, I mean, we can catch fatal diseases early. Just imagine a world where we have such commonplace AI systems that can analyze millions of patient records like that at the exact same time, and then just treat it like they're. In fact, down the line, if it gets advanced enough, you can have a scenario where you don't even have to come to the hospital, where the doctors can just get the system and diagnose your disease. I mean, who doesn't want to not go to the A&E ever again? Moving beyond that, if that weren't enough, I mean, it's also just so massively beneficial to us economically, you know, from sectors to mechanical, to agricultural, to, yes, for all the finance bureaus Tom is trying to recruit, you know, how do you think your job's gonna function in 20 years? And then not only that, not only that, but take what I think every single one of us here wants, a self-driving car. My friends, that is AI.. Not only will that stop us crashing into each other, well, with my driving skills, maybe not me, but hopefully most of you, but that will make it so much more convenient and crudely so much more safe for the world. And if that were not enough, if all of that was not enough, let's just take the example of climate change, which I think we can all agree is a bit of an issue. Now, with AI, from how it can optimize our energy consumptions so we don't overheat the planet, or how it can literally, you know, through its programs, quite literally predict the natural disasters that will inevitably occur, we will save tons and tons of lives. I mean, how can that be an existential threat? And in fact, dare I say, if anything, at this point, there'll be a necessity.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        1,
+        14
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 270,
+      "contents": [
+        {
+          "id": "d5f42f6a-b1c0-4525-a3bc-f29671fbcd4b",
+          "content": "Now, indeed, as I mentioned earlier, it's such a big part of all of our lives already. I mean, it's not some existential bugbear we haven't heard of. I mean, I just ask, how many of you have had to suffer through Siri on your phone, AI? Or how many of us have spent hours ? And in my case, literally hours, on the other side of some AI chat box customer service? Like, once again, my friends, that is AI. Or take Amazon, which I think is quite literally the one website we've probably all used. I mean, a lot of that runs by AI. I mean, you go on Amazon, you have your recommended. That's AI. Or take, maybe I'm projecting a bit too much, but take YouTube. YouTube recommended, AI. And I can say, at least in my case, I've spent many a free AM watching YouTube recommended instead of doing my essay. My friends, again, that is AI. AI is not some, yes, there's a lot we don't know about it. As a classicist, trust me, I know that. It's such a big part of our lives. And it's not, I think that's what I'm saying. It's not some, you know, it's not just some brave unknown. It is a known fact. It's such, it's become so much our normal that to just, as I suppose Sultan would want us to do, or any of these other very fine speakers, just throw it out as some threat. That's not practicable. That's not practicable. We can't do that without radically altering the way we live.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        14
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 150,
+      "contents": [
+        {
+          "id": "2b1c3981-0d57-4761-a6eb-6fdc6d980405",
+          "content": "And finally, finally, as I mentioned very briefly, and I shall hopefully expand on as a gentleman, so gracefully ask me, yes, AI is not perfect. There's a lot we don't know about it. It'll change tremendously in the next few years. You know, I allegedly do Latin and Greek. I can't tell you how. These guys may be, but not me. Yes, it's not perfect, but there is a wide, wide gulf between having issues and being an existential threat. And when you vote, when you walk through those doors, you don't have to think AI is great. You don't even have to think it's the best thing ever. You just have to think it's not Ultron or Thanos or some Dune-esque, you know, machine trying to kill you as in not an existential threat. And with that, I commend this motion to the House. Thank you very much.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat"
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 40,
+      "contents": [
+        {
+          "id": "168d5960-55f7-4d4d-b528-b75f92143278",
+          "content": "Thank you, Madam President, ladies and gentlemen of the house. Humanity is akin to a teenager, with rapidly developing physical abilities, lagging wisdom and self-control, little thought for its long-term future, and an unhealthy appetite for risk. Toby Ord, Precipice.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat"
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 85,
+      "contents": [
+        {
+          "id": "26df9f56-4572-46db-a435-f2218592e3db",
+          "content": "Toby is, of course, a philosopher in Oxford, and Precipice is not the only landmark hook to have originated from this place. In fact, when I helped to start the Centre for the Study of Existential Risk in that other place, one of my explicit goals was to help that other place to catch up to Oxford when it comes to study about existential risk. So, arguing about AI being an existential risk in front of an Oxford audience is a bit like preaching Christianity in Vatican.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat"
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 140,
+      "contents": [
+        {
+          "id": "7dba8530-160b-4ad7-92f8-90b1d5d64352",
+          "content": "Not to mention that there is an increasing consensus now, sandwiched between Alan Turing in 1951, predicting that we should expect to lose control to machines and the inventor of deep learning itself, Geoff Hinton, starting to have doubts about his life work. There are now hundreds of AI experts sounding their alarm bells. A recent poll found that 88% of AI engineers think that AI could destroy the world. And another one reported that 76% of American voters believed that AI was a threat to our existence. Just yesterday, there was news that one of the leading super-forecaster groups, Samot Sveti, published their prediction that their estimate for AI catastrophic risk is 30%. The battle for establishing that AI is an existential risk, a battle that I've spent roughly 15 years of my career on, has now all but won.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        0,
+        3,
+        11
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 95,
+      "contents": [
+        {
+          "id": "e5369bec-74eb-4373-8768-99a2f847b16e",
+          "content": "So I've set myself a bit more ambitious goal today, argue that the extinction risk from god-like AI is not just possible, but imminent now. And we urgently, urgently need to change our trajectory. I'm going to show that there are fundamental reasons why unaligned god-like AI will not leave any survivors. That they are now close to such AI, while having no idea how to align it. And how their counter-arguments, so unfortunately, are sadly extremely weak. Of course, I will need to be brief, so my arguments will be very condensed.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        3
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 135,
+      "contents": [
+        {
+          "id": "3c4cc736-999a-45d5-9f3e-5f489ff39873",
+          "content": "The reason why I expect god-like AI, and by that I mean an AI that can conceive and carry out much better plans than any subgroup of humans can, the reason why I expect god-like AI to be utterly lethal, is that by definition, it can control our environment. Rather than hacking into our computer, which of course it also can do, think about hacking into algae to make it produce what it wants, then venting the atmosphere, and finally pulling out the hydrogen from the sun. It's easy to show that such takeover happens in toy models. Indeed, in 2016 I gave a presentation just about that. Nor should we forget that humans have behaved similarly to countless other species. Species who were unfortunate, unlucky, to not have sapiens in their name.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        3
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 100,
+      "contents": [
+        {
+          "id": "e8deeae5-67e4-4fed-a144-971ba730f7e9",
+          "content": "Now the reason why I expect god-like AI to not care about humans, has to do with a dirty secret of AI industry. The frontier AIs are not built, they are grown. The P in JAT-GPT stands for pre-trained. Pre-training, perhaps we should call it summoning, is a process where a simple two-page program is soaked in terabytes of data and megawatts of electricity, and left like that for months. And then after that, attempts are made to tame the emergent alien mind. Importantly, those methods of taming rely on the AI being less competent than the humans who are taming it.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        0,
+        9
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 100,
+      "contents": [
+        {
+          "id": "d87ceac3-4ac2-471f-9c65-9308b99a3f56",
+          "content": "Now the reason why I expect that we are close to god-like AI, is that the trend of AI is getting more powerful, it's now visible to everyone, it's obvious. Just look at capability differences between GPT-2, GPT-3, GPT-4. GPT-2 was released in 2019. A simple extrapolation would take us to GPT-7 before this decade is over. So in summary, we are blindly growing increasingly competent minds, while hoping that they are not so competent that they spin out of control and destroy our living environment. Unfortunately, that hope is not justified, which explains the increasing anxiety among the AI developers themselves.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        0,
+        3,
+        9
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 65,
+      "contents": [
+        {
+          "id": "cdb6645d-5f98-4952-aa64-b8523c507d35",
+          "content": "So basically, what I'm telling you is that on the current AI trajectory, you are not going to live very long. Of course at this point, just like a patient that has received a terminal diagnosis, you are very much encouraged to seek for a second opinion. Unfortunately, having been part of this debate for more than a decade, I already know what you're going to hear.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        3
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 290,
+      "contents": [
+        {
+          "id": "c6fe2e6a-acce-4de9-a135-9c85bc3c970a",
+          "content": "Almost all counter-arguments fall into four categories. First, labeling. These are arguments, oh this is science fiction, this is alarmism, but also the oldie but goodie ad hominem. These are doomsayers. Don't listen to people with that non-virtuous property X. Or these are people who say X because of Y. Second, brain control. AI is like X, and X is very nice, right? And this is also the answer to your question.This has now reached grotesque levels. One prominent VC claimed recently that AI is basically just math, so why should we worry? Imagine the captain of Titanic announcing, don't worry passengers, this is just water.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Evidence",
+              "approach": "Factual Inaccuracy"
+            },
+            {
+              "strategy": "Refutation through Evidence",
+              "approach": "Unsubstantiated Assertions"
+            }
+          ]
+        },
+        {
+          "id": "d83ab9da-602a-4c28-864f-3298c830c07e",
+          "content": "Third, class of arguments. Human supremacy. AI can never do X. Or more moderately, we are very far from AI doing X. I guess this is a little bit in response to your question. This category I actually endorse, as reality can act as a judge here.Unfortunately, reality has been a very harsh judge here recently. The set of things that only humans can do is collapsing really rapidly.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            }
+          ]
+        },
+        {
+          "id": "dc07318a-d442-44a3-921e-805e95242f23",
+          "content": "And third one, or sorry, fourth category is topic change.I am more worried about X than AI extinction risk, so let's talk about X instead. Or like, let's talk about the benefits of AI instead. As you just heard from the opposition.Unfortunately, usually the other topic, sometimes very important. I agree that there are other problems. I agree that there are a lot of benefits from AI.But they are non sequiturs. They don't have any bearing on AI extinction risk. So here is a bingo card for the opposition arguments today. Labelling, frame control, human supremacy, and topic change. Have fun. Or it would be fun and games if it weren't so tragic.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Ignoring",
+              "approach": "Logical Irrelevance"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        1,
+        1,
+        9,
+        1
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 105,
+      "contents": [
+        {
+          "id": "96db7844-886c-4c18-a88c-2a2166d7cf1d",
+          "content": "It's like dashing the hoops of that cancer patient by pointing out that the second opinion, while comforting indeed, was simply wrong. Still, I think I can leave you with a hopeful note. There's now growing global consensus that unregulated, blind AI scaling is reckless and dangerous. So we need to constrain it or ban it altogether. Just like we banned human cloning. Regardless of which door you walk out today, once you're on the other side of that door, please take a moment to think if and how you can help. You have received a terminal diagnosis. Please don't simply ignore it. Thank you.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        4
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 85,
+      "contents": [
+        {
+          "id": "476b5891-4fb6-40bf-ad0b-7eaec6db2756",
+          "content": "Thank you. I want to thank Madam President, Chief of Staff Davis and Aaliyah for the invite. It is wonderful to see young women at the helm of one of the most important political institutions at a critical juncture in our world history. Thank you. My name is Yeshe Milner and I am the founder and executive director of Data for Black Lives. We are a movement of scientists and activists working to make data a tool for social change instead of a weapon of political oppression.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        7,
+        12
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 105,
+      "contents": [
+        {
+          "id": "e1fab9ad-f290-48ff-812d-727d43719eeb",
+          "content": "Today it's with honor and actually great pleasure of mine to argue against the motion of the house that AI is an existential threat. In a time of genocidal warfare, extreme income inequality driven by inflation and other economic practices. And at the same time, immense political division. I'm here to argue that the true existential threat is the concentration of power in the form of data in the hands of a few. You see the opposition nodding, so there you go. But before I get into my argument, I want to define existential threat as stated in the motion, but also in the context of AI.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        7
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 130,
+      "contents": [
+        {
+          "id": "d162d92c-781a-4b0d-86f5-b36a7f627a58",
+          "content": "It is not a blanket vanilla term, but one grounded in the resurgence of a distinct philosophical tradition, eugenics. It's interesting that the opposition opened with the paperclip experiment because that's a concept authored by Mr. Nick Bostrom, the founder, one of the founders of the what's called the X crisis movement. He defines existential risk as an event that could cause human extinction, or permanently or drastically curtail humanity's potential. This is different from a global catastrophic risk as he defines it, which we can recover from. And the use of the term existential threat instead of risk is actually as a linguistic trope in order to make the threat appear more dire. He builds on these ideas of existential risk using transhumanist concepts like diastogenic pressures.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        7
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 125,
+      "contents": [
+        {
+          "id": "43a9f349-9c82-4abe-93ff-af4a79dc24e0",
+          "content": "Diastogenic is the opposite of eugenic and it's based on the theory that people who were deemed inferior categorically racially would reproduce faster. They're the threat. Diastogenic pressures are only solved by eugenics practices. Eugenics was an international movement articulating genetic hypotheses, research, and immense policy prescriptions. During the first three decades of the 20th century, eugenics along with racism and imperialism had profound influence on thinking in Europe and it originated in the UK, but in Germany, France, Scandinavia, and North America where I live in the US, and there it became more than a theory, but a political and ideological regime. While Bostrom or anyone in the singularity or X crisis movement didn't invent eugenics, it lasted well before their time.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        7
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 50,
+      "contents": [
+        {
+          "id": "89cb2622-24ae-4860-a353-f7916a9cc00a",
+          "content": "And if we were to be honest, it shapes the very data science and scientific management practices of today. So there's actually another context to this definition of existential risk that I want to bring in because it's not what's being said and defined. It's also what's been redacted.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        7
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 145,
+      "contents": [
+        {
+          "id": "8eb9ab38-7d24-4f88-b816-a3890d0547a9",
+          "content": "Bostrom admitted to writing a racist email where he stated, take, for example, the following sentence, blacks are more stupid than whites. I like that sentence and I think it's true, but recently I've begun to believe that I won't have much success with that with most people. If I speak like that, that they would think that I were racist, that I dislike black people and thought it was fair if blacks were treated badly. I don't. It's just that based on what I have read, I think it's probable that black people have a lower average IQ than mankind in general. And I think that IQ is highly correlated with what we normally mean by smart and stupid. I can go on with this email, but he ends it by using the N word, which he does not redact by the way.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        7
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 230,
+      "contents": [
+        {
+          "id": "5c39769f-3b12-4b0c-a954-8659d6408f5e",
+          "content": "I don't just come to you as someone who's a movement of an organization that I started in 2017 to counteract the ways in which data is weaponized against black people. I come to you as somebody who understands quite literally this idea of risk. The very first time I even heard the word risk or threat was at nine years old in the computer lab at my elementary school. Another young student said, I'm at risk. Shocked. I said, what are you talking about? You're at risk. Like, are you okay? Because she was enrolled in an at risk and afterschool program for at risk youth, she believed what they had told her was that she would one day be at risk of early pregnancy, prison, early death, joining a gang. And to be honest, for so many of the young people that I went to elementary school and high school with, that became a self-fulfilling prophecy. While I survived what we know in the U S as a school to prison pipeline, many people did not. And my high school graduation, the first row were of empty seats to commemorate people who would, who died too soon. As a young black person, I've learned how to navigate this world where to be black is to be a problem, to be a threat, to be a risk.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        7,
+        12
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 350,
+      "contents": [
+        {
+          "id": "56b2bca7-23ed-4941-b9be-576e98770dc8",
+          "content": "And these ideas that I have to encounter and fight as stereotypes of just just the mere fact of being darker pigmented have been ingrained, automated into the public imagination in the very same way that they've been encoded into powerful artificial intelligence technologies of today and weaponized by those who currently have control and power. One example that I'll use is of credit scores. I brought this demand to the white house just this month to Congress to about to abolish FICO, which is the predominant most powerful algorithm at work in our country. FICO is the fair and Isaac corporation. It was started by a mathematician and an engineer 25 years ago to use artificial intelligence as a way to eliminate human bias when providing people access to credit. The inputs to the FICO algorithm as we're told are the amount of debt we have, the percentage of mispayments. All of this information are provided through a collusion of data brokers, Experian, Equifax and TransUnion, Experian, which is actually a UK based company. And then they're fed into the FICO algorithm. According to the shareholder reports at FICO, their scores are their number one product. Without a credit score, you can't rent a house. You can't qualify for student loans. You can't, increasingly you can't get a job in America and black people are three times more likely to be scored at the low six twenties than white people, even when controlling for education, debt and income. FICO scores reflect the ways in which algorithms hold put tremendous power over our lives. And as I mentioned, the impact is not on everyone. Yes, there is a threat, but it's not evenly distributed right here in the UK. According to the color of money report, black and Bangladeshi families have 10 times less wealth than white families. Black Caribbean families have 20 pence for every $1 made by white families. And to even go back to the US example, what's the impact of credit scores? Black people are 13% of the population, but represent 55% of unhoused.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        7,
+        12
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 110,
+      "contents": [
+        {
+          "id": "e81dc429-6f33-48aa-876b-8ac67f548151",
+          "content": "And I speak about this with passion because I grew up with a single mother who put herself through college, graduate school, send her kids to Ivy league colleges on a full ride, was a leader in her community. But because of these black box algorithms that are racially encoded and quite powerful with no recourse, we often were homeless all because of a three digit number. While it is in violation of federal law to deny people housing, employment and education based on race, you can't sue an algorithm. Algorithms have now become not Godlike, not super intelligent, but the way for people to be racist without being a racist.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        7,
+        12
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 165,
+      "contents": [
+        {
+          "id": "73284824-8056-4785-b9f5-c1f0c183fc3e",
+          "content": "By definition, what is an algorithm? This is what makes up artificial intelligence. It's a step by step process to solve a problem. A recipe is an algorithm, a list of instructions to make the dish, the ingredients that make up the dish and a result based on what we define as success. Whether we want to focus on making something healthy or something that just tastes good, regardless of health, these questions, these decisions are determined by a question. What are we optimizing? Algorithms are not just input and output, they're based on the objective function. What are we optimizing? For computational algorithms, what we are discussing is much more complex, but the function remains the same. Today, I ask all of you, are we optimizing for a future where data, AI is being used as a tool to promote equity, fairness, justice, and for everybody, including communities of color, or a techno feudalist society where a machine learning model doles out mass suffering?",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Human Control over AI",
+        6,
+        12
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 180,
+      "contents": [
+        {
+          "id": "e4391c0d-7e93-4ae5-a80e-5e36c6c88ea2",
+          "content": "To quote a political theorist that we, that we love, Achille Mbembe, who has done extensive work on actual threats, especially on the idea of necropolitics. Necropolitics is the use of social and political power to dictate how some people may live and how some people must die. The deployment of necropolitics create what we call death world. Or new and unique forms of existence with vast populations are subjected to living conditions that confer upon them the status of the dead. I come to you from the land of the dead, communities where people have been stripped of opportunities, where the fire hoses and police dogs of the past have been replaced with the FICO algorithms, scoring models, and risk assessments of the present. We are not afraid of AI becoming human. What we are afraid of or how it is going to be used and it has been used to reinforce and justify long held beliefs of who is human and who is not. Who deserves the rights and privileges afforded by not just sentience, but life.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        7,
+        12
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 180,
+      "contents": [
+        {
+          "id": "d9501b9b-e2a9-4555-a162-58b2bc9f2929",
+          "content": "We need to pause. We don't need to pause AI, but we need to abolish big data. We need to dismantle the structure that put the power of data into the hands of a very few. Yes. No, I'm going to get, I'm going to get to what I'm going to talk about. Let me finish. Because let me say it. If we focus on AI as an existential threat, we miss the opportunity to put these powerful tools into the hands of people who need it the most. At Data for Black Lives, we are reclaiming data as protests, as accountability, and as collective action. Through my work, which you can read about online and look at, we've been able to shape the role that data plays in public life. And we want to invite all of you to not just join us in voting for the opposition, but join our movement to finally change the cast of characters of not just who's at these debates, but who's at the table around how these technologies are made. Thank you.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        7,
+        12
+      ]
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 100,
+      "contents": [
+        {
+          "id": "e09c711b-2733-49bc-9c39-39ef93b88c77",
+          "content": "Thank you very much, Madam President, for giving me this great honour to speak once again in this great and venerable chamber on tonight's motion. On a personal note, I say it was a great pleasure to work with you over the last couple of months and I congratulate you for the fantastic term card you've put together. Ladies and gentlemen, for the past 200 years, the society has debated the most pressing issues of its time and tonight's debate on the implications of artificial intelligence for the way we live is doubtlessly one of the most pressing issues of our time.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 175,
+      "contents": [
+        {
+          "id": "5a5a8e7a-78e4-41aa-9fea-e12c57324140",
+          "content": "Before I move into my main argument, I would also like to say some words on the motion and the burden which the proposition bears tonight. This house believes artificial intelligence is an existential threat. We do not know what the threat is to, but from a sort of general understanding, I think we need to adopt a very high burden here materially and assume that we need to show that artificial intelligence is an existential threat to the way we live and to core values which we hold dear. However, we must not show that this will inevitably happen. We must only show that a threat thereof exists. So don't be fooled when the librarian tells you all the fantastic uses of artificial intelligence, all the prosperity it can bring. We do not dispute this in the slightest. But what the opposition has failed to show so far is that there are adequate safeguards in place which would mitigate the risk which artificial intelligence poses. So my fellow speakers on proposition... No, thank you.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        2
+      ]
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 230,
+      "contents": [
+        {
+          "id": "ca89f0e3-a610-4ddd-afff-bb41e5d90f6e",
+          "content": "My fellow speakers have already taken quite a drastic picture of the future with artificial intelligence. I shall go one step back and I shall not assume artificial intelligence as this godlike menace, but I will move forward from the artificial intelligence. We have generative AI as Chachi B'tee or other applications which we are already aware of in the foreseeable future. So I will not paint a dystopian Terminator-esque image of these Frankensteinian creations which suddenly turn on their masters to eliminate them. Instead, I see artificial intelligence as we have it now as a tool which humans can use to further the ends that they set. However, it is an extremely potent tool in doing so, rivaled historically maybe by the World Wide Web, the personal computer, the steam engine locomotive, and maybe the invention of the wheel. Now it is clear that because of this potency, artificial intelligence bears the great risk of disrupting society severely. A study by Morgan Stanley shows that 300 million jobs worldwide are at risk of being automated in the foreseeable future, and a McKinsey study shows that 30 percent of jobs in the United States are at risk of being automated in the next seven years, so until 2030. And it is especially people from ethnic minority backgrounds who are in occupations which are at risk of being automated.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        12
+      ]
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 180,
+      "contents": [
+        {
+          "id": "9c027f3a-e9e3-46e0-a6af-a6f0f79031a8",
+          "content": "However, it is not only simple jobs at risk of being automated through artificial intelligence, but also coders, or web designers, or lawyers like myself. So if you'd been hoping for a bright future doing due diligence for the M&A team at Slaughter in May, I fear that in the next couple of years you might be out of business. Now this leads to an existential threat for those people who will lose their jobs. Existential in the sense they will not be able to feed their families, they will lose their sources of income. And because through the industrial revolution a lot of manual labor moved to intellectual occupations which are now being automated by artificial intelligence, it is not clear that the people who are losing their jobs due to automation in artificial intelligence will be qualified to take up new job opportunities created through artificial intelligence. And thus I put it to you, artificial intelligence does bear a risk, an existential risk, of threatening our social contract as we have it in society, and eroding social cohesion.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        12
+      ]
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 375,
+      "contents": [
+        {
+          "id": "6e1433df-7fd9-4d1f-93ee-03abd25f30e0",
+          "content": "Because even if you don't buy that, there is also a further risk, and that is at a global scale. Because of course artificial intelligence, because of the speed that it is developing at, the great potential for GDP growth it has, it is a sort of dreadnought moment in the geopolitical framework. There is a great threat of other states suddenly getting enormous growth, and these could be fantastic states and a great opportunity for them, but it could also be tyrannies, dictatorships, authoritarian states suddenly gaining enormous power. We can see for instance China with extremely strong development in artificial intelligence, and this does also bear a great risk for us on the geopolitical scale of living life in the free world. But apart from these general threats of disturbance of the geopolitical framework of the domestic situation we live in, there are of course also dangerous and mischievous uses which also pose existential threats to various values which we hold dear. For instance, deep fakes already now can be created, images which look genuine, which show people in very compromising situations, and these pose an existential threat to people's dignity and reputation. Face recognition software in the hands of private entities or states poses an existential threat to privacy when combined with artificial intelligence. And a further very grave threat, which I believe one of the greatest of the artificial intelligence which we have now, is fake news created by artificial intelligence. Articles which seem very genuine and thought through, accompanied by images which seem to back the claims made, disseminated over the worldwide web in the service of a foreign state trying to intervene in elections or hampering the democratic process. And if we do not know what the sort of factual basis is we're basing our decisions on in a democracy, this makes it impossible for us to come together as a society and find out what we should do facing a certain set of facts. And this is an existential threat to democracy and the way we live. Now I believe I have shown various ways in which we can see that artificial intelligence bears existential risks for the way we live and values we hold dear.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        12
+      ]
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 230,
+      "contents": [
+        {
+          "id": "8f0ff387-5852-4c6a-af5b-f9659cff6dd4",
+          "content": "And this is not only a remote risk or some sort of ivory tower possibility I've come up with, but the trouble is that there are just no safeguards to prevent this effectively. Of course, as has been pointed out, we've had many great technological advancements which have changed society. However, these could usually be harnessed, the good of these, through regulation because the risks could be mitigated by putting it in boundaries which would make them safe for use in society. However, through the extremely fast development of artificial intelligence, and at the same time the great potential it bears, both for GP growth but also for just general power projection, it is very difficult to find international consensus on regulating artificial intelligence. If a state wants to in some way intervene in other states it is not friendly and unfriendly relationships with, it is frankly absurd to think they will agree to international frameworks which prevent development of such artificial intelligence. And furthermore, any regulation will deter development. So they say that, for instance, the United States are the world champions in artificial intelligence, whilst the European Union is the world champion in artificial intelligence regulation, and doesn't put out much. So if you regulate you always risk potential in developing artificial intelligence and thus risk falling behind other states, potentially authoritarian states, like for instance China.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        12
+      ]
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 95,
+      "contents": [
+        {
+          "id": "8198eb38-7939-43a6-a5e9-47a95993974f",
+          "content": "And therefore, if you vote tonight in proposition, you will not be voting for general scepticism of technology, you will not be voting for some overly pessimistic view of the future and what artificial intelligence can bring, but you will be voting for a very realistic view of the technologies which we have on the table now. And you will see that there is a great challenge we must face if we want to harness the power thereof and make sure that we avoid the existential risk that it has. Thank you. Thank you.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        4,
+        11
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 95,
+      "contents": [
+        {
+          "id": "4dd364eb-4019-4180-bb41-21b4e927f41b",
+          "content": "Humanity's fear of technological progress is long-standing. If you're living during the Industrial Revolution, it's very likely that the automation anxiety you would have been feeling mimics contemporary headlines that we see. However, past inventions, once considered existential threats, did not materialize as such. While AI does introduce complex risks, labeling it an existential threat is premature and it lacks a solid foundation. Experts disagree about how AI will develop, what the timeline is, and what the level of intelligence that it can achieve. However, history underscores our very limited ability to foresee a technology's exact applications.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        1,
+        14
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 50,
+      "contents": [
+        {
+          "id": "4846fc62-b69b-4e69-9edb-70eec89fbb6c",
+          "content": "Our epistemic horizon is incredibly limited. We cannot predict the consequences of our actions in the medium term, let alone the coming decades or centuries. As Kagan noted, there will always be a very small chance that some unforeseen, disastrous, or fantastically wonderful thing results from our actions.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        1
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 80,
+      "contents": [
+        {
+          "id": "61ac5393-06e9-47e0-8c4d-613957ced42b",
+          "content": "The proposition must show why it is necessarily the case that the disastrous effects are certain, branding AI not only a globally catastrophic risk, but an existential threat. One second. This extreme stance is excessively pessimistic and epistemically indulgent, imposing a substantial burden of proof.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            }
+          ]
+        },
+        {
+          "id": "e40f2dd3-00d9-466e-9dac-42de7e4d818f",
+          "content": "The opposition acknowledges the potential for AI's negative effects, but insists that a claim as absolute as an existential threat requires far more empirical evidence and epistemic certainty than the proposition has provided.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Inadequacy",
+              "approach": "Insufficiency of Arguments"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        1,
+        "AI as Existential Threat",
+        4
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 100,
+      "contents": [
+        {
+          "id": "321f934b-ac6b-48cd-852b-a2cf92da923d",
+          "content": "To begin in typical PPE fashion, let's deconstruct the key terms in tonight's motion. AI is an existential threat. Existential breaks down into the physical and metaphysical aspects. First, I will argue that AI doesn't threaten the physical existence of humanity because we possess both the incentive and the capacity to implement preventive methods through design and regulation. Secondly, I show that AI doesn't pose an existential threat to the experience and shared understanding of what defines humanity. Also note that the motion is in present tense, while the arguments presented by the proposition are founded on future developments of AI.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        4
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 85,
+      "contents": [
+        {
+          "id": "62f0aa96-37f9-4d4c-acb5-9bc10b53d3a5",
+          "content": "Powerful AGI, an intelligence explosion, or superintelligence all revolve around whether AI will become an existential threat, not that it currently is. These arguments rely very heavily on hypothetical and abstract scenarios rather than being grounded in empirical forecasts. Nevertheless, for AI to be a current existential threat, the proposition must show, number one, that AI developments will indeed track these alarming scenarios and that it is necessarily the case that they will, and that we are unable to effectively prevent such risks.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat"
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 130,
+      "contents": [
+        {
+          "id": "c9f814b8-e65d-42f9-ab2d-cd4908a8fe4d",
+          "content": "AI systems don't have motivations or intent. They operate based on pre-programmed rules and objectives that we give them and the data inputs that they learn from. These are elements that human developers can control and constrain. For example, misinformation is such a terrible issue. If we aim to ensure accurate and reliable responses from an AI system, we can limit its data to highly reliable ones, peer-reviewed books, academic journals. Developers can design boundaries and safety features to prevent AI from being programmed to cause harm or to pursue destructive methods for achieving a beneficial goal.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Evidence",
+              "approach": "Unsubstantiated Assertions"
+            }
+          ]
+        },
+        {
+          "id": "428be99c-de6e-47c8-9fcb-75c37fab979b",
+          "content": "Sultan pointed out that the probability of aligning AI 100% and removing all risk is very small. But it's not the case that we expect zero risk with other technologies that we use.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            },
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Contradictions"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        4,
+        "AI as Existential Threat",
+        4
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 160,
+      "contents": [
+        {
+          "id": "bbaf5828-b13a-4cdd-b6e5-2604f1b3d173",
+          "content": "Just an example, nuclear energy. Following Nozick's principle of side constraints, we can impose limits within which AI can perform tasks. A self-driving vehicle programmed to follow traffic rules and only drive on public roads is limited in how it gets you to work quickly. Humans not only control the design of AI, we also provide AI with the means it can use. A self-driving car only functions if we choose to fuel it. Therefore, humans exert significant control over AI by carefully considering the means that we offer it and the system that we choose to introduce it into. Taking this back to first principles, AI lacks consciousness and understanding. It is therefore a tool that is reliant on some degree of human direction. If there is an existential risk with AI, it's not the systems themselves, but the humans behind them who pose the threat. By regulating and mitigating destructive human actions, AI is not an existential threat.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        4
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 140,
+      "contents": [
+        {
+          "id": "3316a926-81de-4f8c-aefb-b894090976c8",
+          "content": "Moving on, there is both an incentive and a capacity for AI regulation. Politicians, lawmakers, and companies worldwide have the incentive to invest in and collaborate on regulatory systems. Why is that the case? Because of the reach and extent of AI to potentially fundamentally reshape our institutions, our public systems, our industries, and our daily lives. Growing public awareness and growing expert discourse on the topic increases the political salience of AI among electorally significant groups, incentivizing a regulatory response. Substantial attention to AI-related concerns should in fact alleviate our apprehensions. Secondly, there is also a capacity for regulation. It is exclusively up to people to establish the rules for how we wish to use AI and how to let it interact with humanity. Robust government oversight, transparency requirements, liability for AI developers, and interdisciplinary collaboration are required.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        4
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 115,
+      "contents": [
+        {
+          "id": "7496aa23-5319-41a2-b2a8-3ea0b06b4533",
+          "content": "Similar to international agreements on nuclear nonproliferation and bans on chemical weapons, we can establish conventions to prohibit and heavily regulate autonomous weapon systems. Currently, very few players possess the cutting-edge computing resources, necessary chips and hardware, and financial capital to develop and train powerful AI. A significant advantage to regulating only a few players is that it's more feasible. A smaller number of actors facilitates their identification, monitoring, and the alignment of their interests. The model charted by these first movers in military and civilian AI regulation determines the incentives that subsequent countries and companies will face in developing AI. We have the means to enforce preventive measures and avoid AI becoming an existential threat.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        4
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 355,
+      "contents": [
+        {
+          "id": "9ad9ab61-497b-45c8-93e6-79c4bd110d6e",
+          "content": "In the final section of my speech, I explore why AI is not an existential threat to the philosophical underpinnings of humanity. I want you to take a second to think about what makes you human. AI doesn't threaten our consciousness, our intentions and will, our moral propensity, or our creativity. AI cannot compete with these distinctively human features, no matter how intelligent it becomes. The experience and shared understanding of what we consider to be humanity is not under existential threat. Let's delve deeper into creativity, as it was mentioned, AI art, right before. What is creativity? Is it generating something novel by combining existing patterns of information? While AI does satisfy this definition, AI-generated art lacks expression and artistic value. Creativity encompasses more than this rudimentary definition. People or processes are creative to the extent of, and because they produce creative products. Products are creative on account of three conditions. They are novel, they are valuable, and they are created with agency. Generative AI products are not creative in the same way that a snowflake is not. It's new, it's unique, it might even have aesthetic value, but it lacks agency in its creation. Art goes beyond aesthetic value. It involves artistic intent, authenticity, the artistic process, and the expression of human emotions and experiences. AI doesn't analyze art and then create its own. It merely identifies patterns and replicates existing styles without actually conceptualizing or contextualizing its creations as art. This means that the AI art, you know, it might sell for a lot of money, but it lacks artistic responsibility. It cannot form genuine artistic expression. You know, the creative process is fundamental to art. It's not just about whether we're using semi-automated processes or even technology as a medium. But it's about the absence of an artistic reaction or even an intent in the process, and that's what makes art valuable. You know, we value art that responds to something because it connects us to the lived experiences of other people. So AI doesn't threaten creativity, a distinctively human trait, nor the true value of human creative output.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        13
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 125,
+      "contents": [
+        {
+          "id": "771cc9e3-9f7f-40c4-924e-d899e94598a6",
+          "content": "I'm at my conclusion. I don't think I have time, sorry. So to conclude, AI does not pose an existential threat to humanity, be it in the literal or the metaphysical sense. Human direction in AI development is paramount, and we possess both the incentive and the capacity to implement preventive measures for AI risk through design and regulation. Furthermore, distinctively human characteristics will continue to define our humanity alongside AI's advancement. All powerful tools carry risks. The goal is not to get to no risk. But it's unjustified to extrapolate these risks to an extreme. There is a difference between a globally catastrophic risk and an existential threat, and the proposition has failed to demonstrate the necessity of the former, let alone the latter. Thank you.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        13
+      ]
+    },
+    {
+      "sessionOrder": 6,
+      "turnOrder": 6,
+      "debaterOrder": 3,
+      "groupType": 0,
+      "count": 295,
+      "contents": [
+        {
+          "id": "a581b284-15fe-42c0-8174-aa8e5feaae5c",
+          "content": "It's such an honor and pleasure to be here in England's greatest university. I've counted many different definitions of existential threat tonight. If we were in some very sloppy thinking place like Cambridge, I would just leave it at that, but because we're in Oxford, I'm going to define what I mean by existential threat. First of all, the term existential risk was defined by an Oxford professor, and I'm going to go with his definition, which is a threat of human extinction or permanent limiting of human potential, and they'll become important in a little bit. What about threat? What is a threat exactly? Well, for example, Silva, you defined a threat as something which is 100% certain to happen, and then very successfully attacked that. But I looked it up, not in the Cambridge dictionary, in the Oxford dictionary, and it said that a threat is a possibility of something bad happening. What does a possibility mean? It means the probability of the bad thing happening doesn't mean it's 100%, it means it's more than zero. We had a good question from up there somewhere, where do you draw the line? Well, if you're talking about something like extinction, suppose there is an asteroid which will kill us all if it hits us, what is the probability threshold where you feel you really need to take action? You have to look into your hearts and answer that. Is it one in 10,000? Is it one in 1,000? One in 100? Regardless of what it is, that's what you should think of when you choose which door to walk out of. If you pick 1%, if you think the risk of an existential threat is more than 1%, you go through, then you're yay.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        0,
+        2,
+        10
+      ]
+    },
+    {
+      "sessionOrder": 6,
+      "turnOrder": 6,
+      "debaterOrder": 3,
+      "groupType": 0,
+      "count": 160,
+      "contents": [
+        {
+          "id": "8d7b4cce-a4a5-4585-a341-d75176e9117e",
+          "content": "Two of the opposition speakers said it's only a threat if it's happening right now.And they said, AI is not a threat because we don't have AGI yet, super intelligence. So suppose this asteroid that's heading towards Earth again isn't going to hit us for 20 years. Does it make any sense to say it's not a threat, even if the best Oxford astronomers have calculated that it has a 99% chance of hitting us? That's ridiculous.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            }
+          ]
+        },
+        {
+          "id": "5f638f82-3763-4a33-a3b0-abaa4a446904",
+          "content": "So suppose this asteroid that's heading towards Earth again isn't going to hit us for 20 years. Does it make any sense to say it's not a threat, even if the best Oxford astronomers have calculated that it has a 99% chance of hitting us? That's ridiculous.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Reduction to Absurdity"
+            }
+          ]
+        },
+        {
+          "id": "e03e70f1-7f8a-435a-ad59-cd997e62f801",
+          "content": "And ironically, Sebastian, when you said that you only count risks that are happening, things are happening now, not in the future, still turned around and said that catastrophic climate change is a threat, even though it's happening in the future.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Agreement",
+              "approach": "Revaluation"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        0,
+        2,
+        10,
+        0,
+        2,
+        10,
+        "AI as Existential Threat"
+      ]
+    },
+    {
+      "sessionOrder": 6,
+      "turnOrder": 6,
+      "debaterOrder": 3,
+      "groupType": 0,
+      "count": 65,
+      "contents": [
+        {
+          "id": "b675d8cf-bf16-4eda-937a-b0e516c31c12",
+          "content": "So now, yeah, ask me in four minutes. So okay, so why should we worry about this stuff then? Raise your hand if you study history. You know then that we can only really understand the present if we study history. I think it's very easy to get so blinded by all the recent stuff that's happening with AI that we lose the context.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat"
+      ]
+    },
+    {
+      "sessionOrder": 6,
+      "turnOrder": 6,
+      "debaterOrder": 3,
+      "groupType": 0,
+      "count": 35,
+      "contents": [
+        {
+          "id": "3e8bec61-7b91-497b-8e2e-d8a7d52f6f1e",
+          "content": "So if you are lucky enough to have 50 quid in your pocket, can you take it out, please, for a moment? Let's see how well... Oxford is charging too high fees, I think.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat"
+      ]
+    },
+    {
+      "sessionOrder": 6,
+      "turnOrder": 6,
+      "debaterOrder": 3,
+      "groupType": 0,
+      "count": 335,
+      "contents": [
+        {
+          "id": "16b6daab-8dc9-4ee9-bad9-6c823e982bdf",
+          "content": "So this gentleman here, Alan Turing, has already been mentioned. Really the Einstein of computer science, amazing man. Not only viewed as the founding father of computer science and of artificial intelligence, also really an amazing war hero. Raise your hand if you saw Imitation Game, the movie. Yeah, well then, I'm preaching to the choir here. Helped crack the Germans' code by building the first ever programmable digital computer. Pretty smart dude. So he said back in 1951, as Jan already mentioned, that if we ever get to machines that can outsmart us, then they will pretty quickly leave our feeble intellects far behind and we should expect, he said, that at some point they will take control. The machines will take control. That's not particularly rocket science. When we showed up in the rainforest, tough luck for all the animals that live there, we took control, not because we had bigger muscles, but because we're smarter and it didn't always work out for them. This is his argument and we have to pay respect to his intellect. We can't just diss him without giving good counter-arguments. I know it sounds like science fiction, machines taking control, but nuclear weapons sounded like science fiction 1930 and when Alan Turing formulated the Turing test, which he heralded as the final milestone before we should really start freaking out, having something like Chachi PT-4 sounded like science fiction also. So saying that something sounds like sci-fi does not imply it won't happen. It's just a really, really lame argument. And it's not just Turing. Sam Altman, CEO of OpenAI that's given us Chachi PT, has said himself recently that it could be lights out for all of us. That's an existential threat, isn't it? In fact, Dario Amodei, CEO of Anthropic, one of the AGI competitors, even put a number on this risk. He said he thinks we have two or three years left until we get outsmarted. In three minutes, I'll take it.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        "Human Control over AI"
+      ]
+    },
+    {
+      "sessionOrder": 6,
+      "turnOrder": 6,
+      "debaterOrder": 3,
+      "groupType": 0,
+      "count": 175,
+      "contents": [
+        {
+          "id": "ba4d6397-24db-4f83-9b5b-b0cc95263779",
+          "content": "In May of this year, we had all the CEOs of the AGI companies, Google DeepMind here in London, OpenAI, Anthropic, and a who's who of leading AI researchers, including at Oxford, saying this is an existential threat. Human extinction is something we have to take seriously.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Evidence",
+              "approach": "Unsubstantiated Assertions"
+            }
+          ]
+        },
+        {
+          "id": "70602ecb-aba3-4d08-9a65-74f239ec2193",
+          "content": "Sebastian, you said, oh, AI is not evil. Therefore, it's not an existential threat. Technology isn't evil. And it's also not morally good. It's a tool and we can use it for good things and bad things. Turing was well aware of this. And that does not change the fact that it's an existential threat.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            }
+          ]
+        },
+        {
+          "id": "37c18223-936f-4207-be8d-edc9b62b2e2f",
+          "content": "And Kesha, I agree with you on many things, but you got that little bingo score right there because you said Nick Bostrom warned of existential. It's an existential threat. And he said these really bad things. Therefore, it's not an existential threat. So yeah, I got you.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Agreement",
+              "approach": "Revaluation"
+            }
+          ]
+        },
+        {
+          "id": "56581214-566f-4cbf-aef8-58369319591c",
+          "content": "Actually, let me pick on Silva for some democracy here. Actually, let's move on. I picked on you once already. I want to spread my graces.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Ignoring",
+              "approach": "Other Methods"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        "AI as Existential Threat",
+        "Human Control over AI",
+        "AI as Existential Threat",
+        "AI as Existential Threat"
+      ]
+    },
+    {
+      "sessionOrder": 6,
+      "turnOrder": 6,
+      "debaterOrder": 3,
+      "groupType": 0,
+      "count": 245,
+      "contents": [
+        {
+          "id": "5f6e7cc1-0f71-4b2e-b94c-a550032f1c58",
+          "content": "In fact, if you think about Alan Turing's warning, why he was warning, if you think of AI as just another technology like the steam engine or electricity, you won't be very worried. But you see, Alan Turing was taking the long view. He was thinking of it more as a new species. We are, as a matter of fact, right now building creepy, super capable, amoral psychopaths that never sleep, think much faster than us, can make copies of themselves and have nothing human about them whatsoever. What could possibly go wrong? Once we have out there in the world entities that we cannot control, I'll talk about how to control them tomorrow if you come back at 5pm. But if we can't control them and they're much better at thinking, speaking, manipulating people, getting things done, the future belongs to them, not to us. This is what Turing realized and in the 72 years since, nobody has convincingly refuted that argument. It's really as simple as that. We stand to lose control. And to disclose an existential threat, according to the Oxford definition, is not just something that drives us extinct. It can also mean something that permanently limits our potential. So if we lose control to machines, either directly to the machines or to some horrible people through too much power concentration that managed to control us forever in some sort of dystopian 1984++, that is an existential threat by this very definition.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        4
+      ]
+    },
+    {
+      "sessionOrder": 6,
+      "turnOrder": 6,
+      "debaterOrder": 3,
+      "groupType": 0,
+      "count": 75,
+      "contents": [
+        {
+          "id": "5c385af5-66cb-4fb6-b3b4-38c47f32bdf5",
+          "content": "So let's not do this. And I want to just end with a note of hope. Jan, you gave them all a terminal diagnosis. That's a little too harsh. I think this might still be treatable. So what I think you're really voting on if you vote yes for existential threat is vote yes for taking this really seriously and being really motivated to go out there and do something about it. Thank you.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        4
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 3,
+      "groupType": 1,
+      "count": 65,
+      "contents": [
+        {
+          "id": "f1f69935-f4ee-43ac-8ccb-4e5231a05c4f",
+          "content": "First of all, it's a great honor for me to be here, representing a somewhat underrepresented community, which is the scientists and also the engineers who build those super AI machines. In fact, in my backyard, I have two large-language models being trained, and also we are training the models for biology and so forth. I've been carefully hearing, listening to the arguments from both sides.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        1,
+        4
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 3,
+      "groupType": 1,
+      "count": 50,
+      "contents": [
+        {
+          "id": "8d8a10ff-a827-4360-8315-25d0c4c8533b",
+          "content": "I hear a lot of emotions, a lot of passions, anger, and fear, and many things, but to be honest, I didn't hear too many facts.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Evidence",
+              "approach": "Unsubstantiated Assertions"
+            }
+          ]
+        },
+        {
+          "id": "4daca8f7-4789-4d64-8a3f-48b1e4c9279f",
+          "content": "And also, I heard a lot of jumping reasoning, from A to B, without stepping stones in between. I'll give you a few examples.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Other Methods"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        1,
+        1
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 3,
+      "groupType": 1,
+      "count": 140,
+      "contents": [
+        {
+          "id": "e5cf677b-61a7-45d8-bc83-36d7fcae2bed",
+          "content": "One example is that, oh, ChargPT-3 is so powerful, it generates articles and so forth. It does planning, in some way, two or three steps correctly. And then, the next is that, what about it starts to plan infinitely well, and also starts to plan against us? Well, technically, there is a feasibility issue to be answered, and also, it's like, hey, I'm riding a bicycle, or I'm driving a car.I can drive faster and faster and faster by spitting out gas, and therefore, the car will fly and then will take me to the moon and to Mars and so forth. There is an ignorance on the paradigm shift sometimes needed to even make continuous progress, and AI is no exception of that. AI can take us to a certain point, but not to infinity, like a god-like GPT.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat"
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 3,
+      "groupType": 1,
+      "count": 40,
+      "contents": [
+        {
+          "id": "d9533f79-8937-4e54-bcc9-d8055f23910a",
+          "content": "In fact, that's the first time I heard that there is a god-like machine through the current path of AI developments. Give me a second, because I'm short of time. I will give you some time to answer questions after that.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        1
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 3,
+      "groupType": 1,
+      "count": 155,
+      "contents": [
+        {
+          "id": "26cfa4b5-5c61-4ec5-a50c-8e2f2a888f3f",
+          "content": "One of the issues that I want to point out is that, what we have been talking about so far, most likely, is an abstract risk, an abstract damage and harm, in spite of the fact that there are many technologies which have been producing, demonstrating the harms. I'll give you a few examples, right? We all see the COVID, or maybe other form of virus, either engineered or leaked from captured animals into the world. That's a real risk. The way, say, biology, therefore, poses an excessive risk to mankind. Likewise, I can give you examples about chemical weapons. Even 100 years ago, it produced such a human loss in the order of tens of thousands. Nuclear bomb, not to speak. AI has been given the honor to be singled out as the only branded excessive risk. I need to ask why, because it is actually not yet based on a demonstrated harm of that magnitude.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        8
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 3,
+      "groupType": 1,
+      "count": 160,
+      "contents": [
+        {
+          "id": "5c8b9846-6dc1-4bb9-83db-6a440741d885",
+          "content": "And I scratch my head to find the reason why this is receiving such a disproportional attention, given the relatively modest and very often time controllable risk that we experienced so far. I want to emphasize controllable. Remember, biology, chemistry, and the physics, and many science, they actually happen in the physical world. Their experiments happen in the lab or in the field, and they actually do impose a material risk when something goes wrong. At least all the AI productivity and also the inventions is a digital device. It is sitting in the computer. If it comes to kill you, it needs someone to shoot a gun, because the AI itself does not have that physical vehicle to even execute that harm. Therefore, something else is needed. Therefore, you can say that AI could be a conspiring kind of a partner or a tool, but there is another part in this whole game that we didn't even bring it out.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        8
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 3,
+      "groupType": 1,
+      "count": 55,
+      "contents": [
+        {
+          "id": "9af6b4d2-dfed-42b0-9c26-6311dda2de37",
+          "content": "And in most of these cases, it's the human being. I heard a brilliant statement just now that nobody threatens the existence of a human being than a human being himself. I totally agree with that, because even the creation of the AI for good and bad is actually by and large in a mankind.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        6
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 3,
+      "groupType": 1,
+      "count": 85,
+      "contents": [
+        {
+          "id": "5dbbde4c-aae4-4f8e-8cbd-b44a35e42bb9",
+          "content": "And also, don't forget that, comparing to many of the tools that we're using now, mechanical tools, biological tools, and other things, AI products and the functions has probably the most amount of checking points that you actually can use, okay, including shutdown machines and computers. But there are many other ways to patch the code, to change the data, to rewrite the loss function. There are many, many technical and also policy and also regulatory tools to contain AI better than many other existing products.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        6
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 3,
+      "groupType": 1,
+      "count": 135,
+      "contents": [
+        {
+          "id": "776522b4-08b6-402b-a423-8fa952a673d2",
+          "content": "And lastly, I also want to point out one thing that is often ignored. What is AI? In fact, the AI I hear today is very, very different from the AI I work on in my occupation every day. Okay. What I hear here is that AI becomes, that God becomes everything. Okay. It is, on the one hand, a science, and then a technology, and then a product, and then maybe the people who produce that. You cannot basically blanketly, you know, label so many things with just one word and call it a risk. Because that is leading to things that is completely inactionable, right? So this is actually the flaw of the argument that I hear, that I don't even see a tangible and legitimate subject that I can act against.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            },
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Contradictions"
+            },
+            {
+              "strategy": "Refutation through Ignoring",
+              "approach": "Logical Irrelevance"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        4
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 3,
+      "groupType": 1,
+      "count": 140,
+      "contents": [
+        {
+          "id": "66fd19a1-f9f9-4ddb-b628-549ad2c916ff",
+          "content": "And then the risk definition, I also hear the shifting characterizations of that, starting from something as big as a God, and then down to something that is becoming, okay, suppressing human creativity, also can be branded as excessive risk. Or then it goes down as small as causing someone to lose jobs and so forth. So this is not the way we characterize a fundamental, excessive risk. I think excessive risk should probably have the following few characters, like we describe, for example, a natural disaster, say an asteroid hitting the Earth, or a super volcano, etc. There has to be something unstoppable. And then if it is a man-made or an artificial thing, then it should also come with the intent, the ability, and also the uncontrollability. And I find AI not qualified for either of that.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Contradictions"
+            },
+            {
+              "strategy": "Refutation through Inadequacy",
+              "approach": "Insufficiency of Arguments"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat"
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 3,
+      "groupType": 1,
+      "count": 195,
+      "contents": [
+        {
+          "id": "38f6fd4b-7e5b-442b-b540-ecd5018d2924",
+          "content": "Intent, we've heard the argument already. Intent is not coming out of the blue, right? It is a very, very personal and also contextualized project or object that is very, very typical to humans. But for a machine, you call them an accident when something goes wrong, rather than you call them intent to kill you, right? So how to program intent into an AI system right now is unknown. And technically, I don't find there is a kind of a good rationale to justify or to conclude that AI machine in the future will have that, because AI requires data to train, to learn, and then to extrapolate. It is a statistical interpretation and also some extrapolation. And from the data, it doesn't tell you basically to have open questions to be asked. I heard one great argument about the product manager and the engineer relationship. It's not about, hey, I want to have product A, therefore, someone will go and implement. It takes through a lot of understanding and the cross work to understand exactly intent and also to come up with a solution, not allow to come up with the intent itself.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        2,
+        6
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 3,
+      "groupType": 1,
+      "count": 115,
+      "contents": [
+        {
+          "id": "62724230-b5bd-495e-b5cb-0acaead3c2cb",
+          "content": "Ability, I just mentioned that there is a huge technical gap from now to the future, to even making modest progress in our AI capability. And certainly, unstoppability, I just mentioned, checking points in AI machines exist in many places. After all, it is a software product. Very often time, we call AI, what is AI? AI is a method, where AI is an idea. AI is most likely something that doesn't work. And when it worked, it's called a product. You call it a car. You call it a TikTok app or something. Once you have a product in your hand, it is actually offering you all the ways of regulating, of controlling, and of managing.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        5,
+        6
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 3,
+      "groupType": 1,
+      "count": 80,
+      "contents": [
+        {
+          "id": "5ed133c3-f858-4498-a0d7-4ae3f56e3526",
+          "content": "Therefore, I could not draw the dots to connect AI to direct towards an accessible risk. And I want to conclude by saying that this type of argument and narrative is actually, even societally, not very helpful. Because it is not really even promoting the very spirit of a rational conversation and discussion about the realizability, about the controllability, and also about the value and the harm of a technology or a product, similarly to many other inventions we have.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        4
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 3,
+      "groupType": 1,
+      "count": 245,
+      "contents": [
+        {
+          "id": "0a3b8765-ef4b-4917-8c29-42c03758ac2e",
+          "content": "Right. The kind of access risk is not actually new in human civilization. Oxford University was created when? It was during the medieval age, after basically a breakthrough made by printing press, where books are made available to every citizen. At that time, the church was actually having the similar type of fear, like many people right now. Right? Oh, average people all get their book of Bible they can read and interpret by themselves. What if the book printed it wrong? Or what if they don't understand what it's saying? The world will collapse. But what we actually see is the age of enlightenment. People have their own book. They can use the book to do harmful things, but they also can use them to do a lot of things. But most importantly, they can use them to do thinking. And also right now, what I see the AI is giving us not just one book, but the entire universe of libraries and all knowledge being created. Of course, there are a lot of risks in giving people that kind of power. But I would like to predict that this will lead to a positive movement at the same scale of Renaissance. I call them the age of empowerment instead of enlightenment, because you cannot worry about using these tools. What kind of problems you want to solve rather than focusing on how to solve it in many of the technical cases.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        14
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 3,
+      "groupType": 1,
+      "count": 160,
+      "contents": [
+        {
+          "id": "40014501-7cd8-4379-b36e-6247ae9af648",
+          "content": "We never, for example, experience extinction because some job is lost. In fact, more are created. And I think the argument itself should also justify itself by presenting the value and also the cost it produces in the community. Everything has a risk, right? So a risk isn't equivalent to the magnitude of an existential risk. And also the risk is not necessarily from the subject AI itself. I just mentioned that AI is a very blanket term right now, unfortunately, confounded and overloaded with many, many things. And what is behind that is actually usually a human party or some kind of other intent that is causing many of the consequences. No different from other tools being abused. So I cannot basically be convinced or really stand the accusation that I am a terminator. I'm creating something that is going to be destroying civilization and extinction in the human being in the world. Thank you very much.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "AI as Existential Threat",
+        14
+      ]
+    }
+  ]
+}

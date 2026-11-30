@@ -1,0 +1,3306 @@
+{
+  "affirmative": "This House Believes That Housing Is a Guaranteed Right",
+  "negative": "This House Does not Believe That Housing Is a Guaranteed Right",
+  "translations": {},
+  "config": {
+    "x0": 620,
+    "y0": 780,
+    "a0": 120,
+    "b": 9.1827,
+    "a": [
+      255.2363,
+      326.0491,
+      401.3998,
+      474.7453,
+      543.9751,
+      606.3452,
+      653.0964,
+      689.2943
+    ],
+    "r": [
+      33.9817,
+      36.8311,
+      38.5196,
+      34.826,
+      34.4038,
+      27.9663,
+      18.7849,
+      17.413
+    ],
+    "thetaStart": [
+      0.6415,
+      1.9323,
+      3.0085,
+      3.9163,
+      4.6085,
+      5.2052,
+      5.6405,
+      5.9122
+    ],
+    "thetaEnd": [
+      1.9323,
+      3.0085,
+      3.9163,
+      4.6085,
+      5.2052,
+      5.6405,
+      5.9122,
+      6.151
+    ]
+  },
+  "graphs": [
+    {
+      "edgesId": [
+        "a06601d4-eec2-45fa-8e0e-538cab87f37d",
+        "a3f662fb-4d38-4b27-95eb-b0a9d2a91f6e",
+        "b3272a83-a93b-4d3a-91a8-8dd4fa5be26a",
+        "5b78f8db-c619-4652-8f92-92536c4d0aef"
+      ],
+      "flashpoint": "Interpretation of the motion",
+      "theme": {
+        "content": "Debate framing",
+        "explain": "They argue about how to set the debate's boundaries."
+      },
+      "proWord": {
+        "content": "broad",
+        "explain": "Pro interpretation is inclusive."
+      },
+      "conWord": {
+        "content": "strict",
+        "explain": "Con interpretation is literal."
+      }
+    },
+    {
+      "edgesId": [
+        "80a3c49f-67e9-48f1-9d83-72bc9a913030",
+        "e6b7c038-5c40-4f0d-b60f-6064887b1847",
+        "028248dc-91df-4cc5-af7f-5deb3ca3af6d",
+        "9e6e2dc9-4f08-4223-9918-afc6d72b98ac",
+        "d0c4e9c5-25e2-471c-866e-c71b203eef49",
+        "98151ea9-32b5-4577-869a-6b1739ee00de"
+      ],
+      "flashpoint": "Interpretation of the motion",
+      "theme": {
+        "content": "Motion scope",
+        "explain": "They debate how far the motion should extend."
+      },
+      "proWord": {
+        "content": "ideal",
+        "explain": "Pro focuses on what ought to be."
+      },
+      "conWord": {
+        "content": "actual",
+        "explain": "Con insists on present reality."
+      }
+    },
+    {
+      "edgesId": [
+        "ecfb39df-4b06-4ac9-a096-742c1334efe9",
+        "2c9c9787-58a2-4f7e-820e-b4a3c6ec9d99",
+        "ff09536d-2b3c-4558-b133-9cb078574f4c",
+        "28e162d0-c325-4335-bbf5-f567ae4d54d5"
+      ],
+      "flashpoint": "Interpretation of the motion",
+      "theme": {
+        "content": "Moral lens",
+        "explain": "They argue whether moral perspective supersedes factual constraints."
+      },
+      "proWord": {
+        "content": "essential",
+        "explain": "Pro sees guaranteed housing as crucial."
+      },
+      "conWord": {
+        "content": "fake",
+        "explain": "Con sees the moral claim as unreal in practice."
+      }
+    },
+    {
+      "edgesId": [
+        "aa8da721-8cde-4de8-b5c6-fa7b65e08dc6",
+        "f0e356a2-488b-444e-8cc8-e5ad22ee4e03",
+        "ade49d24-c5d9-4473-88cf-fca02d5f8dcb",
+        "25697cdf-3c3e-4372-945e-b044495258de"
+      ],
+      "flashpoint": "Pragmatism vs. Principle",
+      "theme": {
+        "content": "Human dignity",
+        "explain": "They discuss housing as a core human right."
+      },
+      "proWord": {
+        "content": "mandatory",
+        "explain": "Pro sees it as absolutely required."
+      },
+      "conWord": {
+        "content": "hollow",
+        "explain": "Con sees it as an empty promise."
+      }
+    },
+    {
+      "edgesId": [
+        "4ac6e457-ff0d-43fd-a21d-804116b3028c",
+        "d4d88ab3-d0db-43aa-b3ad-1ae78829db9d",
+        "c1820ce8-3a5d-49df-9bf4-9484577b7456",
+        "30f52562-30a6-4c71-92d2-0a99a8174df5",
+        "8d5ff55d-fef7-4ee0-9d99-51206386a353"
+      ],
+      "flashpoint": "Pragmatism vs. Principle",
+      "theme": {
+        "content": "Implementation",
+        "explain": "They weigh moral declarations against real enforcement."
+      },
+      "proWord": {
+        "content": "uplift",
+        "explain": "Pro expects it to improve lives."
+      },
+      "conWord": {
+        "content": "stall",
+        "explain": "Con fears it halts real progress."
+      }
+    },
+    {
+      "edgesId": [
+        "69d12670-c374-46ae-8ff4-a8bb51d1f72b",
+        "693e5e1a-827b-4a24-8782-2134b6ba2c61",
+        "a42a58e5-06ad-4ea0-8b13-9702a2ee1e44"
+      ],
+      "flashpoint": "Pragmatism vs. Principle",
+      "theme": {
+        "content": "Realism",
+        "explain": "They debate the feasibility of guaranteeing housing."
+      },
+      "proWord": {
+        "content": "tangible",
+        "explain": "Pro claims concrete benefits can happen."
+      },
+      "conWord": {
+        "content": "false",
+        "explain": "Con sees these guarantees as untrue."
+      }
+    },
+    {
+      "edgesId": [
+        "3a516cfd-d2dc-49bd-991b-bfe074406411",
+        "327feb25-8295-4b9f-89f2-e2388457686f"
+      ],
+      "flashpoint": "Burden of proof",
+      "theme": {
+        "content": "Proof standard",
+        "explain": "They argue what must be shown to affirm the motion."
+      },
+      "proWord": {
+        "content": "affirm",
+        "explain": "Pro tries to confirm moral correctness."
+      },
+      "conWord": {
+        "content": "deny",
+        "explain": "Con requires disproof of the real status."
+      }
+    },
+    {
+      "edgesId": [
+        "28471a5a-6591-46ea-b154-b8cba1cb7555",
+        "8a269cf7-bc73-4b59-ba13-814cbe6425ee",
+        "9f71721a-3dfe-4a99-ba8e-b9e68906d32f",
+        "5a1d5b57-1f0d-4932-bbf2-a6d026346ea9",
+        "6ff3cdb3-cd8f-4e6d-a432-a866fc4336c2",
+        "c33d958d-ecbb-4309-a229-8f13cfb1dda3",
+        "28e162d0-c325-4335-bbf5-f567ae4d54d5"
+      ],
+      "flashpoint": "Burden of proof",
+      "theme": {
+        "content": "Reality check",
+        "explain": "They question if the statement matches today's world."
+      },
+      "proWord": {
+        "content": "expand",
+        "explain": "Pro broadens the scope beyond present times."
+      },
+      "conWord": {
+        "content": "dismiss",
+        "explain": "Con rejects idea not seen in reality."
+      }
+    },
+    {
+      "edgesId": [
+        "7ca13066-ae61-4e44-8445-c82946722fad",
+        "66255325-e964-4ab3-b3ce-485a9faba8a4",
+        "6116cb94-90e8-470f-b23b-5ca714b1fe7f"
+      ],
+      "flashpoint": "Role of government policies",
+      "theme": {
+        "content": "Policy influence",
+        "explain": "They debate if beliefs drive policy shifts."
+      },
+      "proWord": {
+        "content": "push",
+        "explain": "Pro claims such beliefs spur action."
+      },
+      "conWord": {
+        "content": "fail",
+        "explain": "Con says outcomes often fall short."
+      }
+    },
+    {
+      "edgesId": [
+        "42bcb794-a37b-40c6-b551-40c21560fc67",
+        "f67ba33d-6d63-4e04-8708-29a48ef91012",
+        "cf78289d-cc81-4619-9aba-a6fa8ca7e210",
+        "e21b17a1-c167-47e6-9e13-0b6b2a6f1ba4",
+        "db760f44-18f7-479f-8c1c-823fd4713914",
+        "ba0caf5e-73ed-49ec-8f13-9ac7a701b90d",
+        "e2ac13f9-9d3b-4dd7-99dd-cad93c35e059",
+        "e8927a4d-0ef5-493f-a1e3-cf547201e25b",
+        "a6006cfd-a030-42d2-9e96-92fad45977ba",
+        "efd356ed-2cbd-4122-b551-593280e136fb"
+      ],
+      "flashpoint": "Role of government policies",
+      "theme": {
+        "content": "Government reach",
+        "explain": "They examine how states can support or hurt housing rights."
+      },
+      "proWord": {
+        "content": "enable",
+        "explain": "Pro sees government as a facilitator."
+      },
+      "conWord": {
+        "content": "abuse",
+        "explain": "Con sees government forcibly removing homes."
+      }
+    },
+    {
+      "edgesId": [
+        "35104a23-982a-419f-9fef-60d1d58a368c",
+        "00a603ab-ec35-42b2-9f70-1da51fa48f7b",
+        "9e1945f3-0231-4e05-800a-94a0e8cd5a02",
+        "046140dd-af78-47f7-8a72-a6ecbfb915a3"
+      ],
+      "flashpoint": "Nature of a 'moral society'",
+      "theme": {
+        "content": "Moral baseline",
+        "explain": "They define moral imperatives about housing."
+      },
+      "proWord": {
+        "content": "dignify",
+        "explain": "Pro affirms upholding dignity."
+      },
+      "conWord": {
+        "content": "ignore",
+        "explain": "Con insists real needs go overlooked."
+      }
+    },
+    {
+      "edgesId": [
+        "a3f662fb-4d38-4b27-95eb-b0a9d2a91f6e",
+        "b3272a83-a93b-4d3a-91a8-8dd4fa5be26a",
+        "ff09536d-2b3c-4558-b133-9cb078574f4c",
+        "9d30c6ba-fea0-496f-9c0e-41c19bddc8dc",
+        "011eb57f-8847-4c71-8bee-c35cc12b4fed"
+      ],
+      "flashpoint": "Nature of a 'moral society'",
+      "theme": {
+        "content": "Ethical identity",
+        "explain": "They discuss if a moral society prioritizes guaranteed housing."
+      },
+      "proWord": {
+        "content": "unite",
+        "explain": "Pro says it brings people together."
+      },
+      "conWord": {
+        "content": "doubt",
+        "explain": "Con doubts uniform moral consensus."
+      }
+    },
+    {
+      "edgesId": [
+        "b60751ce-55c7-4ce5-8334-16603b7ca662",
+        "89f93b00-0e74-4ea0-99af-20abba074cfa"
+      ],
+      "flashpoint": "Benefits to the unhoused",
+      "theme": {
+        "content": "Homeless support",
+        "explain": "They highlight immediate help for unhoused individuals."
+      },
+      "proWord": {
+        "content": "safety",
+        "explain": "Pro sees stable protection."
+      },
+      "conWord": {
+        "content": "danger",
+        "explain": "Con warns of failings in reality."
+      }
+    },
+    {
+      "edgesId": [
+        "02a6dc70-cf8b-4932-be30-9c5bab949d53",
+        "ee83843c-262f-4864-8ccf-6590d216ef75",
+        "e2ac13f9-9d3b-4dd7-99dd-cad93c35e059",
+        "6cc33bd4-decb-4c10-8c8d-ce665959dc73",
+        "8fa8d68f-d120-462c-9fca-240ad8263625"
+      ],
+      "flashpoint": "Benefits to the unhoused",
+      "theme": {
+        "content": "Refugee crisis",
+        "explain": "They examine forced displacement and global housing issues."
+      },
+      "proWord": {
+        "content": "care",
+        "explain": "Pro calls for compassionate acceptance."
+      },
+      "conWord": {
+        "content": "block",
+        "explain": "Con points out states' refusal."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "a06601d4-eec2-45fa-8e0e-538cab87f37d",
+      "sourceContentId": "aba8a5d0-edb6-4d35-8ea2-b35a7a58475b",
+      "targetContentId": "9250b2cf-0947-430e-b946-6ebc4c2ec487",
+      "flashpoints": [
+        0
+      ]
+    },
+    {
+      "id": "a3f662fb-4d38-4b27-95eb-b0a9d2a91f6e",
+      "sourceContentId": "aba8a5d0-edb6-4d35-8ea2-b35a7a58475b",
+      "targetContentId": "1b129ddb-11d4-4081-9f9a-7c460f0962f6",
+      "flashpoints": [
+        0,
+        11
+      ]
+    },
+    {
+      "id": "b3272a83-a93b-4d3a-91a8-8dd4fa5be26a",
+      "sourceContentId": "7e979d9b-11ef-4579-84b3-6e3e4cf09ad6",
+      "targetContentId": "1b129ddb-11d4-4081-9f9a-7c460f0962f6",
+      "flashpoints": [
+        0,
+        11
+      ]
+    },
+    {
+      "id": "5b78f8db-c619-4652-8f92-92536c4d0aef",
+      "sourceContentId": "7af262a7-0df4-40e9-a1d1-464f182c80a1",
+      "targetContentId": "35a1b2f5-5c16-4695-b8a6-ede95448de89",
+      "flashpoints": [
+        0
+      ]
+    },
+    {
+      "id": "80a3c49f-67e9-48f1-9d83-72bc9a913030",
+      "sourceContentId": "e9fec8ba-4b9c-41d8-836e-50582f040cc3",
+      "targetContentId": "91763740-ce80-47ad-ae78-18f3a636572e",
+      "flashpoints": [
+        1
+      ]
+    },
+    {
+      "id": "e6b7c038-5c40-4f0d-b60f-6064887b1847",
+      "sourceContentId": "e9fec8ba-4b9c-41d8-836e-50582f040cc3",
+      "targetContentId": "03ffb886-3bcc-47a4-9b5c-16c8ff383998",
+      "flashpoints": [
+        1
+      ]
+    },
+    {
+      "id": "028248dc-91df-4cc5-af7f-5deb3ca3af6d",
+      "sourceContentId": "c3673768-2244-4e06-84ec-1a94c8e07e01",
+      "targetContentId": "03ffb886-3bcc-47a4-9b5c-16c8ff383998",
+      "flashpoints": [
+        1
+      ]
+    },
+    {
+      "id": "9e6e2dc9-4f08-4223-9918-afc6d72b98ac",
+      "sourceContentId": "c3673768-2244-4e06-84ec-1a94c8e07e01",
+      "targetContentId": "83ede4ce-f2b1-4c32-bf4f-ce28eb879be3",
+      "flashpoints": [
+        1
+      ]
+    },
+    {
+      "id": "d0c4e9c5-25e2-471c-866e-c71b203eef49",
+      "sourceContentId": "cdf22210-79d5-4093-8515-89c4d44f10ab",
+      "targetContentId": "83ede4ce-f2b1-4c32-bf4f-ce28eb879be3",
+      "flashpoints": [
+        1
+      ]
+    },
+    {
+      "id": "98151ea9-32b5-4577-869a-6b1739ee00de",
+      "sourceContentId": "f0554fdb-12e8-4e99-8c9c-9e0aba17ff81",
+      "targetContentId": "6679580f-f47d-4b64-8124-b9e914bec039",
+      "flashpoints": [
+        1
+      ]
+    },
+    {
+      "id": "ecfb39df-4b06-4ac9-a096-742c1334efe9",
+      "sourceContentId": "1f0c07be-d0c5-4503-a22c-e99bd3fde4c2",
+      "targetContentId": "1d0bdfe2-17a3-4c39-b149-066332259417",
+      "flashpoints": [
+        2
+      ]
+    },
+    {
+      "id": "2c9c9787-58a2-4f7e-820e-b4a3c6ec9d99",
+      "sourceContentId": "9cd8f0c0-69af-4130-9632-8cafa491f2a7",
+      "targetContentId": "1f0c07be-d0c5-4503-a22c-e99bd3fde4c2",
+      "flashpoints": [
+        2
+      ]
+    },
+    {
+      "id": "ff09536d-2b3c-4558-b133-9cb078574f4c",
+      "sourceContentId": "d6f596ba-2f60-4636-baa6-3bb016c493f4",
+      "targetContentId": "9cd8f0c0-69af-4130-9632-8cafa491f2a7",
+      "flashpoints": [
+        2,
+        11
+      ]
+    },
+    {
+      "id": "28e162d0-c325-4335-bbf5-f567ae4d54d5",
+      "sourceContentId": "d6f596ba-2f60-4636-baa6-3bb016c493f4",
+      "targetContentId": "750066a0-9cbc-4aed-83ce-237ff43e2e5f",
+      "flashpoints": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "aa8da721-8cde-4de8-b5c6-fa7b65e08dc6",
+      "sourceContentId": "da18db8a-bcf4-43ea-915b-7c3b2397539f",
+      "targetContentId": "836e2eeb-6c47-485b-9508-07cae5f20a87",
+      "flashpoints": [
+        3
+      ]
+    },
+    {
+      "id": "f0e356a2-488b-444e-8cc8-e5ad22ee4e03",
+      "sourceContentId": "836e2eeb-6c47-485b-9508-07cae5f20a87",
+      "targetContentId": "3af4ad23-45a8-4404-942f-152a0c4fd808",
+      "flashpoints": [
+        3
+      ]
+    },
+    {
+      "id": "ade49d24-c5d9-4473-88cf-fca02d5f8dcb",
+      "sourceContentId": "3af4ad23-45a8-4404-942f-152a0c4fd808",
+      "targetContentId": "05151511-382a-487f-986a-dccc4a95d959",
+      "flashpoints": [
+        3
+      ]
+    },
+    {
+      "id": "25697cdf-3c3e-4372-945e-b044495258de",
+      "sourceContentId": "4d7d7cdc-f1b6-4ee9-90c6-d36ea02d9fa2",
+      "targetContentId": "05151511-382a-487f-986a-dccc4a95d959",
+      "flashpoints": [
+        3
+      ]
+    },
+    {
+      "id": "4ac6e457-ff0d-43fd-a21d-804116b3028c",
+      "sourceContentId": "29152409-98dc-4553-8a80-e5e6bdf1d3e1",
+      "targetContentId": "0124ecb4-a6c0-491e-ae92-68efb5a9c05b",
+      "flashpoints": [
+        4
+      ]
+    },
+    {
+      "id": "d4d88ab3-d0db-43aa-b3ad-1ae78829db9d",
+      "sourceContentId": "bf4e01d8-5697-4799-955f-53852e09a845",
+      "targetContentId": "29152409-98dc-4553-8a80-e5e6bdf1d3e1",
+      "flashpoints": [
+        4
+      ]
+    },
+    {
+      "id": "c1820ce8-3a5d-49df-9bf4-9484577b7456",
+      "sourceContentId": "bf4e01d8-5697-4799-955f-53852e09a845",
+      "targetContentId": "6046b113-a08e-4331-8e57-87e1ab067d12",
+      "flashpoints": [
+        4
+      ]
+    },
+    {
+      "id": "30f52562-30a6-4c71-92d2-0a99a8174df5",
+      "sourceContentId": "95b41be1-deb8-4577-a2f3-5fc79a7f7733",
+      "targetContentId": "6046b113-a08e-4331-8e57-87e1ab067d12",
+      "flashpoints": [
+        4
+      ]
+    },
+    {
+      "id": "8d5ff55d-fef7-4ee0-9d99-51206386a353",
+      "sourceContentId": "95b41be1-deb8-4577-a2f3-5fc79a7f7733",
+      "targetContentId": "80ef863f-23fe-4f49-a619-07d181ec7f53",
+      "flashpoints": [
+        4
+      ]
+    },
+    {
+      "id": "69d12670-c374-46ae-8ff4-a8bb51d1f72b",
+      "sourceContentId": "604cacbd-7a5b-49e1-b3ac-2569ccc5e0a8",
+      "targetContentId": "03741f80-89c8-479a-87da-ba5509ccf3ef",
+      "flashpoints": [
+        5
+      ]
+    },
+    {
+      "id": "693e5e1a-827b-4a24-8782-2134b6ba2c61",
+      "sourceContentId": "604cacbd-7a5b-49e1-b3ac-2569ccc5e0a8",
+      "targetContentId": "1af27969-9e04-4f09-a447-9852060be71f",
+      "flashpoints": [
+        5
+      ]
+    },
+    {
+      "id": "a42a58e5-06ad-4ea0-8b13-9702a2ee1e44",
+      "sourceContentId": "bbed68d1-dda7-4d91-94fa-1b1a08a10920",
+      "targetContentId": "1af27969-9e04-4f09-a447-9852060be71f",
+      "flashpoints": [
+        5
+      ]
+    },
+    {
+      "id": "3a516cfd-d2dc-49bd-991b-bfe074406411",
+      "sourceContentId": "cce7ad1e-fb4f-479b-9e69-110dd4df950b",
+      "targetContentId": "b958233d-ef4c-4fc8-b7b0-7297ed309c1a",
+      "flashpoints": [
+        6
+      ]
+    },
+    {
+      "id": "327feb25-8295-4b9f-89f2-e2388457686f",
+      "sourceContentId": "b958233d-ef4c-4fc8-b7b0-7297ed309c1a",
+      "targetContentId": "8f818b5b-0c2d-4114-b0a6-b30efba15bba",
+      "flashpoints": [
+        6
+      ]
+    },
+    {
+      "id": "28471a5a-6591-46ea-b154-b8cba1cb7555",
+      "sourceContentId": "f0554fdb-12e8-4e99-8c9c-9e0aba17ff81",
+      "targetContentId": "8ea31eec-2e48-49e0-a0f8-11e8c84664b0",
+      "flashpoints": [
+        7
+      ]
+    },
+    {
+      "id": "8a269cf7-bc73-4b59-ba13-814cbe6425ee",
+      "sourceContentId": "f0554fdb-12e8-4e99-8c9c-9e0aba17ff81",
+      "targetContentId": "1d0bdfe2-17a3-4c39-b149-066332259417",
+      "flashpoints": [
+        7
+      ]
+    },
+    {
+      "id": "9f71721a-3dfe-4a99-ba8e-b9e68906d32f",
+      "sourceContentId": "1d0bdfe2-17a3-4c39-b149-066332259417",
+      "targetContentId": "08af95fc-5019-491e-ac6f-09075e124424",
+      "flashpoints": [
+        7
+      ]
+    },
+    {
+      "id": "5a1d5b57-1f0d-4932-bbf2-a6d026346ea9",
+      "sourceContentId": "bc9f72f2-1e58-42a7-9277-2f782d650895",
+      "targetContentId": "08af95fc-5019-491e-ac6f-09075e124424",
+      "flashpoints": [
+        7
+      ]
+    },
+    {
+      "id": "6ff3cdb3-cd8f-4e6d-a432-a866fc4336c2",
+      "sourceContentId": "bc9f72f2-1e58-42a7-9277-2f782d650895",
+      "targetContentId": "1f0c07be-d0c5-4503-a22c-e99bd3fde4c2",
+      "flashpoints": [
+        7
+      ]
+    },
+    {
+      "id": "c33d958d-ecbb-4309-a229-8f13cfb1dda3",
+      "sourceContentId": "d6f596ba-2f60-4636-baa6-3bb016c493f4",
+      "targetContentId": "1f0c07be-d0c5-4503-a22c-e99bd3fde4c2",
+      "flashpoints": [
+        7
+      ]
+    },
+    {
+      "id": "7ca13066-ae61-4e44-8445-c82946722fad",
+      "sourceContentId": "9250b2cf-0947-430e-b946-6ebc4c2ec487",
+      "targetContentId": "7e979d9b-11ef-4579-84b3-6e3e4cf09ad6",
+      "flashpoints": [
+        8
+      ]
+    },
+    {
+      "id": "66255325-e964-4ab3-b3ce-485a9faba8a4",
+      "sourceContentId": "d0eee47c-61ab-493d-b67c-3542c700d486",
+      "targetContentId": "7e979d9b-11ef-4579-84b3-6e3e4cf09ad6",
+      "flashpoints": [
+        8
+      ]
+    },
+    {
+      "id": "6116cb94-90e8-470f-b23b-5ca714b1fe7f",
+      "sourceContentId": "d0eee47c-61ab-493d-b67c-3542c700d486",
+      "targetContentId": "24aaa27c-d3a0-46f5-b5b8-6ce7b355b7d7",
+      "flashpoints": [
+        8
+      ]
+    },
+    {
+      "id": "42bcb794-a37b-40c6-b551-40c21560fc67",
+      "sourceContentId": "836e2eeb-6c47-485b-9508-07cae5f20a87",
+      "targetContentId": "4d7d7cdc-f1b6-4ee9-90c6-d36ea02d9fa2",
+      "flashpoints": [
+        9
+      ]
+    },
+    {
+      "id": "f67ba33d-6d63-4e04-8708-29a48ef91012",
+      "sourceContentId": "4d7d7cdc-f1b6-4ee9-90c6-d36ea02d9fa2",
+      "targetContentId": "380e8578-7cc1-470e-b7e5-0ec807d69fda",
+      "flashpoints": [
+        9
+      ]
+    },
+    {
+      "id": "cf78289d-cc81-4619-9aba-a6fa8ca7e210",
+      "sourceContentId": "7cf5ec3c-3084-47cc-b122-849b145e537e",
+      "targetContentId": "380e8578-7cc1-470e-b7e5-0ec807d69fda",
+      "flashpoints": [
+        9
+      ]
+    },
+    {
+      "id": "e21b17a1-c167-47e6-9e13-0b6b2a6f1ba4",
+      "sourceContentId": "7cf5ec3c-3084-47cc-b122-849b145e537e",
+      "targetContentId": "3ba0ee64-afe0-46eb-872e-b30d38ca4a40",
+      "flashpoints": [
+        9
+      ]
+    },
+    {
+      "id": "db760f44-18f7-479f-8c1c-823fd4713914",
+      "sourceContentId": "1da14174-b593-4fa0-9e99-74f2c040c5ac",
+      "targetContentId": "0d1cdb53-82aa-4812-8870-49542206fda8",
+      "flashpoints": [
+        9
+      ]
+    },
+    {
+      "id": "ba0caf5e-73ed-49ec-8f13-9ac7a701b90d",
+      "sourceContentId": "ccc241d7-d97a-417f-a204-411d463f194f",
+      "targetContentId": "1da14174-b593-4fa0-9e99-74f2c040c5ac",
+      "flashpoints": [
+        9
+      ]
+    },
+    {
+      "id": "e2ac13f9-9d3b-4dd7-99dd-cad93c35e059",
+      "sourceContentId": "ccc241d7-d97a-417f-a204-411d463f194f",
+      "targetContentId": "7d245dc9-be45-4c3b-9074-22a47892ef8b",
+      "flashpoints": [
+        9,
+        13
+      ]
+    },
+    {
+      "id": "e8927a4d-0ef5-493f-a1e3-cf547201e25b",
+      "sourceContentId": "f3cb1e9f-52be-4dc7-9bba-61ddd234432c",
+      "targetContentId": "7d245dc9-be45-4c3b-9074-22a47892ef8b",
+      "flashpoints": [
+        9
+      ]
+    },
+    {
+      "id": "a6006cfd-a030-42d2-9e96-92fad45977ba",
+      "sourceContentId": "f3cb1e9f-52be-4dc7-9bba-61ddd234432c",
+      "targetContentId": "65d5094b-06a2-43e1-97fa-591f75a740ab",
+      "flashpoints": [
+        9
+      ]
+    },
+    {
+      "id": "efd356ed-2cbd-4122-b551-593280e136fb",
+      "sourceContentId": "983ae73f-4747-4acf-9cc9-aaa706dc1262",
+      "targetContentId": "65d5094b-06a2-43e1-97fa-591f75a740ab",
+      "flashpoints": [
+        9
+      ]
+    },
+    {
+      "id": "35104a23-982a-419f-9fef-60d1d58a368c",
+      "sourceContentId": "da18db8a-bcf4-43ea-915b-7c3b2397539f",
+      "targetContentId": "9c529e0d-f029-4769-9198-d4c9dc622a2e",
+      "flashpoints": [
+        10
+      ]
+    },
+    {
+      "id": "00a603ab-ec35-42b2-9f70-1da51fa48f7b",
+      "sourceContentId": "caf6f9fa-e4c5-477b-991d-ed46ffab71e6",
+      "targetContentId": "9c529e0d-f029-4769-9198-d4c9dc622a2e",
+      "flashpoints": [
+        10
+      ]
+    },
+    {
+      "id": "9e1945f3-0231-4e05-800a-94a0e8cd5a02",
+      "sourceContentId": "e0dca8a3-4ea8-4240-8041-ed1e04e898d0",
+      "targetContentId": "9d298eb7-41c5-43b3-825d-1889c176426f",
+      "flashpoints": [
+        10
+      ]
+    },
+    {
+      "id": "046140dd-af78-47f7-8a72-a6ecbfb915a3",
+      "sourceContentId": "e0dca8a3-4ea8-4240-8041-ed1e04e898d0",
+      "targetContentId": "293d665c-10b5-4018-8f9d-5f1f766c9a55",
+      "flashpoints": [
+        10
+      ]
+    },
+    {
+      "id": "9d30c6ba-fea0-496f-9c0e-41c19bddc8dc",
+      "sourceContentId": "4ea96c23-556e-43c9-9bd2-7fa9a7500bdc",
+      "targetContentId": "47715fbd-cbb8-4aca-a7dc-c035357cfc3a",
+      "flashpoints": [
+        11
+      ]
+    },
+    {
+      "id": "011eb57f-8847-4c71-8bee-c35cc12b4fed",
+      "sourceContentId": "47715fbd-cbb8-4aca-a7dc-c035357cfc3a",
+      "targetContentId": "071cdf4d-e061-458c-b655-84be8455a598",
+      "flashpoints": [
+        11
+      ]
+    },
+    {
+      "id": "b60751ce-55c7-4ce5-8334-16603b7ca662",
+      "sourceContentId": "88b6a47c-c81b-4933-9540-f2c0581048b8",
+      "targetContentId": "3b3d6d30-4a17-40ea-bc3a-d45a3391d0bc",
+      "flashpoints": [
+        12
+      ]
+    },
+    {
+      "id": "89f93b00-0e74-4ea0-99af-20abba074cfa",
+      "sourceContentId": "3b3d6d30-4a17-40ea-bc3a-d45a3391d0bc",
+      "targetContentId": "340dd149-2b6f-4a4b-9102-682fee6067b5",
+      "flashpoints": [
+        12
+      ]
+    },
+    {
+      "id": "02a6dc70-cf8b-4932-be30-9c5bab949d53",
+      "sourceContentId": "6667a063-78ab-4b9e-b155-862f583c3622",
+      "targetContentId": "6332a311-d12c-4a3a-a8ae-de50ff3a10a3",
+      "flashpoints": [
+        13
+      ]
+    },
+    {
+      "id": "ee83843c-262f-4864-8ccf-6590d216ef75",
+      "sourceContentId": "ccc241d7-d97a-417f-a204-411d463f194f",
+      "targetContentId": "6667a063-78ab-4b9e-b155-862f583c3622",
+      "flashpoints": [
+        13
+      ]
+    },
+    {
+      "id": "6cc33bd4-decb-4c10-8c8d-ce665959dc73",
+      "sourceContentId": "7d245dc9-be45-4c3b-9074-22a47892ef8b",
+      "targetContentId": "304528a7-ff0c-4143-9b01-fe1dadbd5ec2",
+      "flashpoints": [
+        13
+      ]
+    },
+    {
+      "id": "8fa8d68f-d120-462c-9fca-240ad8263625",
+      "sourceContentId": "56c9627d-f3f2-4508-8461-4f19e5e987d8",
+      "targetContentId": "304528a7-ff0c-4143-9b01-fe1dadbd5ec2",
+      "flashpoints": [
+        13
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "sessionOrder": 0,
+      "turnOrder": 0,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 110,
+      "contents": [
+        {
+          "id": "84975914-c071-4a78-adf1-2977ef38eab3",
+          "content": "Okay, is everybody ready? Awesome. When Americans think of January 6th, they think of the insurrection in our nation's capital. But for millions of individuals in Los Angeles, that date has an entirely different meaning. On January 6th of this year, our home of Los Angeles implemented an anti-camping ordinance that prevents the unhoused from sleeping, camping, and functionally existing in public spaces. It is because we on Team West Los Angeles Violet have firsthand seen the devastating impacts of not having housing as a guaranteed right that we are so proud to stand on the proposition of this motion. This house believes that housing is a guaranteed right.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Benefits to the unhoused"
+      ]
+    },
+    {
+      "sessionOrder": 0,
+      "turnOrder": 0,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 260,
+      "contents": [
+        {
+          "id": "9250b2cf-0947-430e-b946-6ebc4c2ec487",
+          "content": "Just two things in this speech. First, some framing observations to contextualize this debate for you, and then second, introducing our first two substantive arguments, my partner Sanju will introduce the third. But before that, a couple of key clarifications on framing just down the bench here. Firstly, we would define this house as a moral society. Second, given this is a belief motion, this isn't a debate on the specific policy action. It's a debate on whether or not we believe taking policy action broadly in the first place is a good belief. Third, if we're talking about guaranteeing housing, we're talking about guaranteeing adequate housing. Obviously, if the motion were this house believes that food is a guaranteed right, we would be defending guaranteeing adequate food and not just leftovers out of a trash bin. Fourth, beliefs have consequences. We're willing to concede that this house as a belief that housing is a guaranteed right isn't going to automatically solve the global housing crisis, but what we do think stems from this societal belief is twofold. First, there's a galvanization of increased capital, resources, and support for the organizations doing the on-the-ground work to solve the housing crisis in the status quo when society adopts this belief. But second, policymakers are realists in nature. That is to say, they are responsible and responsive to what society believes. Thus, in the long term, the dispersion of beliefs that in broader society we are able to think of these people as humans spurs political, economic, ideological, and even practical change.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        0,
+        8
+      ]
+    },
+    {
+      "sessionOrder": 0,
+      "turnOrder": 0,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 440,
+      "contents": [
+        {
+          "id": "da18db8a-bcf4-43ea-915b-7c3b2397539f",
+          "content": "Substantive one, then, is the principle of human dignity. The thesis of this argument is that housing is fundamentally a human right and we therefore believe that it is a guaranteed one. Why is that necessarily true? Firstly, we think that basic necessities are key tenets of well-being and life and are definitively also human rights. It's the same reason why things like food, water, basic autonomy, and free thought, and so on and so forth, are principally core standards that constitute human life as opposed to inanimate or wildlife. Secondly, the social definition of human has always concerned communal relationships. That is to say, in order to have safety and dignity, one must not be ostracized and coercively isolated by the rest of society. It's morally repugnant and inhumane to banish certain people as outcasts simply because they don't live in a decent manner enough as society would like them to. Thirdly, housing is instrumental to human self-dignity and self-concept. Our homes are primary aspects of our identity and they serve as a materialization of our place in society. At that point, we predicate much of our perceptive value on them. Fourthly, though, the material disparities between unhoused people and the rest of society. Housing is central and foundational to the things that we have like education, health care, food, water, and sanitation, so on and so forth. That is to say, the sheer level of injustice and discrimination that unequal access to housing upholds is a form of structural violence against human beings. Why then does something being a human right necessarily mean that we think it should be a guaranteed one? We think this is fairly straightforward. Firstly, given we have just mechanized housing as a human right, that means this house believes that every human should pragmatically have access to a home. There's no other way to facilitate that than by guaranteeing it. Secondly, we would say on a basic definitional level, a human right is largely synonymous with a guaranteed one at the point at which each describes a set of standards and protections applicable to all humans simply because of their existence as humans. What are the impacts here? The principal mechanization operates on a higher plane, a priori, to the practical. That is to say, it doesn't matter what you end up believing about the pragmatic feasibility of this motion. The declaration of housing as a guaranteed right is principally good in and of itself, and at the point at which housing propagates inhumane structural disparities and deprives many of self-concept and worth, we are very proud of that, but you seem to disagree.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        3,
+        10
+      ]
+    },
+    {
+      "sessionOrder": 0,
+      "turnOrder": 0,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 70,
+      "contents": [
+        {
+          "id": "cce7ad1e-fb4f-479b-9e69-110dd4df950b",
+          "content": "Okay, is there a difference between acknowledging a right and guaranteeing a right? Okay, here's what we're going to tell you. We're going to tell you that first of all, when society writ large acknowledges a right, that makes it easier practically to guarantee that right because society influences policymakers. That leads to a whole slew of practical impacts, but that being said, let's go ahead and talk about those impacts.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        6
+      ]
+    },
+    {
+      "sessionOrder": 0,
+      "turnOrder": 0,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 285,
+      "contents": [
+        {
+          "id": "88b6a47c-c81b-4933-9540-f2c0581048b8",
+          "content": "Substantive two is benefits to the unhoused. The thesis of this argument is simple but incredibly important. Lacking shelter threatens the immediate safety but also the long-term livelihood of all of those who are unhoused. Four key layers of analysis under this argument. The first layer here is safety and health. We would characterize that on a very intuitive level, not having the protection of four walls around you makes you physically vulnerable to compromised health and bodily safety due to things like harsh weather conditions. We think that looks like an increased risk of dehydration due to excessive heat, of hypothermia due to paralyzing cold, and severe illness due to a lack of sanitary protection. We'd ask you to imagine Chicago, the coldest winter ever, without a home to seek warmth in. The second layer here is about abuse of households. In a domestically violent relationship, the abuser isolates their victims from their support network, their family, their friends, and essentially anyone who can give them the resources to escape. Insofar as the abuser typically has complete financial control of their victims and requires those finances, victims of domestic violence who leave the abusive relationship often end up unhoused. However, the status of how we treat the unhoused in the status quo is so unlivable that we see individuals being deterred from escaping those situations and being forced to stay in those abusive relationships. We fundamentally believe that in cases like these, accessibility to housing is a necessary mechanism for escaping abusive households. Our side of the house would guarantee these survivors a form of safe escape, but before I move on to our third layer here, I'll go ahead and take a point.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        12
+      ]
+    },
+    {
+      "sessionOrder": 0,
+      "turnOrder": 0,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 120,
+      "contents": [
+        {
+          "id": "8ea31eec-2e48-49e0-a0f8-11e8c84664b0",
+          "content": "If all of these issues exist in the status quo, how can we say that housing is right now a guaranteed right? Okay, we think this is a fundamental misunderstanding of motion. We're going to get into this later. I think Sonja is actually frontlining those responses, but the key issue here is this motion is not whether or not housing is guaranteed in the status quo. Obviously, we're not arguing that as a truism given that it isn't guaranteed in the status quo. What we're arguing is if we believe it would be a good thing for it to be guaranteed, that's really what this round is about. That's going to be key as we go down the bench.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        7
+      ]
+    },
+    {
+      "sessionOrder": 0,
+      "turnOrder": 0,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 95,
+      "contents": [
+        {
+          "id": "3b3d6d30-4a17-40ea-bc3a-d45a3391d0bc",
+          "content": "Third layer of a substantive here is the unhoused to jail pipeline. Firstly, unhoused people are disproportionately antagonized as a result of governments criminalizing actions that are necessary for unhoused individuals to survive day-to-day life. That looks like city ordinances against loitering if someone sleeps in a park or trespassing. That looks like law enforcement over-policing the unhoused. That looks like 25% of the unhoused being subject to this state sanctioned violence. Secondly, this also implicates socioeconomic mobility at the point at which jail time is the most automatic turnoff for employers when hiring.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        12
+      ]
+    },
+    {
+      "sessionOrder": 0,
+      "turnOrder": 0,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 130,
+      "contents": [
+        {
+          "id": "340dd149-2b6f-4a4b-9102-682fee6067b5",
+          "content": "The fourth and final layer here concerns socioeconomic mobility. A lack of housing often makes it impossible for the unhoused people to forge their own lives and they permanently become entrenched in socioeconomic immobility. Why is that necessarily true? Firstly, note that the massively widespread social stigma against unhoused people means that society runs rampant with negative perceptions, commonly including things like uncleanliness, inhumanity, laziness, and many horrendous biases. That's why roughly half of Americans attribute homelessness to people who have a lack of will or why there have been nearly 2,000 violent attacks against them by people who are housed in the past two decades. But even if not everyone shares those beliefs to such extremes, these implicit biases largely blanket society and fester between the cracks of the foundation.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        12
+      ]
+    },
+    {
+      "sessionOrder": 0,
+      "turnOrder": 0,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 80,
+      "contents": [
+        {
+          "id": "03741f80-89c8-479a-87da-ba5509ccf3ef",
+          "content": "What exactly is our comparative then? On our side of the house, we broadly get society to declare housing as a guaranteed right. Now ultimately, panel, all of West Los Angeles violent would love to live in opposition's perfect world where we fly back to LA and suddenly have no issues with the housing crisis. But because we don't ameliorate themselves without the type of societal paradigm shifts that our side of the house fosters, we are so incredibly proud to propose.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        5,
+        "Role of government policies"
+      ]
+    },
+    {
+      "sessionOrder": 0,
+      "turnOrder": 0,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 20,
+      "contents": [
+        {
+          "id": "28b00a12-1395-44a9-9fb2-a1a61397b00a",
+          "content": "The chair thanks the proposition for their perspective on this issue and now invites the first opposition speaker to present their viewpoint.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 95,
+      "contents": [
+        {
+          "id": "efbd321d-6e51-4641-b8a2-1c87a869197f",
+          "content": "Before my judges are ready, I'll begin with the first opposition speech. Maria de Pena grew up on the outskirts of Rio de Janeiro, working from the young age of eight years old to relocate from a filthy, crime-ridden neighborhood to a quieter, smaller community closer to the countryside. But this lovable community, Villa Autodromo, quickly became the victim of the 2016 Olympic Games held in Rio, bulldozing this neighborhood for the sake of building pools, parking lots, and parks, displacing 700 families and leaving them no choice but to relocate upon their own merit.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion"
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 135,
+      "contents": [
+        {
+          "id": "91763740-ce80-47ad-ae78-18f3a636572e",
+          "content": "Because we believe that the world that should be isn't the world that is, we are so proud to oppose this motion. This House believes that housing is a guaranteed right. As an observation for this round, this motion does not read. This House believes that housing ought to be a guaranteed right. It says that this House believes that housing is a guaranteed right right now. Thus, it becomes the counterburden of our opponents to prove how housing is guaranteed in today's world on a pragmatic level. Remember, there is a difference between the natural right doctrine of an ought right and the pragmatic level positivism of an is right consideration. Thus, do not allow our opponents to uphold a side of the House that does not fall within the scope of today's motion.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        1,
+        "Burden of proof"
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 50,
+      "contents": [
+        {
+          "id": "e9fec8ba-4b9c-41d8-836e-50582f040cc3",
+          "content": "During the speech, I'll be doing a couple things. First, I'll go over some framing for the round before looking at side propositions versus substantive arguments. Finally, I'll present side oppositions versus substantive arguments, while my partner, Bhuvan, will present our third. So, first, let's go into the framing for the round.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        1,
+        "Burden of proof"
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 120,
+      "contents": [
+        {
+          "id": "03ffb886-3bcc-47a4-9b5c-16c8ff383998",
+          "content": "What our opponents tell you is that we must look at this round as if we were acting as a moral society, and that at the end of the day, if everyone houses housing, that's a good thing. But the thing is, we do not disagree with this. We see that housing has benefits, and we agree with most of their arguments.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Agreement",
+              "approach": "Non-conflicting Judgement"
+            }
+          ]
+        },
+        {
+          "id": "c3673768-2244-4e06-84ec-1a94c8e07e01",
+          "content": "However, the issue is that we can't argue that because of this, because it doesn't exist in the status quo today. The motion reads, this House believes that housing is a guaranteed right. Acting as a moral society and saying that it ought to be a guaranteed right is different from the scope of the motion of what we're debating today.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        1,
+        "Burden of proof",
+        1,
+        "Burden of proof"
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 175,
+      "contents": [
+        {
+          "id": "83ede4ce-f2b1-4c32-bf4f-ce28eb879be3",
+          "content": "If we were to say, this House believes that the sky is blue, we're not saying that a moral society believes that the sky ought to be blue. We're arguing that right now, in the status quo, what we're seeing is that the sky is blue, and what we're seeing right now in the status quo is that the guaranteed housing is not a guaranteed right for all people.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            }
+          ]
+        },
+        {
+          "id": "cdf22210-79d5-4093-8515-89c4d44f10ab",
+          "content": "But now, let's go on to their first substantive argument, which is the principle of human dignity. Once again, what they tell you is that these guaranteed rights have key benefits to humans, especially in their dignity. Again, we have to look at the distinction between the words ought and is. If this motion read that this House believes that housing ought to be a guaranteed right, then everything they say holds true. However, the motion does not say that. It says that it is a guaranteed right, which we are seeing is not the case, as I'll get into my first substantive arguments.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Evidence",
+              "approach": "Unsubstantiated Assertions"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        1,
+        "Burden of proof",
+        1,
+        "Burden of proof"
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 135,
+      "contents": [
+        {
+          "id": "6424f34b-80fa-42d0-8fd9-800f64e17faf",
+          "content": "But then, going on to their second substantive arguments about the benefit of providing humans this dignity with housing, everything they state is purely in the principle and not the practical sense. What we're seeing is that right now, housing is not guaranteed in the status quo. We're seeing the endemic effects of this.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            }
+          ]
+        },
+        {
+          "id": "293c80e5-9c53-4004-95bf-ac8711d4e357",
+          "content": "We agree that housing is good for people, but when it's not guaranteed, and it's not guaranteed right now in the status quo, as we see on the opponent's side, we're proving that this is not the case. Just because we have a moral society doesn't prove that this is going to happen. Even if we believe that housing is good, we have to make sure that housing will be guaranteed for everyone, even in our opponent's world.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Agreement",
+              "approach": "Revaluation"
+            }
+          ]
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 100,
+      "contents": [
+        {
+          "id": "2dfa4fee-34d3-43c9-b75f-cc84eafd2b0b",
+          "content": "But now, I'll go into our first two substantive arguments. Our first substantive argument, a home in your head but no actual bed, concerns access to housing. Home is where you hang your hat is the age-old narrative, yet there are so many people around the world who have no place to hang their hat. Currently, there are 26.6 million people worldwide without a place to call home, despite the quote, guarantee of the nations whose responsibility it is to provide for these citizens. Simply put, nations implement policies for mitigating homelessness without truly upholding the right to housing.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        "Pragmatism vs. Principle",
+        "Burden of proof"
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 85,
+      "contents": [
+        {
+          "id": "836e2eeb-6c47-485b-9508-07cae5f20a87",
+          "content": "Look to Scotland, who recognizes the guaranteed right of housing, yet their only initiative is to pay up to 125,000 euros in relief funds, compared to the 236,000 euros it costs to rent the average single one-room apartment.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Evidence",
+              "approach": "Factual Inaccuracy"
+            }
+          ]
+        },
+        {
+          "id": "3af4ad23-45a8-4404-942f-152a0c4fd808",
+          "content": "Because this mechanism has not succeeded in its ability to reform or craft benefits for these individuals, one cannot argue that housing is guaranteed in Scotland.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            }
+          ]
+        },
+        {
+          "id": "05151511-382a-487f-986a-dccc4a95d959",
+          "content": "Simply assuming that our opponent's world of principal recognition makes any source of progress disregards implementation of this motion.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Inadequacy",
+              "approach": "Insufficiency of Arguments"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        3,
+        9,
+        3,
+        3
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 135,
+      "contents": [
+        {
+          "id": "4d7d7cdc-f1b6-4ee9-90c6-d36ea02d9fa2",
+          "content": "In observing United States trends, the assumption that housing is guaranteed is undermined by the separation between the minimal government programs and the private housing market. Currently, only 37 affordable and available homes exist for every 100 extremely low-income renter households in 2019. Thus, even if the United States sought to pay for the rents of homes for all of these citizens, there would not be enough housing in order to ensure this right, especially because of housing scarcity in the market to ensure the most amount of profits and economic growth in the private sector. For our opponents to assume that housing is guaranteed when there are fundamental issues that prevent any of these impacts from being reached is idealistic and not in any way pragmatic. I will now take your point.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        3,
+        9
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 85,
+      "contents": [
+        {
+          "id": "d45eb931-4f38-4889-bdcf-ac51ed918f17",
+          "content": "if it still stands. So side opposition tells you that it's not a good thing that places like Scotland are creating progress. Don't let the ideal of perfection be the barrier to legitimate progress. We have to look at what this motion is asking us to analyze, and that is in this world, in the status quo right now, is housing a guaranteed right? And that is just one example of why it is not today. But now I'll move into our second substantive argument.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion"
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 125,
+      "contents": [
+        {
+          "id": "380e8578-7cc1-470e-b7e5-0ec807d69fda",
+          "content": "A home today, but homeless tomorrow, which concerns holding claims to housing. An underlying assumption of guaranteeing housing is that those who are fortunate enough to have a place to call home are able to keep it. Eviction, eminent domain, war. Even governments who say they guarantee housing often fall prey to these circumstances or use them to their advantage in order to deprive people of the housing that they occupy. Within the year of 2021, 84 million people were removed from their home countries around the world, whether they be internally displaced citizens, refugees, or asylum seekers. When we observe the trends of the wretched sea, we know as the housing markets, the infamous landlords often show no mercy to those who fail to pay up.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        9
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 130,
+      "contents": [
+        {
+          "id": "7cf5ec3c-3084-47cc-b122-849b145e537e",
+          "content": "If we look at the Caldari group, 33% of their population was forcibly evicted due to the 1956 Soviet decree prohibiting vagrancy. They were evicted out of Roma and forced to stand by and watch the demolition of their homes, all while their right to guaranteed housing was forgotten in a dark corner of the bedrooms. Even then, the more concerning issue with this principle is the actions of the government to further violate the supposed guarantee of these rights. Take, for example, eminent domain. The process of governments removing citizens from their homes for a greater purpose, where those removed are not compensated pragmatically more often than not. In light of the 2008 Olympic Games, 1.5 million residents are forced away from their homes as Beijing renovated to host these games.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        9
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 75,
+      "contents": [
+        {
+          "id": "3ba0ee64-afe0-46eb-872e-b30d38ca4a40",
+          "content": "This trend is not unique to China. In fact, Al Jazeera 2021 explained that some 720,000 people were displaced in Seoul, South Korea ahead of the 1988 games and in Atlanta, Georgia, where several public housing projects were demolished before the hosting of the 1996 Olympic Games. In the past 50 years, more than 2 million people have lost their homes due to gentrification and remodeling of cities for sports' largest mega event.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        9
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 5,
+      "contents": [
+        {
+          "id": "3bd43190-b828-472b-b722-e372d70e98bb",
+          "content": "I'll take your point",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 35,
+      "contents": [
+        {
+          "id": "0b0d4d91-7835-47b4-9d5b-f8a4446666f1",
+          "content": "Opposition tells you that refugees and victims of gentrification don't have homes. So in opposition, we'd like to ask you, what is the principle justification for some to have homes but do not guarantee it to others?",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        "Role of government policies"
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 70,
+      "contents": [
+        {
+          "id": "2c2a5972-286c-46a3-92ab-b66edbf03002",
+          "content": "That's not the issue of this debate. We agreed that these refugees and the people displaced by gentrification ought to have homes, but that's not what the motion is asking us, whether they ought to have housing, but whether they do have housing, whether housing is guaranteed for them, which right now it is not. And that's the issue. The unfortunate series of unfortunate events does not end here.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Agreement",
+              "approach": "Non-conflicting Judgement"
+            },
+            {
+              "strategy": "Refutation through Ignoring",
+              "approach": "Logical Irrelevance"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        "Role of government policies"
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 85,
+      "contents": [
+        {
+          "id": "6332a311-d12c-4a3a-a8ae-de50ff3a10a3",
+          "content": "In fact, refugee crises perpetrated around the world reveal these sad truths that countries do not value the presence of all lives. If we look at the situation in Ukraine, a total of 7.2 million people were forced to leave their homes as the country was ravaged by the presence of war. The nations of Somalia, Sudan, the Democratic Republic of the Congo and South Sudan carry upwards of 68% of the world's refugees, yet they continuously fight over who ought to take in these refugees.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        13
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 85,
+      "contents": [
+        {
+          "id": "7d17bea0-d6c7-4c8c-85d7-d09db9ee07f6",
+          "content": "If a person who currently has housing today cannot be guaranteed that they will have it within the next year, how can governments possibly house those who haven't even achieved that first step?",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Dilemma"
+            }
+          ]
+        },
+        {
+          "id": "addcbd45-68ff-4e61-baa4-829dbeabe880",
+          "content": "This power struggle leaves the people without homes and our opponents are advocating for a side of the house that continues to remain complacent with the sad reality of the world. Housing may be fundamentally important, but it is not guaranteed. Therefore, we are so proud to oppose this motion.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Ignoring",
+              "approach": "Logical Irrelevance"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion"
+      ]
+    },
+    {
+      "sessionOrder": 1,
+      "turnOrder": 1,
+      "debaterOrder": 0,
+      "groupType": 1,
+      "count": 20,
+      "contents": [
+        {
+          "id": "fe9fe7ce-ea0a-4415-863c-b605570cdfbe",
+          "content": "Thank you for your opposition perspective on this motion. We now call the second proposition speaker to continue this from their side.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 85,
+      "contents": [
+        {
+          "id": "f0554fdb-12e8-4e99-8c9c-9e0aba17ff81",
+          "content": "Everybody ready? Panel, opposition tells you about a world wherein this debate could be won by their side citing the truism of 26.6 million people being unhoused and thus housing isn't guaranteed they win. But because this abusive view of this critical discourse is a cop-out to the real conversations we needed to have today regarding this motion, in that vein, so proud to propose what should you expect in this speech. First, on some key framing clashes that this debate can't function without.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        1,
+        7
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 35,
+      "contents": [
+        {
+          "id": "b958233d-ef4c-4fc8-b7b0-7297ed309c1a",
+          "content": "Second, refuting the material that opposition just gave us in their last speech. And third, rebuilding our own material and introducing our third substantive argument. But before that, a couple of critical notes on framing.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Ignoring",
+              "approach": "Other Methods"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        6
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 65,
+      "contents": [
+        {
+          "id": "1d0bdfe2-17a3-4c39-b149-066332259417",
+          "content": "First and foremost, what is the difference between guaranteeing and acknowledging a right? We would tell you that the difference is because acknowledgment is a prerequisite to action. Both of them are very minimal at core in the long run. The difference is very small. But you can't guarantee a right without acknowledging it and you shouldn't acknowledge a right without guaranteeing it.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        2,
+        7
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 70,
+      "contents": [
+        {
+          "id": "aba8a5d0-edb6-4d35-8ea2-b35a7a58475b",
+          "content": "Second thing we want to note on framing is that this motion isn't one on truth testing. They're running from the spirit of this debate and the heart of the motion. Obviously, as a truism, a housing crisis does exist. But for Optus A, we need to provide that that truism isn't true, is confusing at best and abusive at worst. We would tell you this is an absolute tight case.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Contradictions"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        0,
+        11
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 105,
+      "contents": [
+        {
+          "id": "1b129ddb-11d4-4081-9f9a-7c460f0962f6",
+          "content": "But third, even if you don't buy that their interpretation is abusive, remember that Proposition Bench gets to define this house as a moral society. They agree. At that point, our burden is merely to prove the truth of the statement that a moral society should do this kind of action. We tell you we believe in that fundamental principle. But we can make this really easy for you. If this house is a moral society, Proposition merely has to prove the statement a moral society believes that housing is a guaranteed right. That's the way you should be looking at the motion.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        0,
+        11
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 65,
+      "contents": [
+        {
+          "id": "7e979d9b-11ef-4579-84b3-6e3e4cf09ad6",
+          "content": "But fourth, at that point, the derived comparative is, does a moral society believe states ought to guarantee housing? That's the only way that we can actually have functional discourse without proving a tight case on our side of the house insofar as that they're running truisms and telling us we have to disprove them. We think that's the true spirit of the motion.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        0,
+        8,
+        11
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 110,
+      "contents": [
+        {
+          "id": "e5366413-2038-497a-884b-43932356dee6",
+          "content": "At that point, let's move into refuting their own arguments. The first argument they ended up giving you was on the access of housing and they tell you, hey, there are 26.6 million unhoused people in the world. So clearly housing isn't guaranteed in the status quo.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Agreement",
+              "approach": "Revaluation"
+            }
+          ]
+        },
+        {
+          "id": "9d7e27b7-6196-4a82-9757-b358a2fcd73d",
+          "content": "Firstly, as we already told you, this debate doesn't functionally revolve around a truism. This debate revolves around whether or not it is a good thing for a moral society to believe in that states ought to guarantee housing given that they are the only actor that can do so. We tell you that's where the debate and the heart of the debate has ended up lying.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Other Methods"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        "Pragmatism vs. Principle"
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 95,
+      "contents": [
+        {
+          "id": "d0eee47c-61ab-493d-b67c-3542c700d486",
+          "content": "But secondly, our side of the house told you from first that the acknowledgement that something is a right by a moral society is the only way to galvanize one local resources to ensure that kind of thing ends up existing. But second, in the long run, guarantee that policymakers have a realist perception of the world and form their policies importantly after that. We think their side of the house in copying out of that discourse is going to deprive those same people of the true justice that they end up deserving.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        "Pragmatism vs. Principle",
+        8
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 10,
+      "contents": [
+        {
+          "id": "08af95fc-5019-491e-ac6f-09075e124424",
+          "content": "Before I move on, I'll take your point.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        7
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 135,
+      "contents": [
+        {
+          "id": "bc9f72f2-1e58-42a7-9277-2f782d650895",
+          "content": "We told you that a moral society believes in certain things and that's where the debate needs to occur. But we can't have that discourse because you guys just said, oh, here's a truism and thus at that point we're going to lose this debate.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Contradictions"
+            }
+          ]
+        },
+        {
+          "id": "55d1492c-4513-4705-bb8d-ae3030dd6fd6",
+          "content": "We're telling you that a moral society cares about people, cares about human dignity. We mechanize why exactly this is true and their side of the house doesn't engage with any of that material except saying, hey, homelessness is going to exist in the status quo thus clearly it's not a guaranteed right.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Evidence",
+              "approach": "Unsubstantiated Assertions"
+            }
+          ]
+        },
+        {
+          "id": "80706e21-25f0-429f-87f3-7b67e505650d",
+          "content": "After we gave you eight minutes of material as to why that wasn't true and then we told you that this house as a moral society believes that housing needs to be guaranteed.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Ignoring",
+              "approach": "Other Methods"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        7,
+        11
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 120,
+      "contents": [
+        {
+          "id": "9ad397c8-d147-4f0e-a33f-0b67ed52b1fa",
+          "content": "But at that point the second argument they ended up giving you was, hey, you have a home today, you're going to have homelessness tomorrow. Again, this suffers from the same truism that they end up telling you about because again, at any point if there is a cyclical housing market, that means the implication here is that you have a home today, homelessness tomorrow means homelessness will always exist. So clearly guaranteed housing doesn't exist in the status quo.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Contradictions"
+            }
+          ]
+        },
+        {
+          "id": "3eaa7c88-2a21-4b79-912f-accb786af6fb",
+          "content": "We would tell you on our side of the house, again, this suffers from the same truism trap that they end up telling you. You have to prove why the obligation isn't on states. You can't just say X problem exists.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Inadequacy",
+              "approach": "Insufficiency of Arguments"
+            }
+          ]
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 20,
+      "contents": [
+        {
+          "id": "c3d6e174-933c-436f-9bfe-19af50e795a1",
+          "content": "We all agree, thus you lose the debate. There would never have been any functional discourse. I'll take your point.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Pragmatism vs. Principle",
+        "Nature of a 'moral society'"
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 165,
+      "contents": [
+        {
+          "id": "2edc1dc8-21d7-41a5-8dd4-6d53d2c87b58",
+          "content": "Just because society is moral, does that mean that we will pragmatically guarantee housing for everyone? Again, we told you that we're not going to take any policy action on our side of the house because this is a beliefs motion. But we told you that if moral societies have this vision and have the belief that this is true fundamentally, then all realist perceptions of policymaking from that point on means that we're going to get those types of guarantees. The principle drives the practical in this instance. But rebuilding our own arguments, the first argument we ended up giving you was on the principle of dignity. And we gave you four clean mechanizations into this. Firstly, we told you that if something is a key tenant of life, it is a human right. Secondly, to preserve human dignity, we ought not to ostracize or coercively isolate people. Thirdly, housing helps sustain one's self-concept. But fourthly, housing is central to material equality.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Nature of a 'moral society'"
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 65,
+      "contents": [
+        {
+          "id": "aea9ac58-fb7e-4608-a5a3-cc6892ba42a5",
+          "content": "The only lip service we heard from their side of the house on this is, oh, we agree, but that's not what the motion says.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Agreement",
+              "approach": "Other Methods"
+            }
+          ]
+        },
+        {
+          "id": "b4935d12-b3d0-47fe-9d7d-e15fe13dacc1",
+          "content": "So again, it all comes down to their interpretation of the motion being fundamentally skewed and trying to make our proposition prove that a truism isn't true. Obviously, that's not what the heart of this debate was about.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Contradictions"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Nature of a 'moral society'",
+        "Benefits to the unhoused"
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 185,
+      "contents": [
+        {
+          "id": "e82ad4d7-ff6c-4a09-8a13-4abafb667a96",
+          "content": "But we would also tell you that the important thing to note here is a moral society's belief in states' obligations to do such actions only comes from the point at which you side with our side of the house, because if something isn't true in the status quo, we need to ensure that at that point, we believe that moral society, these types of values need to exist. Only our side of the house acknowledges that fundamentally. Second argument we ended up giving you though was on the benefits to the unhoused. And we gave you four clean mechanizations into this. Firstly, we told you about physical safety and health. Secondly, we told you we're providing an escape for victims of domestic abuse. Thirdly, we told you about how there is an unhoused to jail pipeline, because government bodies have currently and historically been ostracizing those who need the help the most. But fourthly, we told you that socioeconomic mobility through destigmatizing people and providing them better resources to get jobs only exists at the point at which moral society believes in this type of guarantee.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Nature of a 'moral society'"
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 145,
+      "contents": [
+        {
+          "id": "1a2878ba-0837-4351-879e-33b1ccc30fd2",
+          "content": "Then the only lip service again they give you is, oh, we're going to cross-apply this grand notion that we have a truism on our side of the house, and thus your side of the house is never going to win this debate. But the problem with that argument and the problem with their side of the house functionally at that point is, they disregard the true discourse that needed to revolve around safety and health.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Contradictions"
+            }
+          ]
+        },
+        {
+          "id": "9c529e0d-f029-4769-9198-d4c9dc622a2e",
+          "content": "They needed to address the arguments on how we provide an escape. They don't ever deal with the problems of the unhoused to jail pipeline, and they don't ever deal with the socioeconomic mobility problems in the status quo. The deficit we have of that purely because they never deal with the actual crux of this debate. That's the central problem and strategic flaw that they ended up making.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Inadequacy",
+              "approach": "Insufficiency of Arguments"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        10
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 275,
+      "contents": [
+        {
+          "id": "caf6f9fa-e4c5-477b-991d-ed46ffab71e6",
+          "content": "That being said, let's move into our third substantive argument on the international refugee crisis. The thesis of this argument is that we sit at the qualms of international refugee crises today. From the crisis in every Ukraine, to the migrant camps at the footsteps of non-entrez regimes everywhere, even to the regional human geography shifts across the borders of the continent of Africa, we've seen millions of internally and externally displaced people with no place to go. Just two ideas underneath this argument. One, the declaration of something as a right compels more popular support. There is a greater propensity to protect that in international countries at the point at which policymakers have their mindsets altered in terms of their legislative perspectives. But we think that declaring housing as a right compels people to view it as such in all future considerations and external contexts. And at that point, change becomes galvanized. Two, what does this ameliorate? We think that large paradigm shifts of resources only occur at the point which society believes something is important. Look to the abolishment of slavery, the protection of gay marriage, the institution of women's rights, and so on. Prior to society adopting the morally unconditional belief that those ought to be guaranteed, there was no codified incentive to view those issues as important. But once enough of society believes that, that dispersively changes. That's why we're telling you, as a moral society, you ought to believe that. The impact here is simple. The proclamation of housing as a human right leads to better policymaking by applying the newfound declaration internationally and across issues. We think that's really important.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        10
+      ]
+    },
+    {
+      "sessionOrder": 2,
+      "turnOrder": 2,
+      "debaterOrder": 1,
+      "groupType": 0,
+      "count": 75,
+      "contents": [
+        {
+          "id": "dd4b3fd5-cf03-4278-98e0-dfa9b83e6a61",
+          "content": "But at the end of the day, remember, from the streets of Los Angeles to the cities of Brazil, all the way down to the core of humanity, it takes a shift in your beliefs to solve this crisis. Thank you so much. The chair thanks the proposition for their continued perspective, but I am also quite certain the opposition has not had their last say on this topic. I invite the second opposition speaker.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 140,
+      "contents": [
+        {
+          "id": "0124ecb4-a6c0-491e-ae92-68efb5a9c05b",
+          "content": "All right, is everyone ready? You guys good? All right, then we'll start the time now. Jocelyn Figueroa lived in Washington Heights, New York, when gentrification in her neighborhood led to small businesses being pushed out and corporations such as Taco Bell and Marshall's moving in. The result of this? Well, besides the digestive issues from Taco Bell, soaring rent prices, leading to her landlord, with no remorse towards the situation, told her I could rent that apartment for a lot more than what I'm getting for you right now. Unfortunately, Figueroa ended up homeless and was not given an alternative solution by her landlord, by her community, or by her government. Because we believe that stories like these expose the hollow nature of a guarantee to housing in the real world, we are so proud to oppose this motion.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        4
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 100,
+      "contents": [
+        {
+          "id": "29152409-98dc-4553-8a80-e5e6bdf1d3e1",
+          "content": "They have to answer a very key question. How do we determine what this moral society looks like? All they say is that a certain individual would know what is moral, and therefore the entire society knows what's moral. But without any grounding or semblance from the real world, we never know what it means to be moral in the first place.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            }
+          ]
+        },
+        {
+          "id": "29b60ceb-fb9d-4848-87df-cc4e969ff404",
+          "content": "That means that we have to ground their conception of a moral society from at least some idea of the real world. That's going to be really important when you look to the pragmatic actions that we discuss in our case.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Inadequacy",
+              "approach": "Other Methods"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        4
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 180,
+      "contents": [
+        {
+          "id": "91565dce-c920-4e26-88d8-e02f01d42479",
+          "content": "With this in mind, let's go to our first argument about the access to housing. What they talk about is that it's not a truism, because you're always going to have certain guarantees in this moral society, which is our exact point. Look at the example of Scotland that we give you, that even when they had the supposed guaranteed right to housing, in practicality, they weren't giving them any enough money for the individual to actually be able to afford a proper house. No thank you. Here's what's really important. You can take them at their highest ground. Buy their entire conception of this resolution and motion, and still comfortably vote opposition. Because what we prove to you is not only the idea that housing is not a guaranteed right right now, but that when it is a guaranteed right, even if you buy that voting proposition does create a guaranteed right in this moral society, that it's still problematic because of loopholes in the system and the legislation not being as effective as they sell it to be.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 195,
+      "contents": [
+        {
+          "id": "1f0c07be-d0c5-4503-a22c-e99bd3fde4c2",
+          "content": "That's where the main clash of this debate comes, and it's something that they fail to respond to on a fundamental level. But then we'll go to our second argument on holding onto houses. All they say is that again, it's a truism, but our argument is grounded again in the real world. That's the main split of this debate, that they are giving you a complete nebulous ideal without any semblance from the real world. No, thank you. But what we are telling you is how a moral society would function in an exact sense when you look to opposition or look to proposition. What's incredibly important are all the examples that we give you. Remember the example of eminent domain, of the Soviet decree, of the Beijing Olympic village, all of which they never touch on by making this blanket statement that we're only looking to a truism.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Evidence",
+              "approach": "Unsubstantiated Assertions"
+            }
+          ]
+        },
+        {
+          "id": "bf4e01d8-5697-4799-955f-53852e09a845",
+          "content": "But what we're telling you is that even if a guarantee is made, even if people believe that in this moral society and that legislation happens as a result of it from this progress, these issues still exist, but it doesn't just exist, it gets worse.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        2,
+        7,
+        4
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 105,
+      "contents": [
+        {
+          "id": "6046b113-a08e-4331-8e57-87e1ab067d12",
+          "content": "Here's why. We become complacent. It's the idea that we think we've solved the issue. We think we've made a problem, but in reality, we're not solving any of the issues that exist in the status quo. That's the exact problem with proposition. What they're telling us is that, well, we'll throw a blanket over it and acknowledge the fact that we've solved the issue because we've made this guarantee. But we are recognizing the underpins of our system today, that when we have a certain policy, we're not solving the issue, especially when we look to the real world. I'll take your point.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            },
+            {
+              "strategy": "Refutation through Inadequacy",
+              "approach": "Insufficiency of Arguments"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        4
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 120,
+      "contents": [
+        {
+          "id": "604cacbd-7a5b-49e1-b3ac-2569ccc5e0a8",
+          "content": "It doesn't make sense for you to say that one absolute moral nebulous is how we should look at this debate when you've given us no semblance on how we actually achieve that.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            }
+          ]
+        },
+        {
+          "id": "6667a063-78ab-4b9e-b155-862f583c3622",
+          "content": "We're looking to the real world. You guys are looking to hot air.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Contradictions"
+            }
+          ]
+        },
+        {
+          "id": "0d1cdb53-82aa-4812-8870-49542206fda8",
+          "content": "It is a truism that gentrification and homelessness exists.Do you think a fair burden or any productive discourse exists when you force proposition to disprove a truism in a debate? Look, I've made this very clear from the beginning of this speech. We are not saying that a truism is what you guys have to defend. We are just saying that you have to look at the real world from some semblance.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Ignoring",
+              "approach": "Logical Irrelevance"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        5,
+        "Pragmatism vs. Principle",
+        13,
+        "Pragmatism vs. Principle",
+        9
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 165,
+      "contents": [
+        {
+          "id": "1da14174-b593-4fa0-9e99-74f2c040c5ac",
+          "content": "With that in mind, let's go to side proposition. There's a couple of key things that need to be addressed. We agree with our ideal that acknowledge it and guaranteeing go hand in hand.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Agreement",
+              "approach": "Other Methods"
+            }
+          ]
+        },
+        {
+          "id": "ccc241d7-d97a-417f-a204-411d463f194f",
+          "content": "But what's really important is, again, the real world, that when we have guarantees, we don't get the benefits that we seek to achieve. Remember that side opposition is looking at the actual acknowledgement that there are problems in our system of guaranteeing it. Side proposition is looking to a moral world that makes their life easier by saying that one guarantee solves all of our issues.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            }
+          ]
+        },
+        {
+          "id": "7d245dc9-be45-4c3b-9074-22a47892ef8b",
+          "content": "If there's any truism in this debate, it comes from side proposition. But with that in mind, again, they talk about a moral society, but put them at their highest ground. By everything that they believe, and you'd still vote very simply in opposition because we're looking to what happens when you actually guarantee something like housing.They're looking to the assumption that that would actually work.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Inadequacy",
+              "approach": "Insufficiency of Arguments"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Pragmatism vs. Principle",
+        9,
+        "Pragmatism vs. Principle",
+        9,
+        13,
+        "Pragmatism vs. Principle",
+        9,
+        13
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 205,
+      "contents": [
+        {
+          "id": "9c18c923-201a-453e-bd9d-34b5ea95fe09",
+          "content": "Let's go over to their first argument about dignity. Now, they make a pretty big deal about the interpretation, but let's look at what they themselves say in the first proposition, that when we have a moral society that's pushing towards the guarantee, and we create this guarantee by acknowledging it, that leads to more influence on policymakers and more policies, which is, again, our problem exactly.That it's those policies that lead to the issues and the issues that we see in the status quo, like Los Angeles, like the Soviet decree, like gentrification.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Evidence",
+              "approach": "Unsubstantiated Assertions"
+            }
+          ]
+        },
+        {
+          "id": "dabb3187-91cc-4a63-80fe-6adec9c24327",
+          "content": "But then their second argument on benefits, the same thing exists. They try to say that we're disregarding the true discourse of this debate, make a very principled argument to make opposition seem like the bad guy, when in reality, we're the ones fighting for change.We're the ones acknowledging the fact that there are problems in society, where proposition wants to say that one guarantee solves all issues, when in reality, the guaranteeing is what makes us complacent to those issues.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Contradictions"
+            }
+          ]
+        },
+        {
+          "id": "46936156-7778-4542-9c33-89b96a6af43e",
+          "content": "But finally, let's go to their third argument on the international refugee crisis, which is going to be incredibly important. But before we respond to that, I'll take your point.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Ignoring",
+              "approach": "Other Methods"
+            }
+          ]
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 90,
+      "contents": [
+        {
+          "id": "e0c3cb16-9217-44fa-8611-43cf2152f965",
+          "content": "How do policy guarantees that we prove we mechanize on our side of the house, not provide policy actions in the long run? Right, that's exactly what we're saying. That in a pure moral nebulous that you guys advertise to us, sure, you'd get those benefits. But what we prove is that when countries and international law pass legislation, there's always loopholes that are taken advantage of, and people are not actually going to follow this law, which is something that we discuss further in our third argument.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 20,
+      "contents": [
+        {
+          "id": "1de4d2cc-9ae6-4828-9818-e1dd44fda87c",
+          "content": "But now that we've addressed that, let's go to their third argument on the international refugee crisis very quickly.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Ignoring",
+              "approach": "Other Methods"
+            }
+          ]
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 160,
+      "contents": [
+        {
+          "id": "25c62783-71c2-4dcf-82f5-0f4b463c96de",
+          "content": "It's our thesis as the opposition that this guarantee doesn't actually work in a pragmatic sense, and we'll get to that right now on our third substantive argument. No housing for those without a home, a false guarantee for a refugee. What happens to those who fall outside any country's jurisdiction? Professor James C. Hathaway of the University of Michigan outlines this issue by explaining that as refugees travel from one country to another, countries face the dilemma of harboring a refugee that doesn't fall under the authority due to the inefficiencies of laws and governments. Specifically, international and domestic laws both denote that so long as a refugee migrant is not within an egregiously small radius of a country's chosen location, that the said refugee is not under the country's authority. Because of this, while refugees struggle to enter a country and fall under the gaze of any legislation, countries get to toss around responsibility concerning a refugee's livelihood.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 55,
+      "contents": [
+        {
+          "id": "9d298eb7-41c5-43b3-825d-1889c176426f",
+          "content": "Consider Mehran Karimi Nasseri, an Iranian man and student at the University of Bradford, where he protested against his home government of Iran. Attempting to return, he was expelled for his actions overseas. While traveling to seek asylum, he lost his refugee papers and ended up stuck in a terminal for 18 years.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        10
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 65,
+      "contents": [
+        {
+          "id": "9cd8f0c0-69af-4130-9632-8cafa491f2a7",
+          "content": "The United Nates problematically quantifies that out of the 84 million refugees in 2021, 27.1 million of them potentially face the same license series because of these empty guarantees in legislation. We would never call a broken promise a guarantee. We would never call the right to housing a guarantee, especially when those who come to countries seeking asylum are denied that housing.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        2,
+        11
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 30,
+      "contents": [
+        {
+          "id": "d6f596ba-2f60-4636-baa6-3bb016c493f4",
+          "content": "Because the supposed guarantee, even in a nebulous moral society, ultimately ignores those who desperately need housing the most, we couldn't be prouder to oppose this motion. Thank you.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        2,
+        7,
+        11
+      ]
+    },
+    {
+      "sessionOrder": 3,
+      "turnOrder": 3,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 20,
+      "contents": [
+        {
+          "id": "0b33c18e-de06-493a-a9ba-08899efe3271",
+          "content": "Thank you for your comments on this topic. We would like to continue with the proposition speaker number three.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Nature of a 'moral society'"
+      ]
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 135,
+      "contents": [
+        {
+          "id": "4ea96c23-556e-43c9-9bd2-7fa9a7500bdc",
+          "content": "Side opposition has made one singular argument in over 16 minutes worth of substantive speeches. And it essentially boils down to, hey, read the motion. And you know they're right. The motion does say housing is a guaranteed right. Oh wait, no, sorry. It says this house believes housing is a guaranteed right.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Agreement",
+              "approach": "Revaluation"
+            }
+          ]
+        },
+        {
+          "id": "47715fbd-cbb8-4aca-a7dc-c035357cfc3a",
+          "content": "Because the fact of the matter is, if the motion was just some kind of fact, for side opposition to come up here and laundry list a bunch of examples that, yes, are objectively true about the world, and that we have no ground to be opposing. There isn't debate whatsoever. Because we believe in the fundamental principle of world schools, debate, I am so, so proud to continue proposing the motion A couple of key things here.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Other Methods"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        11,
+        11
+      ]
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 130,
+      "contents": [
+        {
+          "id": "071cdf4d-e061-458c-b655-84be8455a598",
+          "content": "Firstly, we're going to analyze some points on framing before moving on to the three key clash questions that are going to implicate and close the sale of this house of your ballot for proposition. With that being said, the point on framing. Note that truth testing or actually analyzing the truth or falsity of a statement isn't what world schools motions are in the first place. They give you a couple of arguments here. The first one they say is we need to look to the status quo. And in the status quo, these things just don't exist. Firstly, we would note to you that proposition inherently in any form of debate is proposing some kind of change from the status quo. It's inherent in the term itself.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        11
+      ]
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 170,
+      "contents": [
+        {
+          "id": "d2b7bda9-95d9-4e1a-8b2c-89c11a103c78",
+          "content": "But second argument they give you is that this, oh, look at this motion that would be this house believes the sky is blue, for example. Exactly. That argument is inherently true. That statement is inherently true. And there's no debate that can happen given the sky is always going to be blue. That's the exact kind of statement that they're trying to oppose this ground on.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            }
+          ]
+        },
+        {
+          "id": "e9355198-a1ff-46ae-89ab-06d96532e5a4",
+          "content": "A third key argument they give you here is that the bottom line is that essentially all they need to prove is a bunch of these examples, a bunch of case studies about how refugees are being removed from their homes and therefore housing doesn't exist in the first place. But firstly, we again would tell you that this is impossible to win for us given that we don't have ground on our side.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Inadequacy",
+              "approach": "Insufficiency of Arguments"
+            }
+          ]
+        },
+        {
+          "id": "0a149a17-aec6-4f3f-9915-8efd699ed0a2",
+          "content": "But secondly, on the bottom line, we tell you this is completely crossing the house by trying to absorb eight minutes of Nadia's proposition material because they know how right we are.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Agreement",
+              "approach": "Other Methods"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Pragmatism vs. Principle",
+        "Pragmatism vs. Principle",
+        "Pragmatism vs. Principle"
+      ]
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 120,
+      "contents": [
+        {
+          "id": "3b5f63c5-9742-42de-8919-292886972ae4",
+          "content": "With that being said, though, let's move on to the three key clash questions that are going to implicate your ballot. First key clash question, why is proposition's worldview in general more fit for the round and how can we better engage them on their highest ground of the motion the first time that's going to happen? Let's talk about this. Firstly, note that they're running from the heart of the motion as Sung-Joo already tells you. But secondly, you've heard the arguments. Even if you don't buy any of that and you're willing to go for their model of the ballot, we're going to be the first to engage it head on. A couple of arguments here.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 85,
+      "contents": [
+        {
+          "id": "37546e86-7eff-4b6b-b328-79bc40938d9e",
+          "content": "Firstly, we would note to you that guaranteed rights don't exist in a utopian vacuum. It's completely unfair for them to burden us to prove that in every single instance, every single person in the world, they have guaranteed housing that lasts for an infinitely long amount of time. We would tell you that if they want to look to the real world, if they want to look to the status quo, then they need to burden us with something much more realistic in the first place.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 75,
+      "contents": [
+        {
+          "id": "7af262a7-0df4-40e9-a1d1-464f182c80a1",
+          "content": "Secondly though, we would tell you that you should look to our positive feedback loop argument that Nadia and Sung-Joo tells you. If something would be beneficial or principally good if this house were to believe it's true, then you have an obligation to believe it as this house. This is a debate about whether it's good to believe in this motion or not. That's why it starts with this house beliefs in the first place.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        0,
+        "Role of government policies"
+      ]
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 75,
+      "contents": [
+        {
+          "id": "e0dca8a3-4ea8-4240-8041-ed1e04e898d0",
+          "content": "Second key argument they give you here is exactly the pragmatic benefits that are going to make sense. The second key question then is why is proposition the only side with actual pragmatic benefits? They give you a couple of arguments here. The first one comes out in the op-2. They tell you, oh, legislation is going to be ineffective because there are general loopholes in the system. A couple of summative responses here.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Contradictions"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        10
+      ]
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 165,
+      "contents": [
+        {
+          "id": "53b6ed56-d92f-4635-9a50-4a01b8a4219e",
+          "content": "Firstly, we would tell you that we don't actually support any legislation specifically. That's what we've told you down the bench. They can't actually just come up here and say that nebulous legislation, examples that we haven't supported from the real world, haven't worked in the first place. Second key response here, though, is that this completely misses the boat of our solvency mechanization. We told you from the one that the way proposition is solving for this world is by essence controlling the mindset that people have, the perspective that people have of unhoused populations. That is to say, their principal perspectives dictate and control policymaking in the future. So at the point at which we are declaring, proclaiming as a house, as a moral society, that housing is a guaranteed right, that's the same point at which future policymaking gets influenced under those same conditions, and that's the point at which that context is applied to external issues. I'll take the point.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 155,
+      "contents": [
+        {
+          "id": "0636790a-ff54-4241-9125-95e9b91eb6d8",
+          "content": "I'd like to make it very clear that in your first proposition and your first substantive argument, you say that even in a moral society, believing in something leads to policy being made and policy makers being influenced. How can you say now in your third speech that you're not influencing and supporting any legislation being made? We literally just said we are influencing policy makers to make policy. The argument was that we are changing their mindsets. We're not going to force them to make some kind of policy. We're not passing policy ourselves. We're saying we are positively changing the way they view the world from their realist perspective so that they make the kind of policies that would be good because they're starting off with the scope of viewing unhoused populations as somebody who is actually deserving of a right to housing. That's the point at which we're going to propose.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Contradictions"
+            },
+            {
+              "strategy": "Refutation through Agreement",
+              "approach": "Revaluation"
+            }
+          ]
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 200,
+      "contents": [
+        {
+          "id": "f3cb1e9f-52be-4dc7-9bba-61ddd234432c",
+          "content": "Let me get this argument straight. They want to oppose good change, objectively good change, that might give people sustainable housing because we might think we solved the problem.Apply this argument everywhere else. Let's not make any climate change reform because we might get too complacent in it. Let's not do anything good for the world.Let's not do anything good for refugees. Let's not make any domestic reform because we might get too complacent. This link is not specified at all to our argumentation.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Reduction to Absurdity"
+            }
+          ]
+        },
+        {
+          "id": "f9f5524f-10e1-4a68-b1ab-d45c3f2d0fb5",
+          "content": "The second and only argument they give you here is that the guarantee is made, even if it's made, the issues get worse because we get complacent. At the point at which we are providing you actual analysis as to why this is specifically good for this motion, that's the point at which their generic complacency argument is simply not going to work in the first place.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Contradictions"
+            }
+          ]
+        },
+        {
+          "id": "1af27969-9e04-4f09-a447-9852060be71f",
+          "content": "This link is not specified at all to our argumentation. At the point at which we are providing you actual analysis as to why this is specifically good for this motion, that's the point at which their generic complacency argument is simply not going to work in the first place.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Ignoring",
+              "approach": "Logical Irrelevance"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        9,
+        "Interpretation of the motion",
+        5
+      ]
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 75,
+      "contents": [
+        {
+          "id": "233c3515-cd73-4432-9401-baa18be85bc3",
+          "content": "Then opposition comes up here and tells you that they want to fight for change, that they're the actual side that's changing in this motion. In fact, I would say that the only complacent side in this debate is the side that lists a ton of example-level harms, claims they can solve them, and in the end does absolutely nothing in this round because that's the essence of what Opposition Bench has given you.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Contradictions"
+            }
+          ]
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 230,
+      "contents": [
+        {
+          "id": "a5b43f68-f7b2-4d2c-b4b4-65100a6d98b8",
+          "content": "The first thing they tell you is that countries can just toss around responsibility generally. I got deja vu here because the global compact on refugees of UNHCR is generally going to solve for that. I'm sure you guys know the linkage material.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Evidence",
+              "approach": "Unsubstantiated Assertions"
+            }
+          ]
+        },
+        {
+          "id": "0db89e46-b840-460d-8783-392c794dc7b8",
+          "content": "But the second thing I would tell you more seriously is essentially that the empty guarantees in legislature that they talk about are completely solved at the point at which our legislation isn't actually specifically mechanized. We tell you that the kind of legislation that countries end up passing at the point at which they view unhoused populations, i.e. refugees, as people who are deserving of a home, who are deserving of rescue, who are deserving of foster, that's the point at which these countries are going to better be able to take in those situations and better be able to combat those conditions.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            }
+          ]
+        },
+        {
+          "id": "d18769c6-2966-4fae-a2d5-eabad9bda07a",
+          "content": "Because in the status quo, countries obviously don't want to take in these refugees. But the reason we tell you that is true is because policy makers, state officials, and world leaders are viewing those people from a different perspective, from a principally harmful perspective that we think we fix on our side of the house at the point at which we tell society that these people do deserve rights, unhoused populations do deserve housing, so, so proud to propose.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Agreement",
+              "approach": "Revaluation"
+            }
+          ]
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 0,
+      "contents": [
+        {
+          "id": "fdd2889f-ca5a-449f-ab69-ad8d852e5046",
+          "content": ", though.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 4,
+      "turnOrder": 4,
+      "debaterOrder": 2,
+      "groupType": 0,
+      "count": 15,
+      "contents": [
+        {
+          "id": "f4e13c46-add5-47f7-a211-d0b0d9844bd4",
+          "content": "As we head towards the end of this debate, the chair invites the third opposition speaker.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion"
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 120,
+      "contents": [
+        {
+          "id": "84d88ca7-71cb-491d-ad99-d5afc5eeddad",
+          "content": "The Chicago Housing Authority claimed to undertake the largest housing rehabilitation project in the history of the United States in the year of 2000, guaranteeing housing for those who were displaced during initial renovations. But fast forward 20 years, and 30,000 individuals remain on the waiting list to receive housing from the CHA. And yet, land that was once public housing complexes are now leased to the Chicago Fire, Chicago's major soccer league affiliate club. Land that was once developed and promised to the poorest of the poor that have bare necessities has now disappeared, leaving thousands of people stranded. Because we believe that the world that should is not the world that is. We are so proud to oppose this motion.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion"
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 230,
+      "contents": [
+        {
+          "id": "ed20f3fd-77a2-4f71-8c5e-63b9ee198f7d",
+          "content": "Remember, our opponents are approaching this motion in a way that is not how the motion is actually worded. A duck walks up to a lemonade stand, and he says to the man running the stand, hey, got any grapes? The man says, I only have lemonade. Our opponents are trying to draw grapes out of this motion when it is actually about lemonade. We are not talking about whether or not there ought to be housing is a guarantee. We are debating whether or not it is a guarantee on a policy level and on a level of how it is pragmatically implemented into the status quo. Do not let them allow this debate to change that way.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Misrepresentation in Quotations"
+            }
+          ]
+        },
+        {
+          "id": "bbed68d1-dda7-4d91-94fa-1b1a08a10920",
+          "content": "Simply because I write on my flow that our team is going to be the champions in this debate does not mean that we are actually going to be the champions in this debate. It comes down to actually going and looking at how this debate has actually occurred, that we actually make a decision and actually see how this has materialized.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Evidence",
+              "approach": "Unsubstantiated Assertions"
+            }
+          ]
+        },
+        {
+          "id": "9a9cf82d-8ec5-4bcc-a915-b91e6f579876",
+          "content": "But then, our opponents try to claim that our view is abusive. But remember, when we tell you that just because we can believe that something ought to be moral, that does not mean that the motion also says that we have to believe that it is actually guaranteed.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Agreement",
+              "approach": "Non-conflicting Judgement"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        "Interpretation of the motion",
+        5,
+        "Interpretation of the motion"
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 200,
+      "contents": [
+        {
+          "id": "37d0e15c-dcf7-4bbc-ad3b-229cf08487a0",
+          "content": "Because of this, our opponents are simply misinterpreting the motion itself. What we see is that this house believes that housing needs to be reformed because these leaders are simply engaging in complacent overviews that do not change or acknowledge the issues that both sides in this debate propose are actual issues.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Misrepresentation in Quotations"
+            }
+          ]
+        },
+        {
+          "id": "304528a7-ff0c-4143-9b01-fe1dadbd5ec2",
+          "content": "When we look at South Africa, where sure, in the beginning of their constitution they state that housing is a guaranteed right, but then article 26 backtracks and says that oh, actually, we actually have the rights to address this in ways that are specific to certain circumstances, whether or not it's actually guaranteed. Sure, they agree that it ought to be guaranteed, but that doesn't mean that it is.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Evidence",
+              "approach": "Unsubstantiated Assertions"
+            }
+          ]
+        },
+        {
+          "id": "5f7be58d-816c-4a89-9747-b2f230f2051e",
+          "content": "Because of this, our opponents cannot access their impacts because of the fact that they're not arguing the motion at hand. But even if you take them on their highest ground, we're going to address this in the second key question. What is the difference between acknowledging something and actually guaranteeing it? Throughout the world, many moral societies exist and they acknowledge that housing ought to be guaranteed. But despite that, despite the policies, we still see these disparities.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Agreement",
+              "approach": "Revaluation"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        "Pragmatism vs. Principle",
+        13,
+        "Pragmatism vs. Principle"
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 5,
+      "contents": [
+        {
+          "id": "cd973706-a3ce-4ed2-b37e-35766e5227f3",
+          "content": "But I'll take your point.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        "Pragmatism vs. Principle"
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 30,
+      "contents": [
+        {
+          "id": "77882d85-1b53-4853-a90a-e1cc3e50fe0d",
+          "content": "Opposition talks a lot about how they want to change the complacent nature of world leaders.Exactly what kind of change takes place on your side of the house?",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Ignoring",
+              "approach": "Capture"
+            }
+          ]
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 95,
+      "contents": [
+        {
+          "id": "95b41be1-deb8-4577-a2f3-5fc79a7f7733",
+          "content": "But secondly, we have to recognize that through the examples that side opposition gives you in this round, the actual examples of where declarations of guarantees have existed, they have not changed the fact that there are still people who do not have homes. Simply declaring that it ought to be guaranteed does not guarantee that housing.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Evidence",
+              "approach": "Unsubstantiated Assertions"
+            }
+          ]
+        },
+        {
+          "id": "6f9d6b01-605c-4a89-b51f-6022d6c25ad6",
+          "content": "You guys propose a declaration of a guarantee. First of all, that does not ensure that the guarantee already exists, of which our opponents must defend in this motion.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            }
+          ]
+        },
+        {
+          "id": "56c9627d-f3f2-4508-8461-4f19e5e987d8",
+          "content": "Our opponents say we must look at progress.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Inadequacy",
+              "approach": "Other Methods"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        4,
+        "Pragmatism vs. Principle",
+        "Pragmatism vs. Principle",
+        13
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 125,
+      "contents": [
+        {
+          "id": "b5460c99-4df9-4cab-bef8-2112f91a482d",
+          "content": "And on our side of the house, we tell you that progress comes from first acknowledging the issues with the complacent side of the house that says that it is guaranteed when the reality is that it is not. No thank you. But then we can even further this, but you must recognize that there is an issue with the current status quo of countries declaring guarantees before you can actually create change. You must go to the doctor before you can actually be treated for a disease. You must recognize that you are sick before you actually go to the doctor. But then this acknowledgement that our opponent says leads to a guarantee, but remember what we tell you, a guarantee does not lead to solutions.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Pragmatism vs. Principle",
+        "Benefits to the unhoused"
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 35,
+      "contents": [
+        {
+          "id": "65d5094b-06a2-43e1-97fa-591f75a740ab",
+          "content": "And that is what this debate must be recognizing on the basis of the opposition's thesis. But let's move into the final question for this round. Before I ask this question, I will take a point",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        9
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 100,
+      "contents": [
+        {
+          "id": "34888998-5b18-450e-b5d5-22435314eed6",
+          "content": "Yeah, what we're telling you is that because of the fact that these guarantees that are declared have not actually created the changes that you seek to uphold, your declaration of guarantees or quote unquote saying that the guarantee is there has not materialized in creating these benefits. You give us no examples of where this has been successful, where we give you several， throughout three substantive arguments where it has failed.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Evidence",
+              "approach": "Unsubstantiated Assertions"
+            }
+          ]
+        },
+        {
+          "id": "6679580f-f47d-4b64-8124-b9e914bec039",
+          "content": "We would point you to the ineffective governments exist and are symmetric on both sides of the house. Why then aren't guarantees a reason to vote proposition in countries with effective governments?",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        1
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 60,
+      "contents": [
+        {
+          "id": "1f93df8e-8083-4e1c-9f5e-82085f536106",
+          "content": "But let's ask this third question. What does guaranteed housing actually look like? Well, this would be looking at protection of housing rights without the corruption of their side of the house. Policies that continue to remain complacent just because something is good does not mean that influencing that policy will not create the changes that they try to argue for.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Pragmatism vs. Principle"
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 75,
+      "contents": [
+        {
+          "id": "9dea052e-5762-47aa-9e0c-98ba752c0e7c",
+          "content": "What we're saying is our opponents give us no platform for the house to make this change because they contradict themselves constantly. In one speech, they tell you that they do not have to defend policy action because this is a moral debate. But then in their third speech, they come up here and tell you that policy changes are essential to making the change that they seek to uphold these moral standards.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Agreement",
+              "approach": "Revaluation"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Pragmatism vs. Principle"
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 60,
+      "contents": [
+        {
+          "id": "4ebf9a1e-1983-4d67-bd6f-f12c10cafd0a",
+          "content": "The recognition we tell you is that simply declaring this guarantee does not change the fact that there are 26.6 million refugees who do not have homes. It does not change the fact that 50 million people have been displaced because of the Olympic Games. This recognition has not changed the actual reality of housing as a guarantee.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Pragmatism vs. Principle"
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 60,
+      "contents": [
+        {
+          "id": "413bef7b-d08c-414d-b661-15c15c83ffcc",
+          "content": "Our opponents talk about changing a mindset. But remember, how has this actually happened? When they bring up the GCR, remember this document itself has failed in saving the refugees because there's no accountability.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Evidence",
+              "approach": "Unsubstantiated Assertions"
+            }
+          ]
+        },
+        {
+          "id": "8f818b5b-0c2d-4114-b0a6-b30efba15bba",
+          "content": "And that is our proposition that we tell you that there is no accountability for this quote unquote guarantee and thus there is no change.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Other Methods"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Pragmatism vs. Principle",
+        "Pragmatism vs. Principle",
+        6
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 40,
+      "contents": [
+        {
+          "id": "929543b1-7f0d-4742-906a-357955cdbc06",
+          "content": "Instead of our opponents, we have to look at this pragmatic guarantee versus the principal ideas of what the world should look like. Because let's go back to the motion. This house believes that housing is a guaranteed right.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": []
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 50,
+      "contents": [
+        {
+          "id": "a04590aa-6eb6-47ca-acc7-d6bd54a0edb5",
+          "content": "The reality of the matter is that it is not. Because right now, it is a statement that is treated as a broken promise. Our opponents are simply seeking to perpetuate this broken promise where we seek to gain the trust and gain the truth of this statement.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Pragmatism vs. Principle"
+      ]
+    },
+    {
+      "sessionOrder": 5,
+      "turnOrder": 5,
+      "debaterOrder": 2,
+      "groupType": 1,
+      "count": 40,
+      "contents": [
+        {
+          "id": "c37ec9e0-aba5-4283-90b1-a69eee7c0659",
+          "content": "For these reasons, we are so proud to oppose this motion. Thank you. As both sides of this debate have thoroughly and extensively explored the motion, we would now like to invite the opposition reply speaker to conclude their side's perspective.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Pragmatism vs. Principle"
+      ]
+    },
+    {
+      "sessionOrder": 6,
+      "turnOrder": 6,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 215,
+      "contents": [
+        {
+          "id": "983ae73f-4747-4acf-9cc9-aaa706dc1262",
+          "content": "As the opposition, our burden was very clear from the beginning of this round, that we are not saying that they have to defend a truism, rather that their conception of a moral society has to very simply be rooted in the real world. I asked this question in my last speech, and they failed to answer it.How do we know what a moral society looks like? What their nebulous conception of a perfect world looks like without any conception or semblance from the real world?",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            }
+          ]
+        },
+        {
+          "id": "96c16879-125e-4634-adad-8b8f03fb6b6d",
+          "content": "That's the main split of this debate, that my opponents from the beginning of this round have told you that in a perfect world, we would pass a perfect policy where we have perfectly good individuals getting perfectly good homes. But all we are telling you is to recognize the underpins of a country, the way that it looks at its policies, the way that it thinks it's going to make something versus how it actually does, and that's why we're not looking to my opponents in this round.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Inadequacy",
+              "approach": "Insufficiency of Arguments"
+            }
+          ]
+        },
+        {
+          "id": "35a1b2f5-5c16-4695-b8a6-ede95448de89",
+          "content": "What they try to tell you in the last speech is that they're looking to objectively good change, that we are positively changing the way that a country would think about homeless individuals, and that's where they would make the guarantee.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Ignoring",
+              "approach": "Capture"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Pragmatism vs. Principle",
+        9,
+        "Pragmatism vs. Principle",
+        0,
+        "Pragmatism vs. Principle",
+        "Role of government policies"
+      ]
+    },
+    {
+      "sessionOrder": 6,
+      "turnOrder": 6,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 360,
+      "contents": [
+        {
+          "id": "64689715-710b-4708-a449-fc5e280f64e7",
+          "content": "But the main issue that we give you is that that same situation has played out in all the examples that we list you from the real world. Remember Scotland, who gave the guarantee of housing to all individuals. They probably thought at that point that they were the moral society, that they were the perfect country making the perfect policy for the perfect houses for the perfect people.But what we saw in reality is that the holes in the legislation made that impossible. They didn't give them enough money to buy any adequate housing, and in reality became complacent, still thinking that they were a perfect society while they were only making imperfect policies.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Evidence",
+              "approach": "Factual Inaccuracy"
+            }
+          ]
+        },
+        {
+          "id": "293d665c-10b5-4018-8f9d-5f1f766c9a55",
+          "content": "When you look to what the proposition tells you in their next speech, the fact that they're going to create more change, more policy, that the opposition does nothing while the proposition is gold and creates the best society possible, recognize that it's all hot air.They've given you a lot of reason to prefer a perfect world when they're not looking one. They're not creating a perfect world because that's not the sort of ideal that you get when you look to proposition.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Contradictions"
+            }
+          ]
+        },
+        {
+          "id": "589bf225-def6-4ea2-b413-186b0f80c055",
+          "content": "At the end of the day, when you step back and you're looking at the absolute mess of a flow that you probably have because of how terrible this round has been in terms of clarity, ask yourself one question.If I was believing in something, would I believe it in a fantasia, in a world that I've never even known about, in a world that I don't even know has a specific idea, or would I believe it in the real world? That's our exact issue. That when you believe something, when you look at the logic that they give you, at how belief pushes for a public policy that not only contradicts what they tell you about how they're not defending a proposition, but also tells you that when that policy is passed, it's not perfect. It has holes in it, holes that are exploited from the get-go that lead to certain individuals not getting the benefit that they want.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Inadequacy",
+              "approach": "Insufficiency of Arguments"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        "Pragmatism vs. Principle",
+        "Role of government policies",
+        "Interpretation of the motion",
+        "Pragmatism vs. Principle",
+        "Role of government policies",
+        10,
+        "Interpretation of the motion",
+        "Pragmatism vs. Principle",
+        "Role of government policies"
+      ]
+    },
+    {
+      "sessionOrder": 6,
+      "turnOrder": 6,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 180,
+      "contents": [
+        {
+          "id": "f884e85a-353a-484b-8ec7-4872f9f7895d",
+          "content": "My opponents are not looking to a perfect world. They're looking to false hope. If you were someone that didn't have a home in Scotland, and now you heard ideas of a perfect policy because you were in a moral society that was making that sort of ideal, making that guarantee to you, but you suddenly don't get it, how would you feel? Probably disappointed, and that's how we feel based on how this debate has gone.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Underlying Assumptions"
+            }
+          ]
+        },
+        {
+          "id": "80ef863f-23fe-4f49-a619-07d181ec7f53",
+          "content": "In the next speech, proposition is going to get up here and give you a perfect world again. Time and time again, they've told you that there's objectively good change, that they're the ones creating it, but they're the ones that are making us complacent. They're running down the same path that every single example that we've given you concerning eminent domain, Scotland, the Al Jazeera, and the Beijing Olympic Village have had in the past, that they think they're making a good policy when in reality they can't make positive change, but they're going to throw a blanket over it because now they've made a guarantee.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Evidence",
+              "approach": "Unsubstantiated Assertions"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Pragmatism vs. Principle",
+        "Role of government policies",
+        4,
+        "Role of government policies"
+      ]
+    },
+    {
+      "sessionOrder": 6,
+      "turnOrder": 6,
+      "debaterOrder": 1,
+      "groupType": 1,
+      "count": 135,
+      "contents": [
+        {
+          "id": "59f449c8-c78a-401a-b1e8-f25e80a820dc",
+          "content": "But the place where you look to us on your ballot is about refugees. Remember what Olivia tells you, that the GCR, their only defense against this argument, has failed, and it proves our point entirely. The fact that there's no accountability despite there being legislation is the exact problem with creating these guarantees, that it might seem like a policy that solves the issue, but it's only one that makes it worse.Because we are looking to the real world and how a policy would affect us as individuals, not a moral society that's never existed before, we are so proud to oppose this motion. Thank you. The chair thanks team opposition for their insight on this topic and invites the reply speaker for the proposing side for their concluding remarks and to wrap up this debate.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Pragmatism vs. Principle",
+        "Role of government policies"
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 75,
+      "contents": [
+        {
+          "id": "8f4a2dbb-0e29-44d5-8d18-914bfcdca621",
+          "content": "Panel, if today's motion was, this house believes that jobs are a guaranteed right, it would not be enough to just say that employment exists and that means that side proposition would just win this, side opposition would just win this debate. Key issue here, we lack the mechanization on their side of the house as to why something like a federal jobs guarantee would be harmful. The same thing exists in today's debate.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Pragmatism vs. Principle",
+        "Role of government policies"
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 30,
+      "contents": [
+        {
+          "id": "2513774c-7e02-46c7-8862-31d58afa1968",
+          "content": "We don't get any engagement on the actual class of today's debate because all they've been doing is arguing a truism. For that reason, very proud to oppose. Propose, I'm sorry.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Ignoring",
+              "approach": "Logical Irrelevance"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Role of government policies"
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 70,
+      "contents": [
+        {
+          "id": "750066a0-9cbc-4aed-83ce-237ff43e2e5f",
+          "content": "Okay, what can you expect from the speech? Right off the top, a couple clarifications to iron out persisting disagreements. Next, an analysis of the substant level of today's debate before finally a comparative evaluation of the overarc to bring this debate home. First off, let's start off on a characterization of the mishandling of the motion on opposition's end and why that's going to necessarily implicate your ballot prop.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        2,
+        7
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 160,
+      "contents": [
+        {
+          "id": "f2b2181f-6beb-481c-b13a-a81853bc7108",
+          "content": "First up, we hear opposition's first speaker come up here and tell you that they win this debate if they prove that there are unhoused people in the status quo because that's all a truism is. Okay, very interesting then because their second speaker comes up here mere minutes later and tells you that they aren't debating a truism, what they want you to tell them is how you're going to create a realistic world. Big issue here is the case tension. Why? Which one is it off? At the point that we are four speeches into this debate, closing out the entire round, we tell you it is far too late to still be arguing over what's going to happen on your side of the house. That lack of clarity is going to be particularly condemning.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Reasoning",
+              "approach": "Contradictions"
+            }
+          ]
+        },
+        {
+          "id": "9d463f2f-c412-41bd-8611-940cbb4f24a3",
+          "content": "Next, Sungjoo and Alex tell you down the bench why this illustration is quite problematic and why the lack of clarity is going to be condemning.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Inadequacy",
+              "approach": "Insufficiency of Arguments"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        "Pragmatism vs. Principle",
+        "Interpretation of the motion",
+        "Pragmatism vs. Principle"
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 125,
+      "contents": [
+        {
+          "id": "e673b353-6575-4b1d-bbbd-ab0868b5e38b",
+          "content": "I want to talk about what that particular implication is. Let's talk about why that's going to seal your ballot proposition. Firstly, side opposition continues evading meaningful discourse. That is to say, clash does not exist when the debate is being held on different grounds. Remember, our grounds are the fact that we want to actually debate the spirit of the motion. We don't think a truism does that. No, that's still what they're defending on their side of the house. Second, we think it's pretty problematic that opposition asks you to not house the unhoused on the idea that they don't really know what's going to happen in the future but they don't want to create complacency. Okay, side opposition, here's the issue.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        "Pragmatism vs. Principle"
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 105,
+      "contents": [
+        {
+          "id": "66392e9d-17df-4ba4-be08-81c38752b9fd",
+          "content": "We completely agree all those problems exist. Here's the key issue. Opposition does nothing about that. Side proposition is the only side of the house that aims to create any change whatsoever.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Agreement",
+              "approach": "Non-conflicting Judgement"
+            }
+          ]
+        },
+        {
+          "id": "84547c07-4b9e-414b-a9a1-bbdf0dc8d95c",
+          "content": "Alright, next what we want to tell you is that opposition's best stance then is telling you to vote off of a world where the very gentrification, the things like not accommodating refugees is going to happen but then do absolutely nothing about that. Note that that means the strongest offense that this panel can give side opposition is going to be the very status quo that both sides of this house agree is incredibly flawed.",
+          "strategyUsage": [
+            {
+              "strategy": "Refutation through Inadequacy",
+              "approach": "Insufficiency of Arguments"
+            }
+          ]
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        "Pragmatism vs. Principle",
+        "Role of government policies",
+        "Interpretation of the motion",
+        "Pragmatism vs. Principle"
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 160,
+      "contents": [
+        {
+          "id": "e9d4cf57-9ec2-412f-a0d7-8de116f16ecd",
+          "content": "That means that our first path to the ballot here is going to be on the societal paradigm shift on our side of the house. Three implications. First, our side of the house accepting that moral societies want to galvanize change. Second, that that tells policymakers to galvanize policy change that creates practical impacts on our side of the house like ensuring that people can actually have houses. But then third, that we get that good policy in the long term. Note that that's not complacency, that's change. We think op fundamentally mishandles that issue. We think that's what led to policy changes like in an Austria Portugal Singapore etc. Note that best case scenario, their best mechanization or their best example here is Scotland. That's a 2040 plan. What does that mean? They don't know what's actually going to happen in the end. What we're telling you is going to happen in the end is fundamental policy change.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        "Pragmatism vs. Principle",
+        "Role of government policies"
+      ]
+    },
+    {
+      "sessionOrder": 7,
+      "turnOrder": 7,
+      "debaterOrder": 0,
+      "groupType": 0,
+      "count": 100,
+      "contents": [
+        {
+          "id": "24aaa27c-d3a0-46f5-b5b8-6ce7b355b7d7",
+          "content": "Second path to the ballot here, potentially even more important, is the principle that gets absolutely no engagement. Why does that matter? We tell you from the top this principle is going to seal your ballot because it operates on a higher ground. That is to say if you believe things like human dignity are important you are absolutely and definitely voting side proposition. That is to say if you think communal relationships are important to us as humans, if you think that isolation and ostracization are a bad thing, you are voting op in every single instance. Thank you so much.",
+          "strategyUsage": []
+        }
+      ],
+      "clashPoints": [
+        "Interpretation of the motion",
+        "Pragmatism vs. Principle",
+        8
+      ]
+    }
+  ]
+}

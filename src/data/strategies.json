@@ -1,0 +1,63 @@
+{
+  "strategyMap": {
+    "Refutation through Evidence": {
+      "definition": "Demonstrate error by showing that the alleged facts or opinions either are not true or, if true, are irrelevant."
+    },
+    "Refutation through Reasoning": {
+      "definition": "Demonstrate error by showing that even if the evidence is accurate and relevant, the conclusions drawn are not correct."
+    },
+    "Refutation through Inadequacy": {
+      "definition": "Demonstrate inadequacy by showing that even if the evidence is acceptable, it is nevertheless insufficient to warrant the conclusions drawn; or that even if the arguments are justified, they are insufficient to establish the issues."
+    },
+    "Refutation through Agreement": {
+      "definition": "Exploit the agreement with the opponent's points, appropriate their arguments and evidence for your own case, and then turn it against them."
+    },
+    "Refutation through Ignoring": {
+      "definition": "Ignore the tangential or insignificant lines of arguments the opponent initiates and focus the debate on the main issues that are advantageous to your own position."
+    }
+  },
+  "methodMap": {
+    "Factual Inaccuracy": {
+      "definition": "Point out that the opponent's evidence is inaccurate or inconsistent with common sense."
+    },
+    "Controversial Statistics": {
+      "definition": "Point out that the opponent's method of collection or measurement of statistics is in dispute and that the opponent may selectively use evidence or data favorable to their side to support their point of view."
+    },
+    "Unsubstantiated Assertions": {
+      "definition": "Point out that the assertions made by the opponent are not supported by sufficient evidence."
+    },
+    "Other Methods": {
+      "definition": "Other methods."
+    },
+    "Underlying Assumptions": {
+      "definition": "Explore opinions with underlying and unexpressed assumptions of the opponent, and question their reasonableness."
+    },
+    "Contradictions": {
+      "definition": "Point out inconsistencies within the opponent's arguments."
+    },
+    "Misrepresentation in Quotations": {
+      "definition": "Point out that the opponent's quote misrepresents the original intent of the source of the opinion."
+    },
+    "Reduction to Absurdity": {
+      "definition": "Point out the problems and flaws in the opponent's argument by taking it to the extreme."
+    },
+    "Dilemma": {
+      "definition": "Point out that the opponent has only two choices on an issue, and both are against them."
+    },
+    "Insufficiency of Arguments": {
+      "definition": "Point out that even if the opponent's arguments are justified, they are insufficient to establish the issues."
+    },
+    "Revaluation": {
+      "definition": "Agree with a specific assertion made by the opponent, but provide a different interpretation or evaluation, thus turn it to your advantage."
+    },
+    "Non-conflicting Judgement": {
+      "definition": "Agree with a judgment made by the opponent, then advance arguments and evidence to demonstrate that your stance is in alignment with the judgment."
+    },
+    "Logical Irrelevance": {
+      "definition": "Point out that while the opponent's arguments may be sound, they are logically irrelevant to the core issue of the debate."
+    },
+    "Capture": {
+      "definition": "Quote the opponent's views or planned measures, then clarify that while there is agreement, such views or measures don't fall within the scope of contention between two sides."
+    }
+  }
+}
