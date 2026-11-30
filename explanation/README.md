@@ -1,6 +1,8 @@
 # Debate 101
 
-This Slidev presentation introduces arguments, refutation, and points of clash in competitive debate. Edit `slides.md` to update the ten slides. The download button serves `public/Debate101.pdf`.
+This Slidev presentation introduces arguments, refutation, and points of clash in competitive debate. [Open Debate 101](https://debate101.datavizu.app/).
+
+Edit `slides.md` to update the ten slides. The download button serves `public/Debate101.pdf`.
 
 Run these commands from `explanation/` with Node.js 24 to open the slides locally.
 
@@ -17,7 +19,7 @@ Connect both Cloudflare Workers to this repository's `main` branch. Configure th
 
 | Worker | Root directory | Build watch paths |
 | --- | --- | --- |
-| `conch-debate-explanation` | `/explanation` | Include `explanation/*` |
+| `debate101` | `/explanation` | Include `explanation/*` |
 | `conch-debate-vis` | `/` | Exclude `explanation/*` |
 
 Set the slides' build command to `npm run build` and their deploy command to `npx wrangler deploy`. Set the build variable `PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1` to skip installing a browser when publishing the bundled PDF.

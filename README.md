@@ -4,7 +4,7 @@ A point raised in the opening speech can draw a rebuttal several turns later. Co
 
 This repository implements Conch in Svelte 5 and TypeScript. It includes three annotated debates on choosing a college major after the Gaokao, housing as a right, and the risks of artificial intelligence. Each debate loads in the browser from bundled data.
 
-[Project website](https://debate.datavizu.app/) · [Demo video](https://www.youtube.com/watch?v=kTC33Ta6W2A) · [Paper](https://doi.org/10.1109/TVCG.2025.3634629) · [Preprint](https://arxiv.org/abs/2507.14482)
+[Project website](https://debate.datavizu.app/) · [Debate 101 slides](https://debate101.datavizu.app/) · [Demo video](https://www.youtube.com/watch?v=kTC33Ta6W2A) · [Paper](https://doi.org/10.1109/TVCG.2025.3634629) · [Preprint](https://arxiv.org/abs/2507.14482)
 
 ![Conch interface showing a spiral of debate turns, a chart of refutation strategies, and the corresponding transcript.](public/figures/teaser_1-1200.webp)
 

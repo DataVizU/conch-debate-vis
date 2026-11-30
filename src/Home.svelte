@@ -173,12 +173,18 @@
             <!-- Links Section -->
             <section>
                 <h2 class="text-2xl font-bold text-gray-900 mb-6">Resources</h2>
-                <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
                     <a href="/debate" class="group block text-center p-5 bg-blue-600 text-white rounded-lg shadow-md hover:bg-blue-700 hover:shadow-lg transition-all duration-300">
                         <svg class="w-8 h-8 mx-auto mb-2 transition-transform duration-300 group-hover:scale-110" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width={2} d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                         </svg>
                         <span class="font-semibold text-lg">Try Conch Demo</span>
+                    </a>
+                    <a href="https://debate101.datavizu.app/" target="_blank" rel="noopener" class="group block text-center p-5 bg-blue-600 text-white rounded-lg shadow-md hover:bg-blue-700 hover:shadow-lg transition-all duration-300">
+                        <svg aria-hidden="true" class="w-8 h-8 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width={2} d="M12 6.5C9 4.5 5.5 4.5 2.5 5.5v13c3-1 6.5-1 9.5 1 3-2 6.5-2 9.5-1v-13c-3-1-6.5-1-9.5 1zm0 0v13" />
+                        </svg>
+                        <span class="font-semibold text-lg">Debate 101</span>
                     </a>
                     <a href="https://doi.org/10.1109/tvcg.2025.3634629" target="_blank" class="group block text-center p-5 bg-blue-600 text-white rounded-lg shadow-md hover:bg-blue-700 hover:shadow-lg transition-all duration-300">
                         <svg class="w-8 h-8 mx-auto mb-2 transition-transform duration-300 group-hover:scale-110" fill="none" stroke="currentColor" viewBox="0 0 24 24">

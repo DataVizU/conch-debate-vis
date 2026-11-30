@@ -39,6 +39,7 @@ test('paper navigation preserves all author, demo, publication and video destina
     ['mailto:sakaaanayu@gmail.com', null],
     ['mailto:rex_wang@hust.edu.cn', null],
     ['/debate', null],
+    ['https://debate101.datavizu.app/', '_blank'],
     ['https://doi.org/10.1109/tvcg.2025.3634629', '_blank'],
     ['https://arxiv.org/abs/2507.14482', '_blank'],
     ['/debate', null],
