@@ -180,7 +180,7 @@
                         </svg>
                         <span class="font-semibold text-lg">Try Conch Demo</span>
                     </a>
-                    <a href="https://conch-debate-explanation.datavizu.workers.dev/" target="_blank" rel="noopener" class="group block text-center p-5 bg-blue-600 text-white rounded-lg shadow-md hover:bg-blue-700 hover:shadow-lg transition-all duration-300">
+                    <a href="https://debate101.datavizu.app/" target="_blank" rel="noopener" class="group block text-center p-5 bg-blue-600 text-white rounded-lg shadow-md hover:bg-blue-700 hover:shadow-lg transition-all duration-300">
                         <svg aria-hidden="true" class="w-8 h-8 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width={2} d="M12 6.5C9 4.5 5.5 4.5 2.5 5.5v13c3-1 6.5-1 9.5 1 3-2 6.5-2 9.5-1v-13c-3-1-6.5-1-9.5 1zm0 0v13" />
                         </svg>

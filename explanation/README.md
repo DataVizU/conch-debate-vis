@@ -1,6 +1,8 @@
 # Debate 101
 
-This Slidev presentation introduces arguments, refutation, and points of clash in competitive debate. Edit `slides.md` to update the ten slides. The download button serves `public/Debate101.pdf`.
+This Slidev presentation introduces arguments, refutation, and points of clash in competitive debate. [Open Debate 101](https://debate101.datavizu.app/).
+
+Edit `slides.md` to update the ten slides. The download button serves `public/Debate101.pdf`.
 
 Run these commands from `explanation/` with Node.js 24 to open the slides locally.
 
