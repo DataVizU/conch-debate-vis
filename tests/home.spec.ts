@@ -1,5 +1,28 @@
 import { expect, test } from './fixtures'
 
+test.use({ launchOptions: { ignoreDefaultArgs: ['--hide-scrollbars'], args: ['--disable-features=OverlayScrollbar'] } })
+
+test('the article and author links fit phone and desktop viewports with scrollbars', async ({ page }) => {
+  await page.route('https://www.youtube.com/embed/**', route => route.fulfill({ contentType: 'text/html', body: '' }))
+  await page.goto('/')
+  for (const width of [320, 390, 640, 1440]) {
+    await page.setViewportSize({ width, height: 844 })
+    const layout = await page.evaluate(() => {
+      const root = document.documentElement
+      const emails = [...document.querySelectorAll('a[href^="mailto:"]')]
+      return {
+        overflow: root.scrollWidth - root.clientWidth,
+        emailsFit: emails.every(link => {
+          const box = link.getBoundingClientRect()
+          const cell = link.parentElement!.getBoundingClientRect()
+          return box.left >= cell.left - 1 && box.right <= cell.right + 1
+        }),
+      }
+    })
+    expect(layout, `viewport ${width}px`).toEqual({ overflow: 0, emailsFit: true })
+  }
+})
+
 test('paper navigation preserves all author, demo, publication and video destinations', async ({ page }) => {
   await page.route('https://www.youtube.com/embed/**', route => route.fulfill({ contentType: 'text/html', body: '' }))
   await page.goto('/')

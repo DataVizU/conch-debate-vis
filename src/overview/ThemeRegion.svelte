@@ -4,7 +4,7 @@
     import type { ThemeRegionData } from './themes.ts';
     import type { Selection } from '../selection.svelte.ts';
     import { onMount } from 'svelte';
-    import { line, point as coordinate, sides } from './spirals.ts';
+    import { lastSampleAngle, line, point as coordinate, sides } from './spirals.ts';
     import { glyphs } from './themes.ts';
 
     let { region, config, view }: { region: ThemeRegionData; config: ParallelSpiralsConfig; view: Selection } = $props();
@@ -34,7 +34,7 @@
         document.querySelector('#Overview')?.appendChild(svg);
         const bounds = measure.getBBox();
         const p = coordinate(config, region.outer, region.left);
-        const last = region.left + (Math.ceil((region.right - region.left) / .001) - 1) * .001;
+        const last = lastSampleAngle(region.left, region.right);
         const q = coordinate(config, region.outer, last);
         const width = Math.hypot(q[0] - p[0], q[1] - p[1]);
         fontSize = Math.floor(Math.min(16, width * .85 / bounds.width, (region.outer - region.inner) * .425 / bounds.height));

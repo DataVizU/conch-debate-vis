@@ -47,6 +47,11 @@
     else if (!path.startsWith('/debate/')) next = { kind: 'missing' }
     else if (!debates.some(d => d.id === id)) next = { kind: 'unknown-debate' }
     else {
+      if (page.kind === 'home') {
+        // Save the article's scroll position before replacing it with the loading view.
+        if (push) history.pushState(null, '', url)
+        page = { kind: 'loading' }
+      }
       const cached = cache.get(id)
       if (cached) next = { kind: 'debate', path, ...cached }
       else {
@@ -60,10 +65,10 @@
       }
     }
     if (request !== navigation) return
-    // Keep the outgoing DOM until the new page is ready. Removing it while
-    // loading would clamp the browser's scroll offsets to an empty document.
-    if (push) history.pushState(null, '', url)
-    else if (location.href !== url.href) history.replaceState(null, '', url)
+    if (location.href !== url.href) {
+      if (push) history.pushState(null, '', url)
+      else history.replaceState(null, '', url)
+    }
     flushSync(() => { page = next })
     if (push) focusPage(url.hash)
   }
@@ -91,6 +96,8 @@
 
 {#if page.kind === 'home'}
   <Home />
+{:else if page.kind === 'loading'}
+  <main class="grid min-h-screen place-items-center"><p role="status">Loading debate…</p></main>
 {:else if page.kind === 'debate'}
   {#key page.path}
     <page.component data={page.data} {english} {themeStore} onlanguage={() => english = !english} />

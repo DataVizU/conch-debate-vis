@@ -35,13 +35,29 @@ export function point(config: Config, intercept: number, theta: number): Point {
     return [config.x0 + radius * Math.sin(theta), config.y0 - radius * Math.cos(theta)];
 }
 
-const step = 0.001;
-function samples(config: Config, intercept: number, start: number, end: number) {
-    const count = Math.max(1, Math.ceil((end - start) / step));
-    return Array.from({ length: count }, (_, i) => {
-        const [x, y] = point(config, intercept, start + i * step);
-        return x + ',' + y;
-    });
+const angularStep = 0.001;
+const drawingTolerance = 0.025;
+function lastSampleIndex(start: number, end: number) {
+    return Math.max(0, Math.ceil((end - start) / angularStep) - 1);
+}
+
+// Keep the end-exclusive angular grid at boundaries shared by marks and labels.
+export function lastSampleAngle(start: number, end: number) {
+    return start + lastSampleIndex(start, end) * angularStep;
+}
+
+function samples(config: Config, intercept: number, start: number, end: number, tolerance = drawingTolerance) {
+    const last = lastSampleIndex(start, end);
+    const radius = Math.max(Math.abs(intercept + config.b * start), Math.abs(intercept + config.b * end));
+    // A chord over angle h deviates by at most max(|p''|) * h² / 8.
+    const acceleration = Math.max(1, Math.hypot(radius, 2 * config.b));
+    const stride = Math.max(1, Math.floor(Math.sqrt(8 * tolerance / acceleration) / angularStep));
+    const points: string[] = [];
+    for (let i = 0; i < last; i += stride) {
+        points.push(point(config, intercept, start + i * angularStep).join(','));
+    }
+    points.push(point(config, intercept, start + last * angularStep).join(','));
+    return points;
 }
 
 export function line(config: Config, intercept: number, start: number, end: number, reverse = false) {
@@ -50,9 +66,9 @@ export function line(config: Config, intercept: number, start: number, end: numb
     return 'M' + points.join('L');
 }
 
-export function band(config: Config, outer: number, inner: number, start: number, end: number) {
-    const points = samples(config, outer, start, end);
-    points.push(...samples(config, inner, start, end).reverse());
+export function band(config: Config, outer: number, inner: number, start: number, end: number, tolerance = drawingTolerance) {
+    const points = samples(config, outer, start, end, tolerance);
+    points.push(...samples(config, inner, start, end, tolerance).reverse());
     return 'M' + points.join('L') + 'Z';
 }
 
@@ -119,7 +135,8 @@ export function chordNodes(data: DebateView): ChordNode[][] {
         const clashes = data.globalClashPoints.filter(c => counts.has(c.clashPoint));
         const total = clashes.reduce((sum, c) => sum + (counts.get(c.clashPoint) ?? 0), 0);
         let outer = config.a0;
-        const region = (a: number, a0: number) => band(config, a, a0, config.thetaStart[index], config.thetaEnd[index]);
+        // Adjacent chord bands share a clickable boundary. Preserve every hit-test point.
+        const region = (a: number, a0: number) => band(config, a, a0, config.thetaStart[index], config.thetaEnd[index], 0);
         if (!clashes.length) return [{ color: '#a19f9f', path: region(outer, outer - 40) }];
         return clashes.map(clash => {
             const inner = outer - (counts.get(clash.clashPoint) ?? 0) * 40 / total;

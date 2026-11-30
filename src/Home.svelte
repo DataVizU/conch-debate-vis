@@ -107,7 +107,7 @@
   </script>
 </svelte:head>
 
-<div data-route-page class="paper bg-slate-50 w-screen min-h-screen text-gray-800 flex flex-col items-center py-12">
+<div data-route-page class="paper bg-slate-50 w-full min-h-screen text-gray-800 flex flex-col items-center py-12">
 
     <div class="max-w-5xl w-full px-4 sm:px-6 lg:px-8">
 
@@ -123,7 +123,7 @@
         <!-- Authors Section -->
         <section class="mb-12">
             <h2 class="text-2xl font-bold text-center text-gray-900 mb-8">Authors</h2>
-            <div class="grid grid-cols-3 gap-x-8 gap-y-6 text-center max-w-4xl mx-auto">
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-x-4 sm:gap-x-8 gap-y-6 text-center wrap-anywhere max-w-4xl mx-auto">
                 <div>
                     <p class="font-semibold">Qianhe Chen<sup>1</sup></p>
                     <a href="mailto:qianhechen01@gmail.com" class="text-sm text-blue-600 hover:underline">qianhechen01@gmail.com</a>
